@@ -1635,6 +1635,49 @@ function processExpenseData(data) {
     // si calcola solo da qui: totalCost/tripDay arrivano da getRiepilogo così come sono.
     lastRiepilogo = { totalCost: data.totalCost, tripDay: data.tripDay };
     updateFerryProjection();
+    renderExpensesLastUpdate();
+}
+
+// Data/ora in cui i dati del riepilogo sono stati scaricati dall'API (timestamp della cache).
+function renderExpensesLastUpdate() {
+    const el = document.getElementById('expensesLastUpdate');
+    if (!el) return;
+    let timestamp = null;
+    try {
+        timestamp = JSON.parse(localStorage.getItem('expenses'))?.timestamp ?? null;
+    } catch (e) { /* cache illeggibile: lasciamo il trattino */ }
+    if (!timestamp) return;
+    el.innerText = new Date(timestamp).toLocaleString(document.documentElement.lang || 'it-IT', {
+        day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit'
+    });
+}
+
+const EXPENSES_CACHE_KEYS = ['expenses', 'ferries', 'category', 'monthly', 'excluded'];
+
+// Tasto "aggiorna": svuota la cache delle spese e riscarica tutto dall'API.
+// Se l'API non risponde, ripristina la cache precedente così la pagina non resta vuota.
+async function refreshExpensesData(button) {
+    const icon = button.querySelector('i');
+    button.disabled = true;
+    icon?.classList.add('fa-spin');
+
+    const backup = {};
+    EXPENSES_CACHE_KEYS.forEach(key => {
+        backup[key] = localStorage.getItem(key);
+        localStorage.removeItem(key);
+    });
+
+    try {
+        await loadAPIGroup(['expenses', 'ferries', 'category', 'monthly']);
+    } finally {
+        const failed = EXPENSES_CACHE_KEYS.filter(key => backup[key] && !localStorage.getItem(key));
+        failed.forEach(key => {
+            try { localStorage.setItem(key, backup[key]); } catch (e) { /* storage non disponibile */ }
+        });
+        if (failed.length) console.warn('Aggiornamento non riuscito, ripristinata la cache per:', failed);
+        button.disabled = false;
+        icon?.classList.remove('fa-spin');
+    }
 }
 
 // Sentinella: true appena il box "in breve" è stato riempito con dati veri (da cache
@@ -1721,8 +1764,17 @@ function setChartMonthly(data) {
     Chart.getChart(canvas2)?.destroy();
     const ctx2 = canvas2.getContext('2d');
 
-    const _labels2 = Object.keys(data.json);
-    const _data2 = Object.values(data.json);
+    // Le chiavi arrivano come "mmm-aa" (es. "giu-26") in ordine non garantito
+    // (Firebase non conserva l'ordine): le ordiniamo cronologicamente.
+    const MONTHS_IT = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
+    const monthKey = label => {
+        const [m, y] = String(label).toLowerCase().split('-');
+        const idx = MONTHS_IT.indexOf(m);
+        return idx === -1 ? Infinity : parseInt(y, 10) * 12 + idx;
+    };
+    const sortedEntries = Object.entries(data.json).sort(([a], [b]) => monthKey(a) - monthKey(b));
+    const _labels2 = sortedEntries.map(([label]) => label);
+    const _data2 = sortedEntries.map(([, value]) => value);
 
     new Chart(ctx2, {
         type: 'bar',
@@ -1734,10 +1786,10 @@ function setChartMonthly(data) {
             }
         },
         data: {
-            labels: _labels2.reverse(),
+            labels: _labels2,
             datasets: [{
                 label: 'Euro',
-                data: _data2.reverse(),
+                data: _data2,
                 backgroundColor: color,
                 borderColor: color,
                 borderWidth: 1
@@ -1753,6 +1805,9 @@ function initExpensesPage() {
     // Se non c'è nulla in cache mostriamo un placeholder "…" invece del box vuoto
     // mentre l'API di Render si risveglia (fino a 30-60s a freddo).
     if (!getCachedData('expenses')) showExpensesPlaceholder();
+
+    const refreshButton = document.getElementById('expensesRefresh');
+    refreshButton?.addEventListener('click', () => refreshExpensesData(refreshButton));
 
     // Box "in breve" + traghetti: visibili da subito (sono sopra i grafici),
     // quindi si caricano appena la pagina è pronta invece di aspettare che

@@ -306,6 +306,12 @@ other = "Accessorio"
 [van_table_cost]
 other = "Costo"
 
+[expenses_last_update]
+other = "Ultimo aggiornamento"
+
+[expenses_refresh]
+other = "Aggiorna i dati"
+
 [expenses_per_day_suffix]
 other = "al giorno"
 
