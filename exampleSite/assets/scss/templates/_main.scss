@@ -3414,6 +3414,12 @@ p a {
   background-color: #fff;
   padding: 12px;
 }
+// shortcode sponsor con fit="cover": foto/banner a tutta altezza fino al bordo
+.article__body__leggi-anche img.sponsor-logo--cover {
+  object-fit: cover;
+  background-color: transparent;
+  padding: 0;
+}
 
 /* Contenuti sponsorizzati (frontmatter `sponsored: true`): badge e avviso ben visibili */
 .badge-sponsored {

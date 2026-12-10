@@ -1,6 +1,15 @@
 {
   "guides": [
     {
+      "id": "giappone-in-camper",
+      "title": "Giappone in Camper",
+      "description": "La nostra guida pratica al Giappone in camper",
+      "description_en": "Our practical guide to Japan by campervan",
+      "image": "https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1796774355/giappone-in-camper-banner_mfx537.png",
+      "link": "https://link.amazon/B0jgQdnsw",
+      "isExternal": true
+    },
+    {
       "id": "verso-l-isola-che-ce",
       "title": "Verso l'isola che c'è",
       "description": "Il libro del nostro viaggio dall'Italia al Giappone",

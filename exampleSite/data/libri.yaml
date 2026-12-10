@@ -2,11 +2,15 @@
 # "default" indica quale voce mostrare quando lo shortcode è usato senza argomenti.
 # Aggiungere un libro = nuova chiave con i campi sotto. I campi extra (autori,
 # prezzo, valuta, isbn, formato) alimentano lo schema.org Book/Offer.
+# box_sottotitolo e descrizione: usati solo dai box affiancati ({{< libri >}}) da
+# tablet in su; su mobile quei box mostrano il "sottotitolo" corto.
 default: verso-lisola-che-ce
 
 verso-lisola-che-ce:
   titolo: "Verso l'isola che c'è"
   sottotitolo: "Dall'Italia al Giappone in camper con un cane e un gatto"
+  box_sottotitolo: "Diario di un viaggio via terra verso il paese del Sol Levante"
+  descrizione: "Da Torino al Giappone in camper con il cane Olimpia e il gatto Sakè. Un diario di foto e parole sugli incontri lungo la strada e sul calore che si trova a ogni latitudine."
   cover: "https://res.cloudinary.com/ilgattodicitturin/image/upload/v1783035345/asset/verso-lisola-che-ce_wzjhfb.jpg"
   url: "https://amzn.to/4fhGbAY"
   autori:
@@ -16,3 +20,17 @@ verso-lisola-che-ce:
   valuta: "EUR"
   isbn: "979-1281033306"
   formato: "Paperback"   # schema.org bookFormat: Paperback | Hardcover | EBook | AudiobookFormat
+
+giappone-in-camper:
+  titolo: "Giappone in Camper"
+  sottotitolo: "Itinerari, regole e consigli per viaggiare su strada"
+  box_sottotitolo: "Itinerari, regole e consigli per viaggiare su strada"
+  descrizione: "La guida pratica scritta in 15 mesi on the road: noleggio, regole della strada, dove dormire, onsen e vita quotidiana in camper. Con 11 itinerari da Hokkaidō a Kyūshū."
+  cover: "https://res.cloudinary.com/ilgattodicitturin/image/upload/v1796680285/articoli/viaggi/copertina_giappone_in_camper-4sefm2kw.jpg"
+  url: "https://link.amazon/B0jgQdnsw"
+  autori:
+    - "Sara Moressa"
+    - "Paolo Provera"
+  # prezzo, isbn: da aggiungere -> abilitano lo schema.org Book/Offer
+  valuta: "EUR"
+  formato: "Paperback"

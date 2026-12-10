@@ -1,0 +1,14 @@
+{{- /*
+  Più box libro affiancati (2 per riga da md in su, impilati su mobile).
+  Ogni box: copertina a sinistra, titolo + sottotitolo + bottone a destra.
+  Uso:
+    {{< libri "giappone-in-camper" "verso-lisola-che-ce" >}}
+  Argomenti: chiavi di data/libri.yaml, nell'ordine di visualizzazione.
+*/ -}}
+<div class="row g-3 my-4">
+{{- range .Params }}
+  <div class="col-md-6">
+    {{ partial "book-cta.html" (dict "key" . "grid" true) }}
+  </div>
+{{- end }}
+</div>

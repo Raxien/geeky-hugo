@@ -116,7 +116,7 @@ other = 'Iscrivendoti accetti la <a href="{{ .privacy }}" class="text-light-900"
 other = "🎉 NUOVA USCITA"
 
 [book_banner_title]
-other = "È uscito il nostro nuovo libro!"
+other = "Giappone in Camper"
 
 [book_banner_button]
 other = "Acquistalo ora"

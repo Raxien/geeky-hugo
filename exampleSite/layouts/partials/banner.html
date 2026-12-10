@@ -8,16 +8,16 @@
     <!-- Copertina del Libro -->
     <div class="book-banner-image">
       <img
-        src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_165/v1783035345/asset/verso-lisola-che-ce_wzjhfb.jpg"
+        src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_165/v1796680285/articoli/viaggi/copertina_giappone_in_camper-4sefm2kw.jpg"
         srcset="
-          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_55/v1783035345/asset/verso-lisola-che-ce_wzjhfb.jpg 55w,
-          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_83/v1783035345/asset/verso-lisola-che-ce_wzjhfb.jpg 83w,
-          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_110/v1783035345/asset/verso-lisola-che-ce_wzjhfb.jpg 110w,
-          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_165/v1783035345/asset/verso-lisola-che-ce_wzjhfb.jpg 165w,
-          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_250/v1783035345/asset/verso-lisola-che-ce_wzjhfb.jpg 250w
+          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_55/v1796680285/articoli/viaggi/copertina_giappone_in_camper-4sefm2kw.jpg 55w,
+          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_83/v1796680285/articoli/viaggi/copertina_giappone_in_camper-4sefm2kw.jpg 83w,
+          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_110/v1796680285/articoli/viaggi/copertina_giappone_in_camper-4sefm2kw.jpg 110w,
+          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_165/v1796680285/articoli/viaggi/copertina_giappone_in_camper-4sefm2kw.jpg 165w,
+          https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto:eco,c_scale,w_250/v1796680285/articoli/viaggi/copertina_giappone_in_camper-4sefm2kw.jpg 250w
         "
         sizes="(max-width: 600px) 55px, 83px"
-        alt="{{ i18n "book_banner_alt" }}" width="800" height="1166" loading="lazy">
+        alt="{{ i18n "book_banner_alt" }}: Giappone in Camper" width="800" height="1209" loading="lazy">
     </div>
 
     <!-- Testo e Bottone di Call to Action -->
@@ -29,7 +29,7 @@
            intestazione non in ordine decrescente sequenziale"). È un banner
            promozionale, non un titolo di sezione: non deve far parte dell'outline. -->
       <p class="book-banner-title">{{ i18n "book_banner_title" }}</p>
-      <a href="https://amzn.to/4fhGbAY" target="_blank" class="book-banner-btn" Style="color: white;">{{ i18n "book_banner_button" }}</a>
+      <a href="https://link.amazon/B0jgQdnsw" target="_blank" rel="nofollow sponsored noopener" class="book-banner-btn" Style="color: white;">{{ i18n "book_banner_button" }}</a>
     </div>
 
   </div>
@@ -162,8 +162,10 @@
 <script>
   // Mostra il banner dopo 2 secondi dal caricamento della pagina
   window.addEventListener('DOMContentLoaded', () => {
-    // Controlla se l'utente ha già chiuso il banner in precedenza
-    if (!localStorage.getItem('bookBannerClosed')) {
+    // Controlla se l'utente ha già chiuso il banner in precedenza. La chiave include il
+    // libro promosso: cambiando libro va cambiata, così chi aveva chiuso il banner
+    // precedente vede quello nuovo.
+    if (!localStorage.getItem('bookBannerClosed-giappone-in-camper')) {
       setTimeout(() => {
         document.getElementById('book-promo-banner').classList.add('book-banner-visible');
       }, 1000); // 2000 millisecondi = 2 secondi
@@ -174,6 +176,6 @@
   function closeBookBanner() {
     document.getElementById('book-promo-banner').classList.remove('book-banner-visible');
     // Ricorda la scelta dell'utente per evitare di stressarlo ad ogni cambio pagina
-    localStorage.setItem('bookBannerClosed', 'true');
+    localStorage.setItem('bookBannerClosed-giappone-in-camper', 'true');
   }
 </script>

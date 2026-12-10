@@ -14,3 +14,5 @@ Il Giappone in camper è tutta un'altra esperienza rispetto al Giappone da carto
 Noi il Giappone l'abbiamo attraversato da nord a sud, dal traffico di Osaka ai villaggi sperduti di Hokkaido, passando per templi, festival e qualche imprevisto tipico di chi viaggia con un mezzo pensato per l'Europa in un paese che guida dall'altra parte della strada.
 
 Qui trovi tutte le guide pratiche, gli itinerari e i racconti che abbiamo scritto strada facendo: dalla burocrazia doganale alle domande più assurde che ci siamo fatti noi per primi prima di partire.
+
+{{< libri "giappone-in-camper" "verso-lisola-che-ce" >}}

@@ -7,6 +7,9 @@
 {{/* logobg: colore di sfondo dietro al logo (es. "#FFF500"). Se omesso viene ricavato in automatico
      dal logo: primo fill per gli SVG, colore dominante per PNG/JPG. "none" = sfondo bianco con padding. */}}
 {{ $logobg := .Get "logobg" }}
+{{/* fit: "cover" = il logo è una foto/banner e riempie tutto lo spazio fino al bordo
+     (niente sfondo né padding); default "contain" per i loghi veri e propri. */}}
+{{ $fit := .Get "fit" | default "contain" }}
 {{/* logo può essere un URL (https://...) oppure un file in assets/ (es. "images/sponsor/logo.svg") */}}
 {{ $res := false }}
 {{ if $logo }}
@@ -33,6 +36,7 @@
   {{ end }}
 {{ end }}
 {{ if eq $logobg "none" }}{{ $logobg = "" }}{{ end }}
+{{ if eq $fit "cover" }}{{ $logobg = "" }}{{ end }}
 
 {{/* Se c'è un logo lo usiamo direttamente; altrimenti screenshot via microlink (lento) */}}
 {{ $screenshotUrl := printf "https://api.microlink.io/?url=%s&screenshot=true&meta=false&embed=screenshot.url" $url }}
@@ -54,7 +58,7 @@
       {{ end }}
     </div>
     {{ if $logo }}
-    <img class="poligon sponsor-logo" src="{{ $logo }}" alt="{{ $title }}" loading="lazy"{{ with $logobg }} style="background-color: {{ . | safeCSS }}; padding: 0;"{{ end }}>
+    <img class="poligon sponsor-logo{{ if eq $fit "cover" }} sponsor-logo--cover{{ end }}" src="{{ $logo }}" alt="{{ $title }}" loading="lazy"{{ with $logobg }} style="background-color: {{ . | safeCSS }}; padding: 0;"{{ end }}>
     {{ else }}
     <img class="poligon" src="{{ $screenshotUrl }}" alt="{{ $title }}" loading="lazy" onerror="this.src='/images/sponsor-fallback.jpg'">
     {{ end }}

@@ -388,6 +388,11 @@ select {
   a {
     color: $color-primary;
     }
+  // .content a (0,1,1) batte .btn-primary (0,1,0): senza questo il testo dei
+  // bottoni nel corpo (es. box libro) prende il colore del bottone stesso.
+  a.btn-primary {
+    color: $white;
+    }
   ol,
   ul {
     padding-left: 1.5rem;

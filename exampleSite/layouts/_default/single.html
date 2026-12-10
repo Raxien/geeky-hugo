@@ -232,7 +232,7 @@
         {{ if $isJapan }}
         <!-- CTA libro: nella sidebar a destra su desktop (vedi col-lg-4), qui sotto il contenuto su mobile -->
         <div class="d-lg-none">
-          {{ partial "book-cta.html" (dict) }}
+          {{ partial "book-cta.html" (dict "key" .Params.libro) }}
         </div>
         {{ end }}
 
@@ -262,7 +262,7 @@
       <div class="col-lg-4" style="z-index: 3 !important;">
         <div class="sticky-top d-none d-lg-block" style="top: 2rem;">
           {{ if $isJapan }}
-          {{ partial "book-cta.html" (dict "compact" true) }}
+          {{ partial "book-cta.html" (dict "key" .Params.libro "compact" true) }}
           {{ end }}
           {{ partial "widgets/related-posts.html" . }}
         </div>
