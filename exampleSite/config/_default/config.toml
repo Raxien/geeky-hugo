@@ -21,7 +21,10 @@ maxAge = "720h"
 [caches.images]
 dir = ":resourceDir/_gen"
 maxAge = "720h"
-[imaging]
+# Da Hugo 0.163 la qualità si imposta per formato (imaging.quality è deprecato).
+[imaging.jpeg]
+quality = 90
+[imaging.webp]
 quality = 90
 [markup.goldmark.renderer]
 unsafe = true
