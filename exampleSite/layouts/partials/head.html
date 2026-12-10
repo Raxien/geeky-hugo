@@ -342,7 +342,7 @@
      l'elemento che Search Console segnala come LCP sulla home mobile: senza questo
      preload viene scoperto solo quando il parser arriva al body, dopo banner/header. -->
 {{ if .IsHome }}
-  {{ range first 1 (where (where (where site.RegularPages "Type" "featured") "Params.draft" "!=" true) "Lang" .Lang) }}
+  {{ range first 1 (where (where (where site.RegularPages "Type" "featured") "Draft" "!=" true) "Lang" .Lang) }}
     {{ $imagePath := .Params.image }}
     {{ if $imagePath }}
       {{ if hasPrefix $imagePath "http" }}

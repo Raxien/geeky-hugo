@@ -7,7 +7,12 @@
 {{ $styles = $styles | append (resources.Get .link) }}
 {{ end }}
 {{ end }}
-{{ $styles := $styles | append (resources.Get "scss/style.scss" | resources.ExecuteAsTemplate "style.scss" . | toCSS) }}
+{{- /* silenceDeprecations: avvisi Dart Sass (>= Hugo 0.171) dovuti quasi tutti a Bootstrap
+     5.0.2 in assets/scss/bootstrap/, che usa @import e funzioni Sass vecchie. Anche
+     Bootstrap 5.3 li dà: la correzione vera è Bootstrap 6 + migrazione a @use. Fino ad
+     allora li nascondiamo: il CSS generato è identico. Vanno risolti prima di Dart Sass 3.0. */ -}}
+{{ $sassOpts := dict "silenceDeprecations" (slice "import" "if-function" "global-builtin" "color-functions" "abs-percent" "function-units") }}
+{{ $styles := $styles | append (resources.Get "scss/style.scss" | resources.ExecuteAsTemplate "style.scss" . | toCSS $sassOpts) }}
 {{ $styles := $styles | resources.Concat "/css/main.css" }}
 
 <!-- CSS critico inlineato in <head>, nessuna richiesta render-blocking.

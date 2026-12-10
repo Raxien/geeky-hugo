@@ -6,7 +6,7 @@
      stessa (che ha anche lei Params.country valorizzato) finiva per comparire
      tra i "suoi" articoli, candidandosi persino come card in evidenza. -->
 {{ $countryPosts = where $countryPosts "Section" "eq" "blog" }}
-{{ $countryPosts = where $countryPosts "Params.draft" "!=" true }}
+{{ $countryPosts = where $countryPosts "Draft" "!=" true }}
 {{ $countryPosts = $countryPosts.ByDate.Reverse }}
 
 {{ $heading := .Params.heading | default .Title }}
@@ -121,7 +121,7 @@
     {{ end }}
 
     {{ if lt (len $featured) $featuredMax }}
-      {{ range where $countryPosts "Params.type" "eq" "featured" }}
+      {{ range where $countryPosts "Type" "eq" "featured" }}
         {{ if and (lt (len $featured) $featuredMax) (not (in $usedPermalinks .RelPermalink)) }}
           {{ $featured = $featured | append . }}
           {{ $usedPermalinks = $usedPermalinks | append .RelPermalink }}

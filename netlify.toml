@@ -3,10 +3,13 @@
   # npm install in exampleSite (non "ci": package-lock.json è in .gitignore): installa
   # postcss/postcss-cli/@fullhuman/postcss-purgecss (vedi exampleSite/package.json),
   # necessari a Hugo per css.PostCSS in style.html (PurgeCSS).
-  command = "npx --yes terser exampleSite/assets/js/script.js -o exampleSite/assets/js/script.min.js -c passes=2,pure_getters,unsafe,unsafe_math,unsafe_proto,unsafe_regexp,unsafe_undefined,conditionals,dead_code,evaluate,booleans,loops,unused,drop_console=true,drop_debugger=true -m --comments '/^!/' && cd exampleSite && npm install && hugo --minify --gc --themesDir ../themes --theme geeky-hugo && cat static/_redirects netlify-host-redirects > public/_redirects && cp 404-fallback.html public/404.html"
+  command = """curl -sfLO "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && mkdir -p "${HOME}/.local" && tar -C "${HOME}/.local" -xf "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz" && export PATH="${HOME}/.local/dart-sass:${PATH}" && npx --yes terser exampleSite/assets/js/script.js -o exampleSite/assets/js/script.min.js -c passes=2,pure_getters,unsafe,unsafe_math,unsafe_proto,unsafe_regexp,unsafe_undefined,conditionals,dead_code,evaluate,booleans,loops,unused,drop_console=true,drop_debugger=true -m --comments '/^!/' && cd exampleSite && npm install && hugo --minify --gc --themesDir ../themes --theme geeky-hugo && cat static/_redirects netlify-host-redirects > public/_redirects && cp 404-fallback.html public/404.html"""
   
 [build.environment]
-  HUGO_VERSION = "0.163.3"
+  HUGO_VERSION = "0.172.0"
+  # Dart Sass: obbligatorio da Hugo 0.171 (LibSass non c'è più). Installato nel
+  # comando di build (vedi "command"), come da docs Hugo "Deploy to Netlify".
+  DART_SASS_VERSION = "1.109.0"
 
 [[headers]]
   for = "/*" # This defines which paths this specific [[headers]] block will cover.
