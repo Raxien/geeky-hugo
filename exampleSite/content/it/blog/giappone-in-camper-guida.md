@@ -1,15 +1,18 @@
 ---
-title: "Giappone in camper: la guida che avremmo voluto avere"
-author: Sara
-slug: giappone-in-camper-guida
+title: 'Giappone in camper: la guida che avremmo voluto avere'
 description: "15 mesi in Giappone in camper, 44 prefetture su 47: abbiamo messo tutto in una guida. Scoprite cosa c'è dentro e per chi è pensata."
-image: "https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1796834073/articoli/viaggi/giappone-in-camper-copertina-2tyo657r"
-date: 2026-12-07T09:00:00+01:00
-categories: ["Giappone in Camper", "Guide pratiche"]
+image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1796834073/articoli/viaggi/giappone-in-camper-copertina-2tyo657r
+date: 2026-12-10T18:30:00.000
+categories:
+  - Giappone in Camper
+  - Guide pratiche
 continent: Asia
 country: Giappone
 type: featured
 draft: false
+slug: giappone-in-camper-guida
+language: ''
+author: Sara
 libro: giappone-in-camper
 ---
 
