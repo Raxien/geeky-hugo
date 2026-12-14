@@ -8,7 +8,7 @@ categories:
 continent: ''
 country: ''
 type: regular
-draft: true
+draft: false
 slug: esim-per-viaggiare-saily
 language: ''
 author: Paolo
