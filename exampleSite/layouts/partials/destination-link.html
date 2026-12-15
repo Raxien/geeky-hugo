@@ -13,7 +13,7 @@
     {{ $hubThreshold := 5 }}
     {{ $countryCount := 0 }}
     {{ range site.RegularPages }}
-      {{ if and .Params.country (eq (trim .Params.country " ") $country) }}
+      {{ if in (partialCached "post-countries.html" . .) $country }}
         {{ $countryCount = add $countryCount 1 }}
       {{ end }}
     {{ end }}

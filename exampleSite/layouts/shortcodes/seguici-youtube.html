@@ -1,0 +1,5 @@
+{{- /*
+  Box "Seguici su YouTube". Uso: {{< seguici-youtube >}}
+  Opzionali: titolo="...", testo="...", immagine="URL o file in assets/" (default: nostra foto; "none" = icona)
+*/ -}}
+{{ partial "social-follow-box.html" (dict "social" "YouTube" "title" (.Get "titolo") "description" (.Get "testo") "image" (.Get "immagine")) }}

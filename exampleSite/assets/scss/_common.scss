@@ -385,6 +385,17 @@ select {
     margin-top: 3rem;
   }
 
+  // H3 nel corpo articolo: con la scala tipografica era 29px contro i 35px
+  // dell'H2 e i due livelli si confondevano. Più piccolo e più vicino al testo.
+  h3 {
+    font-size: 22px;
+    margin-top: 2rem;
+  }
+  h4 {
+    font-size: 18px;
+    margin-top: 1.75rem;
+  }
+
   a {
     color: $color-primary;
     }

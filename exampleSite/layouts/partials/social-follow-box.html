@@ -1,0 +1,49 @@
+{{- /*
+  Box "Seguici su ..." con lo stesso formato del box sponsor/leggi-anche.
+  Parametri (dict):
+    social      -> titolo del social in site.Params.social (es. "YouTube", "Instagram")
+    title       -> titolo del box (opzionale, default da i18n follow_<social>_title)
+    description -> testo sotto il titolo (opzionale, default da i18n follow_<social>_desc)
+    image       -> foto a destra (opzionale: URL o file in assets/). Default: la nostra foto
+                   assets/images/social/vandipety-social.png; "none" = icona del social
+*/ -}}
+{{- $social := .social -}}
+{{- $key := lower $social -}}
+{{- $title := .title | default (i18n (printf "follow_%s_title" $key)) | default $social -}}
+{{- $description := .description | default (i18n (printf "follow_%s_desc" $key)) -}}
+{{- $image := .image | default "images/social/vandipety-social.png" -}}
+{{- if eq $image "none" }}{{ $image = "" }}{{ end -}}
+{{- with $image -}}
+  {{- if not (hasPrefix . "http") -}}
+    {{- with resources.Get . -}}
+      {{- $image = (.Fill "440x220 Center webp").RelPermalink -}}
+    {{- else -}}
+      {{- errorf "social-follow: immagine %q non trovata in assets/" $image -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $found := false -}}
+{{- range site.Params.social -}}
+  {{- if eq .title $social -}}
+    {{- $found = true -}}
+    <div class="article__body__social-follow" data-social="{{ .title }}">
+      <a href="{{ .link }}" target="_blank" rel="noopener noreferrer" title="{{ i18n "follow_us_on" }} {{ .title }}">
+        <div class="social-follow-content">
+          <span class="social-follow-label">{{ i18n "follow_us_on" }} {{ .title }}</span>
+          <span class="social-follow-title">{{ $title }}</span>
+          {{- with $description }}
+          <span class="social-follow-description">{{ . }}</span>
+          {{- end }}
+        </div>
+        {{- if $image }}
+        <img class="poligon social-follow-image" src="{{ $image }}" alt="{{ i18n "follow_us_on" }} {{ .title }}" loading="lazy">
+        {{- else }}
+        <i class="{{ .icon }} social-follow-icon"></i>
+        {{- end }}
+      </a>
+    </div>
+  {{- end -}}
+{{- end -}}
+{{- if not $found -}}
+  {{- errorf "social-follow: social %q non presente in params.social" $social -}}
+{{- end -}}

@@ -22,6 +22,11 @@ it:
   Canada:
     hub: canada
     fallback_category_slug: nord-america-in-camper
+  Messico:
+    hub: messico
+    fallback_category_slug: nord-america-in-camper
+  Stati Uniti:
+    fallback_category_slug: nord-america-in-camper
   Corea del Sud:
     hub: corea-del-sud
     fallback_category_slug: corea-del-sud-in-camper

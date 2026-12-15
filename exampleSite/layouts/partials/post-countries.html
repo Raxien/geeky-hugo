@@ -1,0 +1,17 @@
+{{- /* Elenco dei paesi di un articolo: "country" (paese principale, usato per il
+       badge sotto il titolo) più gli eventuali paesi aggiuntivi in "countries".
+       Uso nel front matter per un articolo che vale per più paesi:
+         country: Canada
+         countries: ["Stati Uniti", "Messico"]
+       Restituisce una slice di stringhe ripulite dagli spazi, senza doppioni.
+       Input: la pagina. */ -}}
+{{- $list := slice -}}
+{{- with .Params.country -}}
+  {{- $c := trim (string .) " " -}}
+  {{- if ne $c "" }}{{ $list = $list | append $c }}{{ end -}}
+{{- end -}}
+{{- range .Params.countries -}}
+  {{- $c := trim (string .) " " -}}
+  {{- if and (ne $c "") (not (in $list $c)) }}{{ $list = $list | append $c }}{{ end -}}
+{{- end -}}
+{{- return $list -}}

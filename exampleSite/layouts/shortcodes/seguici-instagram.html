@@ -1,0 +1,5 @@
+{{- /*
+  Box "Seguici su Instagram". Uso: {{< seguici-instagram >}}
+  Opzionali: titolo="...", testo="...", immagine="URL o file in assets/" (default: nostra foto; "none" = icona)
+*/ -}}
+{{ partial "social-follow-box.html" (dict "social" "Instagram" "title" (.Get "titolo") "description" (.Get "testo") "image" (.Get "immagine")) }}

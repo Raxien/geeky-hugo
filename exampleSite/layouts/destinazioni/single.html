@@ -1,7 +1,14 @@
 {{ define "main" }}
 
 {{ $country := .Params.country }}
-{{ $countryPosts := where site.RegularPages "Params.country" "eq" $country }}
+{{/* Anche gli articoli che hanno questo paese tra i "countries" aggiuntivi
+     (vedi partials/post-countries.html). */}}
+{{ $countryPosts := slice }}
+{{ range site.RegularPages }}
+  {{ if in (partialCached "post-countries.html" . .) (trim $country " ") }}
+    {{ $countryPosts = $countryPosts | append . }}
+  {{ end }}
+{{ end }}
 <!-- Solo contenuti veri della sezione blog: senza questo filtro la pagina hub
      stessa (che ha anche lei Params.country valorizzato) finiva per comparire
      tra i "suoi" articoli, candidandosi persino come card in evidenza. -->

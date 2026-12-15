@@ -6,8 +6,9 @@ description: "Assicurare un camper europeo in Canada, USA e Messico non è sempl
 image: "https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1790380536/articoli/viaggi/assicurazione-camper-europe-nord-america-jygslmeb"
 date: 2026-09-25T10:00:00+02:00
 categories: ["Assicurazione"]
-continent: America
+continent: Nord America
 country: Canada
+countries: ["Stati Uniti", "Messico"]
 type: regular
 draft: false
 ---

@@ -10,7 +10,7 @@
 
 {{ $image:= $.Scratch.Get "image" }}
 
-{{ $.Scratch.Add "index" (dict "title" .Title "date" $resDate "image" $image "categories" .Params.categories "contents" .Plain "permalink" .RelPermalink "country" .Params.country ) }}
+{{ $.Scratch.Add "index" (dict "title" .Title "date" $resDate "image" $image "categories" .Params.categories "contents" .Plain "permalink" .RelPermalink "country" (delimit (partial "post-countries.html" .) ", ") ) }}
 
 {{ end }}
 {{ $.Scratch.Get "index" | jsonify }}

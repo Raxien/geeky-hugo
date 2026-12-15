@@ -34,9 +34,13 @@
     {{ $countryNames := slice }}
     {{ range $destPages }}
       {{ $c := trim .Params.continent " " }}
-      {{ $country := trim .Params.country " " }}
-      {{ if and (eq $c $continent) (ne $country "") (not (in $countryNames $country)) }}
-        {{ $countryNames = $countryNames | append $country }}
+      {{ if eq $c $continent }}
+        {{/* paese principale + eventuali "countries" aggiuntivi */}}
+        {{ range partialCached "post-countries.html" . . }}
+          {{ if not (in $countryNames .) }}
+            {{ $countryNames = $countryNames | append . }}
+          {{ end }}
+        {{ end }}
       {{ end }}
     {{ end }}
     {{ $countryNames = sort $countryNames }}
@@ -51,7 +55,7 @@
              di sotto-contare i post con spazi superflui nel front matter. */}}
         {{ $countryCount := 0 }}
         {{ range $destPages }}
-          {{ if eq (trim .Params.country " ") $country }}
+          {{ if in (partialCached "post-countries.html" . .) $country }}
             {{ $countryCount = add $countryCount 1 }}
           {{ end }}
         {{ end }}
