@@ -2382,6 +2382,7 @@ body.offcanvas-open {
   }
 
   .social-follow-image {
+    margin: 0; // .content img del tema aggiunge margin-bottom 1.5em
     width: 220px;
     height: 110px;
     object-fit: cover;
@@ -3546,5 +3547,106 @@ p a {
 
   @media (max-width: 575px) {
     padding: 1rem;
+  }
+}
+
+/* Shortcode compra-libro: striscia con copertina + bottone grande verso Amazon */
+.content .compra-libro {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, #15817f 0%, #0f5f5d 100%);
+  border-radius: 14px;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(21, 129, 127, 0.25);
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .compra-libro__cover {
+    display: block;
+    flex-shrink: 0;
+    line-height: 0;
+  }
+
+  .compra-libro__cover img {
+    display: block;
+    margin: 0; // .content img del tema aggiunge margin-bottom 1.5em
+    width: 80px;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    transform: rotate(-3deg);
+    transition: transform 0.2s ease;
+  }
+
+  .compra-libro__cover:hover img {
+    transform: rotate(0deg) scale(1.04);
+  }
+
+  .compra-libro__text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .compra-libro__title {
+    font-family: $font-secondary;
+    font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1.3;
+  }
+
+  .compra-libro__desc {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    opacity: 0.9;
+    margin-top: 0.2rem;
+  }
+
+  .compra-libro__btn {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.4rem;
+    background-color: #ffd84d;
+    color: $text-dark !important;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 50px;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+    }
+  }
+
+  // mobile: copertina + testo in riga, bottone a tutta larghezza sotto
+  @media (max-width: 575px) {
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    padding: 1rem;
+
+    .compra-libro__cover img {
+      width: 60px;
+    }
+
+    .compra-libro__title {
+      font-size: 1.05rem;
+    }
+
+    .compra-libro__btn {
+      width: 100%;
+      justify-content: center;
+    }
   }
 }

@@ -5,6 +5,10 @@
 
 <!--=================== section start ===================-->
 {{ $isJapan := or (eq .Params.country "Giappone") (in .Params.categories "Giappone in Camper") }}
+{{/* Libro del box CTA (sidebar desktop + sotto il contenuto su mobile): quello
+     indicato nel front matter (`libro:`), altrimenti sugli articoli del Giappone
+     la guida "Giappone in Camper" invece del libro di default. */}}
+{{ $bookKey := .Params.libro | default (cond $isJapan "giappone-in-camper" "") }}
 <section class="section-sm section-sm-mobile">
   <div class="container">
     <div class="row">
@@ -232,7 +236,7 @@
         {{ if $isJapan }}
         <!-- CTA libro: nella sidebar a destra su desktop (vedi col-lg-4), qui sotto il contenuto su mobile -->
         <div class="d-lg-none">
-          {{ partial "book-cta.html" (dict "key" .Params.libro) }}
+          {{ partial "book-cta.html" (dict "key" $bookKey) }}
         </div>
         {{ end }}
 
@@ -262,7 +266,7 @@
       <div class="col-lg-4" style="z-index: 3 !important;">
         <div class="sticky-top d-none d-lg-block" style="top: 2rem;">
           {{ if $isJapan }}
-          {{ partial "book-cta.html" (dict "key" .Params.libro "compact" true) }}
+          {{ partial "book-cta.html" (dict "key" $bookKey "compact" true) }}
           {{ end }}
           {{ partial "widgets/related-posts.html" . }}
         </div>

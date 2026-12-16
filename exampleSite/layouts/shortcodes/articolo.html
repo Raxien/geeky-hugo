@@ -1,0 +1,18 @@
+{{- /*
+  Link interno "sicuro" a un articolo del blog: diventa un link solo se la
+  pagina è pubblicata (non bozza, data non futura); altrimenti mostra il testo
+  senza link. Serve per collegare articoli programmati a date diverse senza
+  creare link rotti: il link compare da solo al primo build dopo la pubblicazione.
+
+  Uso: {{< articolo "dove-dormire-camper-giappone" "dove dormire in camper in Giappone" >}}
+       primo parametro = nome del file in content/<lingua>/blog/ (senza .md)
+       secondo parametro = testo del link
+*/ -}}
+{{- $file := .Get 0 -}}
+{{- $text := .Get 1 | default $file -}}
+{{- $p := site.GetPage (printf "/blog/%s" $file) -}}
+{{- if $p -}}
+<a href="{{ $p.RelPermalink }}">{{ $text }}</a>
+{{- else -}}
+{{ $text }}
+{{- end -}}

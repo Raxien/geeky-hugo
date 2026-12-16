@@ -54,6 +54,8 @@ La guida ha circa 300 pagine a colori, divise in 9 capitoli:
 
 {{< carousel images="articoli/viaggi/Screenshot 2026-12-09 alle 08.55.31-n5qx1kkg,articoli/viaggi/Screenshot 2026-12-09 alle 08.55.41-ou1hncgl,articoli/viaggi/Screenshot 2026-12-09 alle 08.55.58-0h3fvtsq,articoli/viaggi/Screenshot 2026-12-09 alle 08.56.05-c0fw2q3y,articoli/viaggi/Screenshot 2026-12-09 alle 08.56.12-q8uejzht,articoli/viaggi/Screenshot 2026-12-09 alle 08.56.21-lrp27hko,articoli/viaggi/Screenshot 2026-12-09 alle 08.56.29-ms92vv8d" >}}
 
+{{< compra-libro >}}
+
 ## Gli itinerari: tutti guidati da noi
 
 Il cuore della guida sono gli itinerari. Li abbiamo percorsi tutti con il nostro camper, lasciando sempre spazio per perdersi e cambiare programma:
@@ -85,17 +87,18 @@ Se invece avete una settimana e volete vedere solo Tokyo e Kyoto, il treno resta
 
 **Giappone in Camper** è disponibile su Amazon in versione cartacea a colori. Se la volete regalare a chi sogna il Giappone, controllate i tempi di consegna per averla in tempo per Natale.
 
-{{< sponsor
-    url="https://link.amazon/B0jgQdnsw"
-    title="Giappone in Camper"
-    description="Itinerari, regole e consigli per viaggiare su strada. La guida cartacea a colori su Amazon."
-    logo="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_400/v1796774355/giappone-in-camper-banner_mfx537.png"
-    fit="cover"
-    type="Acquistalo ora"
-    disclaimer="false"
->}}
+{{< compra-libro testo="Itinerari, regole e consigli per viaggiare su strada. La guida cartacea a colori." >}}
 
 Se volete sapere quando escono aggiornamenti, l'edizione inglese o nuovi contenuti sul Giappone, iscrivetevi alla nostra [newsletter](https://vandipety.substack.com).
+
+## Il Giappone in camper sul blog
+
+Alcuni temi della guida li abbiamo approfonditi anche qui sul blog. Se state iniziando a organizzare, partite da questi:
+
+- **Dove dormire**: {{< articolo "dove-dormire-camper-giappone" "dove dormire in camper in Giappone" >}}, {{< articolo "campeggio-libero-giappone" "campeggio libero in Giappone: si può davvero?" >}} e cosa trovate nelle [michi-no-eki](/blog/sosta-camper-in-giappone-molto-piu-di-un-parcheggio).
+- **Guidare e noleggiare**: [guidare in Giappone](/blog/guidare-in-giappone-tutto-quello-che-ce-da-sapere), {{< articolo "noleggio-camper-giappone" "noleggio camper in Giappone" >}} e {{< articolo "traghetti-giappone-camper" "traghetti in Giappone con il camper" >}}.
+- **Itinerari**: {{< articolo "itinerari-giappone-on-the-road" "gli itinerari in Giappone on the road" >}}, {{< articolo "hanami-in-camper" "l'hanami in camper" >}} e il nostro racconto di [14 giorni nel Kyushu selvaggio](/blog/giappone-kyushu-14-giorni-on-the-road-selvaggio).
+- **Con il proprio mezzo e con gli animali**: [entrare in Giappone con un veicolo senza Carnet de Passages](/blog/come-entrare-in-giappone-con-un-veicolo-senza-carnet-de-passages), [entrare in Giappone con cane o gatto](/blog/entrare-giappone-cane-gatto-evitare-quarantena) e {{< articolo "giappone-con-cane-gatto" "la vita in camper con gli animali" >}}.
 
 ## Domande frequenti
 

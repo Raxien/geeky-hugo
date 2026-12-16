@@ -1,0 +1,33 @@
+{{- /*
+  Pulsante "compra il libro": striscia compatta con copertina, una riga di
+  aggancio e un bottone grande verso Amazon. Più diretto del box {{< libro >}}
+  e del box sponsor, pensato per stare a metà e in fondo agli articoli.
+
+  Uso:
+    {{< compra-libro >}}                                   -> Giappone in Camper, testo di default
+    {{< compra-libro testo="Il capitolo 6 è tutto su dove dormire." >}}
+    {{< compra-libro libro="verso-lisola-che-ce" >}}       -> altro libro (chiave di data/libri.yaml)
+
+  Ogni click invia a Google Analytics l'evento "book_click" (libro + pagina),
+  così si vede quali articoli vendono davvero.
+*/ -}}
+{{- $key := .Get "libro" | default "giappone-in-camper" -}}
+{{- $book := index hugo.Data.libri $key -}}
+{{- if not $book -}}
+  {{- errorf "compra-libro: libro %q non trovato in data/libri.yaml (%s)" $key .Position -}}
+{{- end -}}
+{{- $testo := .Get "testo" | default $book.sottotitolo -}}
+{{- $cover := replace $book.cover "/upload/" "/upload/f_auto,q_auto:eco,w_160/" -}}
+{{- $track := printf "if(window.gtag)gtag('event','book_click',{book:'%s',page:'%s'})" $key .Page.File.ContentBaseName -}}
+<div class="compra-libro">
+  <a class="compra-libro__cover" href="{{ $book.url }}" target="_blank" rel="nofollow sponsored noopener" aria-hidden="true" tabindex="-1" onclick="{{ $track | safeJS }}">
+    <img src="{{ $cover | safeURL }}" alt="" width="80" height="117" loading="lazy" decoding="async">
+  </a>
+  <div class="compra-libro__text">
+    <span class="compra-libro__title">{{ $book.titolo }}</span>
+    <span class="compra-libro__desc">{{ $testo }}</span>
+  </div>
+  <a class="compra-libro__btn" href="{{ $book.url }}" target="_blank" rel="nofollow sponsored noopener" onclick="{{ $track | safeJS }}">
+    {{ i18n "book_buy_button" }} <i class="fas fa-arrow-right" aria-hidden="true"></i>
+  </a>
+</div>

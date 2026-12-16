@@ -31,6 +31,7 @@ giappone-in-camper:
   autori:
     - "Sara Moressa"
     - "Paolo Provera"
-  # prezzo, isbn: da aggiungere -> abilitano lo schema.org Book/Offer
+  prezzo: "29.90"
   valuta: "EUR"
+  isbn: "979-8145993080"
   formato: "Paperback"
