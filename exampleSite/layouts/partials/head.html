@@ -358,7 +358,7 @@
 
 <!-- preload hero home: la home non ha un .Params.image proprio (il blocco sopra
      non scatta), ma pesca l'immagine del primo post "featured" per il grande
-     riquadro in cima (vedi index.html, versioni desktop/mobile). È esattamente
+     riquadro in cima (vedi index.html, blocco .home-featured). È esattamente
      l'elemento che Search Console segnala come LCP sulla home mobile: senza questo
      preload viene scoperto solo quando il parser arriva al body, dopo banner/header. -->
 {{ if .IsHome }}
@@ -369,18 +369,20 @@
         {{ $cloudBase := replaceRE `,?w_[0-9]+` "" $imagePath }}
         {{ $cloudBase = replaceRE `,?dpr_[a-z0-9]+` "" $cloudBase }}
         {{ $cloudBase = replace $cloudBase " " "%20" }}
-        {{ $imgMobile := replace $cloudBase "f_auto,q_auto" "f_auto,q_auto:eco,w_600,c_limit" }}
-        {{ $imgDesktop := replace $cloudBase "f_auto,q_auto" "f_auto,q_auto:eco,w_650,c_limit" }}
-        <link rel="preload" as="image" fetchpriority="high" media="(max-width: 991px)" href="{{ $imgMobile | safeURL }}">
-        <link rel="preload" as="image" fetchpriority="high" media="(min-width: 992px)" href="{{ $imgDesktop | safeURL }}">
+        {{/* Deve combaciare ESATTAMENTE con srcset/sizes dell'<img> .hf-main in
+             index.html (blocco "In evidenza" unico): un solo preload responsive
+             invece dei due con media query della vecchia versione doppia. */}}
+        {{ $img400 := replace $cloudBase "f_auto,q_auto" "f_auto,q_auto:eco,w_400,c_limit" }}
+        {{ $img650 := replace $cloudBase "f_auto,q_auto" "f_auto,q_auto:eco,w_650,c_limit" }}
+        {{ $img1300 := replace $cloudBase "f_auto,q_auto" "f_auto,q_auto:eco,w_1300,c_limit" }}
+        <link rel="preload" as="image" fetchpriority="high" href="{{ $img650 | safeURL }}"
+          {{ printf `imagesrcset="%s 400w, %s 650w, %s 1300w"` $img400 $img650 $img1300 | safeHTMLAttr }}
+          imagesizes="(min-width: 992px) 560px, calc(100vw - 72px)">
       {{ else if fileExists (add `assets/` $imagePath) }}
         {{ $image := resources.Get $imagePath }}
-        <!-- Fill/Resize devono restare identici a quelli usati rispettivamente nel
-             blocco mobile inline di index.html e nel partial post-featured.html. -->
-        {{ $imageMobile := $image.Fill "600x200 Center webp" }}
-        {{ $imageDesktop := $image.Resize "650x webp" }}
-        <link rel="preload" as="image" fetchpriority="high" media="(max-width: 991px)" href="{{ $imageMobile.RelPermalink }}" type="image/webp">
-        <link rel="preload" as="image" fetchpriority="high" media="(min-width: 992px)" href="{{ $imageDesktop.RelPermalink }}" type="image/webp">
+        {{/* Stesso Fill usato in index.html per .hf-main. */}}
+        {{ $imageWebp := $image.Fill "650x300 Center webp" }}
+        <link rel="preload" as="image" fetchpriority="high" href="{{ $imageWebp.RelPermalink }}" type="image/webp">
       {{ end }}
     {{ end }}
   {{ end }}

@@ -1,0 +1,14 @@
+<ul class="list-inline card-meta d-flex align-items-center hf-meta">
+  {{ if .Params.country }}
+  <li class="list-inline-item d-flex align-items-center">
+    <i class="fas fa-map-pin me-2"></i>
+    {{ $link := partial "destination-link.html" .Params.country }}
+    <a class="a-country" href="{{ $link | relLangURL }}">{{ .Params.country | title }}</a>
+  </li>
+  {{ end }}
+  <li class="list-inline-item d-flex align-items-center">
+    <i class="fas fa-calendar me-2"></i>
+    <span>{{ time.Format ":date_long" .PublishDate }}</span>
+  </li>
+  {{ partial "sponsored-badge.html" . }}
+</ul>

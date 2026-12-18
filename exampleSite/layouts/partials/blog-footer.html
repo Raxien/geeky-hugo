@@ -20,7 +20,7 @@
 
 {{ if not (eq .payPal "0") }}
 
-  <div id="#donazione"></div>
+  <div id="donazione"></div>
   <div class="donation-links">
     {{ i18n "donation_intro" }} <strong class="title-border">{{ i18n "donation_item" }}</strong> {{ i18n "donation_outro" }}
     <a href='https://paypal.me/Vandipety' target="_blank" rel="nofollow noopener noreferrer" title="{{ i18n "thanks_title" }}" class="donation-link"><span>PayPal</span></a> - <a href='#donazione' target="_self" onclick="return openModal();" title="{{ i18n "thanks_title" }}" class="donation-link"><span>Satispay</span></a>
