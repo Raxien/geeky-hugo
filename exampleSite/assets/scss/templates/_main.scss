@@ -3540,7 +3540,9 @@ p a {
       text-align: center;
     }
 
-    > input[type="checkbox"] {
+    // niente [type="checkbox"] qui: PurgeCSS scarta i selettori con attributi
+    // il cui valore non compare in hugo_stats.json, e la regola sparirebbe.
+    > input {
       display: none;
     }
   }
