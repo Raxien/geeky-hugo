@@ -10,7 +10,7 @@ country: Iraq
 draft: false
 ---
 
-Ci sarebbero così tante cose da raccontare sul Kurdistan iracheno, così tante emozioni che abbiamo vissuto e per le quali **non so se troveremo mai le parole giuste.** In questa puntata di **[Direzione Giappone](/categories/direzione-giappone)** vogliamo soffermarci più sulle persone che sui luoghi, che potete invece vedere nel video in calce. Speriamo che parte delle nostre emozioni e dell'affetto ricevuto da questo popolo possa arrivare anche a voi tramite le nostre parole.
+Ci sarebbero così tante cose da raccontare sul Kurdistan iracheno, così tante emozioni che abbiamo vissuto e per le quali **non so se troveremo mai le parole giuste.** In questa puntata di **[Direzione Giappone](/blog/dall-italia-al-giappone-in-van/)** vogliamo soffermarci più sulle persone che sui luoghi, che potete invece vedere nel video in calce. Speriamo che parte delle nostre emozioni e dell'affetto ricevuto da questo popolo possa arrivare anche a voi tramite le nostre parole.
 
 ## Partiamo dal principio
 In primis **mai ci saremmo aspettati di festeggiare il Nawruz**, ovvero il capodanno persiano, una delle feste più antiche del mondo. Era il 20 marzo, diluviava senza sosta, ma per le vie di Aqrah, **una delle città più antiche del mondo sorta 5000 anni fa**, c’erano tantissime persone intente ad allestire il cibo che si sarebbe potuto mangiare dalle 18.30, per via del Ramadan che ha limitato tantissimo la festa, altrimenti protratta per giorni e giorni.

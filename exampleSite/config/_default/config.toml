@@ -5,14 +5,22 @@ summaryLength = "20"
 theme = "geeky-hugo"
 title = "Vandipety"
 
-# dateModified (schema BlogPosting) e <lastmod> sitemap ricavati dall'ultimo
-# commit git del file: così riflettono l'aggiornamento reale senza dover
-# aggiornare a mano un campo. Un "lastmod:" esplicito nel front matter vince
-# comunque (vedi [frontmatter] sotto). Netlify: se il clone è shallow e la
-# storia manca, .Lastmod ricade su .Date -> nessuna regressione.
-enableGitInfo = true
+# dateModified (schema BlogPosting) e <lastmod> sitemap: SOLO dal campo
+# "lastmod:" nel front matter, altrimenti la data di pubblicazione.
+# Prima si usava l'ultimo commit git (":git"), ma ogni modifica di massa
+# (box CTA, link, fix di template) segnava come "aggiornati" decine di articoli
+# nello stesso giorno (es. 83 il 2026-09-06): Google impara a ignorare lastmod
+# inaffidabili. Regola per quando aggiornare "lastmod:" in CLAUDE.md.
+enableGitInfo = false
+
+# Solo "categories" come tassonomia: i tag generavano una pagina /tags/<x>/
+# quasi vuota per ogni tag (usati da 1 articolo ciascuno), contenuto thin che
+# diluiva il crawl budget. Il campo "tags:" nel front matter resta comunque
+# leggibile come .Params.tags (lo usano i widget related/recommended-posts).
+[taxonomies]
+  category = "categories"
 [frontmatter]
-  lastmod = ["lastmod", ":git", "date", ":fileModTime"]
+  lastmod = ["lastmod", "date"]
 [pagination]
   pagerSize = 20
 [caches.assets]

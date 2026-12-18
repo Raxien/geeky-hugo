@@ -18,6 +18,8 @@ Il Cremlino di Kazan è un gioiello architettonico che racconta millenni di stor
 Passeggiando tra le sue mura, si può ammirare ammirare un’affascinante fusione di stili architettonici (tataro, russo ed europeo). Ogni angolo del Cremlino nasconde tesori inestimabili: dalla maestosa Torre Siuyumbike, simbolo della città e protagonista di antiche leggende, **alla splendida moschea Qol Šärif**, un capolavoro dell'architettura islamica.
 Il Cremlino di Kazan è stato teatro di numerosi eventi storici, tra cui assedi, battaglie e trattati di pace. Oggi è aperto al pubblico tutto l'anno e l’ingresso è gratuito, piacevole soprattutto in orario di tramonto per una passeggiata ricca di magia. 
 
+{{< compra-libro libro="transiberiana" testo="Kazan è una tappa della Transiberiana: la nostra guida per percorrerla in auto, camper o moto." >}}
+
 ## La Torre Siuyumbike
 Un simbolo di Kazan e una leggenda viva. Secondo la tradizione, questa torre pendente alta 58 metri fu costruita su richiesta della principessa Siuyumbike per sfuggire alle nozze forzate con Ivan il Terribile. La leggenda narra che, una volta terminata la torre, **la principessa si gettò nel vuoto**, lasciando un'impronta indelebile nella storia di Kazan. Oggi, **la Torre Siuyumbike è uno dei monumenti più visitati del Cremlino di Kazan**, un'icona della città e un simbolo di resistenza e coraggio.
 

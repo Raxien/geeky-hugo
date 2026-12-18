@@ -1,0 +1,16 @@
+{{/* true se la pagina va indicizzata. Usato da head.html (meta robots,
+     hreflang) e da sitemap.xml, così i tre restano coerenti: una pagina in
+     noindex non deve stare in sitemap né essere indicata come alternativa
+     hreflang da un'altra lingua.
+     Non indicizzabili:
+     - "robots: noindex..." nel front matter;
+     - archivi categoria con meno di $minPosts articoli: pagine thin (su .com
+       diverse categorie hanno 1-2 post finché le traduzioni non arrivano).
+       Tornano indicizzabili da sole appena superano la soglia. */}}
+{{ $minPosts := 3 }}
+{{ $ok := true }}
+{{ with .Params.robots }}{{ if in (lower .) "noindex" }}{{ $ok = false }}{{ end }}{{ end }}
+{{ if and (eq .Kind "term") (lt (len (where .Pages "Section" "in" site.Params.mainSections)) $minPosts) }}
+  {{ $ok = false }}
+{{ end }}
+{{ return $ok }}

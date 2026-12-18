@@ -14,6 +14,8 @@ A circa 20 km [dalla costa di Nagasaki](/blog/nagasaki-un-giorno-giro-isola-fant
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ### Dalla roccia disabitata al cuore nero dell’industria
 
 La trasformazione di Hashima iniziò nel **1887**, quando la **Mitsubishi Corporation** acquistò l’isola dopo la scoperta di **depositi di carbone** sotto il suo fondale. Nel tempo, l’isola venne **ampliata artificialmente** per ospitare una vera e propria cittadella: miniere, palazzi residenziali, scuole, ospedali, infrastrutture. Il tutto su appena **6,3 ettari**.

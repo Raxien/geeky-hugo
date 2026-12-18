@@ -1,0 +1,19 @@
+{{- /* URL della copertina di un libro di data/libri.yaml alla larghezza chiesta.
+     Input: dict "cover" (campo cover del libro), "width" (px, 0 = originale).
+     - URL Cloudinary (http...): trasformazione f_auto,q_auto:eco,w_<width>.
+     - Percorso in assets/ (es. images/transiberiana-on-the-road.avif):
+       ridimensionata da Hugo in WebP (Hugo legge anche AVIF), URL assoluto
+       per poterlo usare anche nello schema JSON-LD. */ -}}
+{{- $cover := .cover -}}
+{{- $w := .width | default 0 -}}
+{{- $url := "" -}}
+{{- if hasPrefix $cover "http" -}}
+  {{- $url = cond (gt $w 0) (replace $cover "/upload/" (printf "/upload/f_auto,q_auto:eco,w_%d/" $w)) $cover -}}
+{{- else -}}
+  {{- with resources.Get $cover -}}
+    {{- $img := . -}}
+    {{- if gt $w 0 }}{{ $img = .Resize (printf "%dx webp q80" $w) }}{{ else }}{{ $img = .Resize (printf "%dx webp q85" .Width) }}{{ end -}}
+    {{- $url = $img.Permalink -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

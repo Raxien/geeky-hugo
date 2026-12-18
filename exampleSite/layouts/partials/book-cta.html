@@ -18,7 +18,7 @@
 {{- $grid := .grid -}}
 {{- $compact := and .compact (not $grid) -}}
 {{- $cw := cond $compact 96 (cond $grid 100 120) -}}
-{{- $cover := replace $book.cover "/upload/" (printf "/upload/f_auto,q_auto:eco,w_%d/" (mul $cw 2)) -}}
+{{- $cover := partial "book-cover.html" (dict "cover" $book.cover "width" (mul $cw 2)) -}}
 <div class="libro-cta {{ if $grid }}h-100{{ else if $compact }}mb-4{{ else }}my-4{{ end }} p-3{{ if not $compact }} p-md-4{{ end }} border rounded d-flex gap-3 {{ if $grid }}flex-row align-items-center{{ else if $compact }}flex-column text-center align-items-center{{ else }}flex-column flex-sm-row align-items-center{{ end }}">
   {{- if $book.cover }}
   <a href="{{ $book.url }}" target="_blank" rel="nofollow sponsored noopener" class="flex-shrink-0" aria-label="{{ $book.titolo }}">
@@ -45,31 +45,10 @@
     <a href="{{ $book.url }}" target="_blank" rel="nofollow sponsored noopener" class="btn btn-primary btn-sm">{{ i18n "book_promo_button" }}</a>
   </div>
 </div>
-{{- /* Schema.org Book: emesso una sola volta per pagina (dalla variante non-compact,
-     che sugli articoli Giappone è quella mobile in-flow; sul richiamo manuale via
-     shortcode è l'unica). Evita il duplicato quando il box è reso anche nella sidebar. */ -}}
-{{- if and (or (not $compact) $grid) $book.isbn -}}
-{{- $authors := slice -}}
-{{- range $book.autori }}{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}{{ end -}}
-{{- $bookLD := dict
-  "@context" "https://schema.org"
-  "@type" "Book"
-  "name" $book.titolo
-  "author" $authors
-  "inLanguage" "it"
-  "isbn" $book.isbn
-  "bookFormat" (printf "https://schema.org/%s" ($book.formato | default "Paperback"))
-  "image" $book.cover
-  "url" $book.url
-  "offers" (dict
-    "@type" "Offer"
-    "price" $book.prezzo
-    "priceCurrency" ($book.valuta | default "EUR")
-    "availability" "https://schema.org/InStock"
-    "url" $book.url
-  )
--}}
-{{- with $book.sottotitolo }}{{ $bookLD = merge $bookLD (dict "description" .) }}{{ end -}}
-<script type="application/ld+json">{{ $bookLD | jsonify | safeJS }}</script>
+{{- /* Schema.org Book: dalla variante non-compact (sugli articoli Giappone è
+     quella mobile in-flow) o dalla griglia; partials/book-schema.html lo emette
+     una sola volta per pagina e libro, anche se c'è già un {{< compra-libro >}}. */ -}}
+{{- if or (not $compact) $grid -}}
+{{- partial "book-schema.html" (dict "page" .page "key" $key "book" $book) -}}
 {{- end -}}
 {{- end -}}

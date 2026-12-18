@@ -16,6 +16,8 @@ Ecco cosa non perdere in un giorno, con qualche consiglio speciale se vuoi viver
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## 1. Parco della Pace e Museo della Bomba Atomica
 
 Il **Parco della Pace di Hiroshima** è il cuore della memoria collettiva. Dove si pensava che nulla sarebbe più fiorito, la natura ha ripreso il proprio spazio. 

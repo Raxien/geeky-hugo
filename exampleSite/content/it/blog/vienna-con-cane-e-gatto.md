@@ -14,6 +14,8 @@ Sul web non si trovavano molte informazioni, quindi quando abbiamo parcheggiato 
 
 ![A passeggio per le vie di Vienna](https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1658858589/Articoli/vienna_2_ylelvr.jpg)
 
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## Giorno 1: Vienna con cane e gatto? Centro città poco pet friendly
 Abbiamo subito notato la presenza di molte carrozze trainate da poveri cavalli, quindi abbiamo fatto indossare {{<extLink "la museruola" "https://amzn.to/3VJfEkE">}} alla nostra rottweiler per sicurezza. Poco dopo ci ha fermati la polizia dicendoci che il nostro cane avrebbe dovuto indossare la museruola in tutto il centro di Vienna, e che avremmo trovato ancora più carrozze in centro. Dato il cielo nuvoloso e un clima non troppo caldo, la nostra scelta è stata unanime fin da subito: lasciar riposare cane e gatto in van e visitare la città da soli, tornando più volte a controllarli. 
 Abbiamo quindi deciso di visitare il {{<extLink "museo del Belvedere superiore" "https://www.belvedere.at">}} che ospita le opere di **{{< bold "Klimt">}}**. Imperdibile, siamo davvero felici di esserci immersi nelle sale del palazzo e ammirare le collezioni permanenti e quella temporanea **"Face to face"**, incentrata sulle emozioni legate alla dipendenza da alcool e la loro espressione nell'arte. Non molto distante dal museo si trova il Naschmarkt, il famoso mercato, che ospita però più ristoranti che bancarelle. Mediocre la scelta di streetfood, più che altro incentrata su kebab.

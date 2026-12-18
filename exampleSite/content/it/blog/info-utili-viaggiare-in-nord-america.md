@@ -16,6 +16,8 @@ Dopo aver attraversato [l'Eurasia fino al Giappone](/blog/dall-italia-al-giappon
  
 Se stai progettando un viaggio in camper tra Canada, USA, Messico e oltre, questa guida ti risparmierà ore di ricerche.
  
+> Fa parte delle nostre guide per il **Nord America in camper**: [Canada in camper](/destinazioni/canada/), [Messico in camper](/destinazioni/messico/), [come spedire il camper dal Giappone al Canada](/blog/spedire-camper-giappone-canada/), [l'assicurazione per Canada, USA e Messico](/blog/assicurazione-camper-canada-usa-messico/) ed [entrare in Messico in camper](/blog/entrare-in-messico-in-camper-dogane-tip-fmm/).
+
 ## Assicurazione RC per il camper straniero
  
 Trovare un'assicurazione di responsabilità civile per un veicolo straniero in Nord America non è banale: nella nostra ricerca abbiamo individuato solo due compagnie disposte ad assicurare mezzi non immatricolati localmente, e in realtà si tratta della stessa realtà con due nomi diversi.
@@ -41,7 +43,7 @@ Un dettaglio comodo: l'iscrizione non richiede VIN o targa, basta un indirizzo, 
  
 ## Assicurazione medica per viaggi lunghi
  
-Dopo aver confrontato diverse compagnie, per questo viaggio abbiamo scelto **{{< extLink "HeyMondo" "https://tinyurl.com/VandipetyAssicurazione" >}}** (abbiamo anche un codice sconto del 10%, se vi serve chiedetecelo). È una delle poche che a prezzi onesti copre fino a 3 milioni di euro di massimale ed è pensata anche per soggiorni lunghi.
+Dopo aver confrontato diverse compagnie, per questo viaggio abbiamo scelto **{{< extLink "HeyMondo" "aff:heymondo" >}}** (con il nostro link avete il 10% di sconto). È una delle poche che a prezzi onesti copre fino a 3 milioni di euro di massimale ed è pensata anche per soggiorni lunghi.
  
 Nelle versioni Top e Premium:
 - copertura acquistabile fino a 100 anni
@@ -50,7 +52,7 @@ Nelle versioni Top e Premium:
 
 
 {{< sponsor 
-    url="https://heymondo.it?utm_medium=Afiliado&utm_source=VANDIPETY&utm_campaign=PRINCIPAL&cod_descuento=VANDIPETY&ag_campaign=INPUT&agencia=SaXPQpDWZVhQgQkpyDBwl6vglf3XxokNJb2cMUHr"
+    url="aff:heymondo"
     title="HeyMondo"
     description="Ottieni lo sconto del 10% sulla tua prossima assicurazione."
     type="link affiliato"
@@ -91,7 +93,7 @@ Diverso il discorso per gli scarichi. Il sistema nordamericano prevede serbatoi 
 
 ## Internet e connettività on the road
  
-In Canada, appena si esce dalle città, la copertura diventa un'incognita reale. Stiamo usando il router di **{{< extLink "Connect PLS" "https://connectpls.com/vandipety/" >}}** con SIM virtuale, ma i problemi non sono mancati; vedremo se in USA la situazione migliora.
+In Canada, appena si esce dalle città, la copertura diventa un'incognita reale. Per i dati usiamo le eSIM di **{{< extLink "Saily" "aff:saily" >}}** (con il codice **vandipetyblog** hai il 15% di sconto, ne parliamo in {{< articolo "esim-per-viaggiare-saily" "come funzionano le eSIM per viaggiare" >}}), ma fuori dai centri abitati nessuna rete fa miracoli.
  
 Alcuni amici ci hanno consigliato **{{< extLink "Cricket Wireless" "https://www.cricketwireless.com/cell-phone-plans" >}}**, che a partire da 45 $ offre piani illimitati validi in Canada, USA e Messico. Non l'abbiamo scelto perché manca la funzione hotspot, per noi indispensabile.
 

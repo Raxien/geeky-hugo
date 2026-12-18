@@ -48,6 +48,6 @@ The nearby village of **Krapje** is a decidedly more picturesque destination, wi
 ### Jasenovac
 In the village of **Jasenovac** we wanted to pay a commemorative visit to the *concentration camp* used from 1941 to 1945 during *World War II*, the site of the extermination of Serbs, Jews, Roma and political opponents, and sadly of many children. Nothing remains on site today except an old rail track, a train, a memorial and the Memorial Museum.
 
-From here you can cross the border into Bosnia and Herzegovina. We had to continue on to the town of **Slavonski Brod** to pick up the **SIM card** that gives us {{<extLink "unlimited internet worldwide" "https://connectpls.com/vandipety/">}} (discount code: vandipety), and we crossed the border here to reach Banja Luka and continue our adventures heading east.
+From here you can cross the border into Bosnia and Herzegovina. We had to continue on to the town of **Slavonski Brod** to pick up the **SIM card** for our internet on the road (outside Europe we now use {{<extLink "Saily" "aff:saily">}} eSIMs: the code **vandipetyblog** gives you 15% off), and we crossed the border here to reach Banja Luka and continue our adventures heading east.
 
 {{< youtube2 nd61Q6SZpco>}}

@@ -19,6 +19,8 @@ Quello che si può fare è scegliere una zona e viverla bene: **per un itinerari
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Gli 11 itinerari a colpo d'occhio
 
 | Itinerario | Giorni | Km | In breve |
@@ -57,7 +59,7 @@ Se invece pensate a un viaggio in treno, partite dal nostro articolo con [itiner
 
 ## Itinerari ad anello: perché conviene
 
-Se noleggiate, un itinerario che parte e arriva nello stesso posto vi evita il supplemento per la sola andata, che può arrivare a diverse centinaia di euro. Ne parliamo in {{< articolo "noleggio-camper-giappone" "noleggio camper in Giappone" >}}.
+Se noleggiate, un itinerario che parte e arriva nello stesso posto vi evita il supplemento per la sola andata. Ne parliamo in {{< articolo "noleggio-camper-giappone" "noleggio camper in Giappone" >}}.
 
 {{< leggi-anche url="/blog/dove-dormire-camper-giappone" >}}
 

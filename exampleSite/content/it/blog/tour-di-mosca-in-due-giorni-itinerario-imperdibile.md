@@ -15,6 +15,8 @@ Ma è possibile esplorare le sue meraviglie in soli due giorni? **Assolutamente 
 
 Ecco il nostro itinerario dettagliato per non perdere le migliori attrazioni della città!
 
+{{< compra-libro libro="transiberiana" testo="Da Mosca parte la Transiberiana: la nostra guida per percorrerla on the road." >}}
+
 ## Itinerario
 
 Questo è il nostro itinerario se si ha poco tempo per visitare la capitale. 

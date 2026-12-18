@@ -2,6 +2,10 @@
 # "default" indica quale voce mostrare quando lo shortcode è usato senza argomenti.
 # Aggiungere un libro = nuova chiave con i campi sotto. I campi extra (autori,
 # prezzo, valuta, isbn, formato) alimentano lo schema.org Book/Offer.
+# cover: URL Cloudinary oppure percorso in assets/ (es. images/x.avif).
+# asin_ebook: ASIN Kindle (dal link Amazon .../dp/<ASIN>), aggiunge l'edizione ebook allo schema.
+# pagine, data (AAAA-MM-GG, prima pubblicazione) ed editore (solo se c'è un editore
+# vero; per Amazon KDP lasciare vuoto) completano lo schema Book.
 # box_sottotitolo e descrizione: usati solo dai box affiancati ({{< libri >}}) da
 # tablet in su; su mobile quei box mostrano il "sottotitolo" corto.
 default: verso-lisola-che-ce
@@ -20,6 +24,9 @@ verso-lisola-che-ce:
   valuta: "EUR"
   isbn: "979-1281033306"
   formato: "Paperback"   # schema.org bookFormat: Paperback | Hardcover | EBook | AudiobookFormat
+  pagine: 334
+  data: "2025-12-13"
+  editore: "Edizioni Vallescrivia"
 
 giappone-in-camper:
   titolo: "Giappone in Camper"
@@ -35,3 +42,41 @@ giappone-in-camper:
   valuta: "EUR"
   isbn: "979-8145993080"
   formato: "Paperback"
+  pagine: 302
+  data: "2026-12-07"
+
+transiberiana:
+  titolo: "Transiberiana on the road"
+  sottotitolo: "La guida per percorrere la Transiberiana in auto, camper o moto"
+  box_sottotitolo: "Da Mosca a Vladivostok: la guida pratica per viaggiare on the road"
+  descrizione: "La guida pratica che abbiamo scritto dopo aver percorso la Transiberiana in camper: documenti, strade, soste, costi e tappe da Mosca a Vladivostok."
+  cover: "images/transiberiana-on-the-road.avif"
+  url: "https://amzn.to/3Ec1FQh"
+  autori:
+    - "Sara Moressa"
+    - "Paolo Provera"
+  prezzo: "19.99"
+  valuta: "EUR"
+  isbn: "979-8310087668"
+  formato: "Paperback"
+  asin_ebook: "B0DZCMDQRK"
+  pagine: 84
+  data: "2025-03-05"
+
+guida-al-risparmio:
+  titolo: "Vivere e viaggiare in camper senza spendere una fortuna"
+  sottotitolo: "La nostra guida al risparmio per vivere e viaggiare in camper"
+  box_sottotitolo: "Il nostro metodo per mantenere la vita in camper"
+  descrizione: "Come risparmiavamo a casa e come gestiamo le finanze vivendo in camper: il nostro metodo punto per punto, con esercizi pratici, per viaggiare senza possedere una fortuna."
+  cover: "images/vivere-e-viaggiare-in-camper.avif"
+  url: "https://www.amazon.it/dp/B0CW1FVQQT"
+  autori:
+    - "Sara Moressa"
+    - "Paolo Provera"
+  prezzo: "10.39"
+  valuta: "EUR"
+  isbn: "979-8320685014"
+  formato: "Paperback"
+  asin_ebook: "B0CW1FVQQT"
+  pagine: 55
+  data: "2024-03-24"

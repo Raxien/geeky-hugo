@@ -248,7 +248,7 @@ If you have a few hours before your flight, stop in **Umeda**: go up the **Sky B
 - **Documents**: passport + international driving permit + visa (if required)
 
 By the way, if you want to learn more about Japanese vanlife, we've written some dedicated guides:
-- {{< extLink "Campervan stops in Japan: much more than a parking lot" "https://vandipety.it/blog/sosta-camper-in-giappone-molto-piu-di-un-parcheggio" >}} (in Italian)
+- [Campervan parking in Japan: much more than a car park](/blog/michi-no-eki-campervan-parking-japan/)
 - {{< extLink "Japanese baths: differences between onsen, sento, footbath and ofuro" "https://vandipety.it/blog/bagni-giapponesi-differenze-onsen-sento-footbath-ofuro" >}} (in Italian)
 
 ### Navigation and maps

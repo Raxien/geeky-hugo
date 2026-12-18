@@ -39,7 +39,7 @@ Since August 2025 a new route from Vladivostok to Sokcho has launched. According
 - it's possible to bring your pet on board. [Here's our guide](/blog/south-korea-from-russia-with-pets-guide/).  
 - prices seem cheaper than the well-known DuWon ferry.
 
-Since this route is completely new, we don't have any further information about it. If you want to go ahead with this ferry, we recommend contacting [Yuri](#1-contatta-yuri-il-doganiere-di-fiducia) and the ferry company in advance.
+Since this route is completely new, we don't have any further information about it. If you want to go ahead with this ferry, we recommend contacting [Yuri](#1-contact-yuri-the-trusted-customs-agent) and the ferry company in advance.
 
 {{< leggi-anche url="/blog/transiberiana-on-the-road">}}
 

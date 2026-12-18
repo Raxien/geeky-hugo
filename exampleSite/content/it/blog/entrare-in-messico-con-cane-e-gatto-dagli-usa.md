@@ -16,6 +16,8 @@ Dopo aver portato Sakè e Genepi attraverso mezzo mondo, tra quarantene evitate 
 
 Le regole sono poche e chiare. Ve le spieghiamo qui, insieme a quello che ci è successo davvero in dogana.
 
+> Questo articolo fa parte della nostra guida al **[Messico in camper](/destinazioni/messico/)**. Per il resto della burocrazia leggi come [entrare in Messico in camper tra dogane, TIP e FMM](/blog/entrare-in-messico-in-camper-dogane-tip-fmm/); per gli animali in generale la nostra [guida per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/).
+
 ## Prima di tutto: da dove viene il vostro animale?
 
 Le regole messicane distinguono in base all'**origine** dell'animale, non solo al confine da cui entrate. Un cane nato e residente negli Stati Uniti ha meno documenti da presentare rispetto a un animale europeo, come i nostri, che sta solo attraversando gli USA.
@@ -72,6 +74,8 @@ I passaggi completi sono sulla **{{< extLink "pagina SENASICA per chi lascia il 
 Microchip, passaporto europeo, antirabbica e titolazione degli anticorpi sono la base per viaggiare fuori dall'Europa con cane e gatto. Se state ancora organizzando il viaggio, trovate tutto nella nostra guida su [come viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa). E se il vostro animale è nato o è stato adottato lungo la strada, come Genepi, conviene sistemare i documenti con largo anticipo.
 
 {{< seguici-youtube >}}
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.
 
 ## Domande frequenti
 

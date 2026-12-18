@@ -14,6 +14,8 @@ Ecco una guida pratica e un po’ sentimentale per scoprire Osaka in un giorno, 
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Cosa vedere a Osaka in un giorno
 
 ### 1. Namba e il Santuario Yasaka  

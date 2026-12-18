@@ -53,7 +53,7 @@ La Corea del Sud offre un sistema sanitario di alta qualità, ma i turisti stran
 - **Emergenze mediche** con assistenza 24/7.
 - **Eventuali imprevisti** come cancellazione del viaggio o perdita di bagagli.
 
-Come sempre noi consigliamo l'assicurazione sanitaria **{{< extLink "Heymondo" "https://tinyurl.com/VandipetyAssicurazione" >}}** che copre in modo illimitato in tutto il mondo.
+Come sempre noi consigliamo l'assicurazione sanitaria **{{< extLink "Heymondo" "aff:heymondo" >}}** che copre in modo illimitato in tutto il mondo.
 
 *Disclaimer: Questo è un link affiliate, il che significa che potremmo ricevere una piccola commissione se ti registri, senza costi aggiuntivi per te.*
 
@@ -69,3 +69,5 @@ Preparare i documenti giusti è il primo passo per goderti un viaggio in Corea d
 _**Nota**: Le normative possono cambiare, quindi consulta sempre i siti ufficiali del governo sudcoreano o {{< extLink "dell’ambasciata per gli aggiornamenti più recenti" "https://www.viaggiaresicuri.it/find-country/country/KOR" >}}._
 
  
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

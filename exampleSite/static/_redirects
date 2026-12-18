@@ -16,6 +16,22 @@
 /books   /   301
 /gears   /   301
 
+# Categorie IT usate da un solo articolo, accorpate nelle macro-categorie
+# (dicembre 2026). Slug solo italiani, quindi path-only va bene.
+/categories/assicurazione/*                    /categories/nord-america-in-camper/   301
+/categories/canada-in-camper/*                 /categories/nord-america-in-camper/   301
+/categories/spedizione-camper/*                /categories/guide-pratiche/           301
+/categories/documenti-e-procedure/*            /categories/guide-pratiche/           301
+/categories/domande-frequenti/*                /categories/guide-pratiche/           301
+/categories/budget-e-spese/*                   /categories/vita-in-camper/           301
+/categories/giappone/*                         /categories/giappone-in-camper/       301
+/categories/interviste-e-storie-di-viaggio/*   /categories/interviste/               301
+
+# Accorpamento articoli "quanto costa vivere in camper" (dicembre 2026):
+# il bilancio a 4 anni e il primo anno sono confluiti nell'articolo principale.
+/blog/quanto-costa-vivere-in-camper-dopo-4-anni/*   /blog/quanto-costa-vivere-in-camper/   301
+/blog/un-anno-in-camper-quanto-costa/*              /blog/quanto-costa-vivere-in-camper/   301
+
 # Articoli con filename "copy" ripuliti (slug senza suffisso "-copy")
 /blog/direzione-giappone-24-la-valle-di-pankisi-un-viaggio-emozionante-tra-tradizioni-e-spiritualità-femminile-copy   /blog/direzione-giappone-24-la-valle-di-pankisi-un-viaggio-emozionante-tra-tradizioni-e-spiritualità-femminile/   301
 /blog/direzione-giappone-25-armenia-paese-numero-31-copy-2   /blog/cosa-vedere-a-yerevan-capitale-dell-armenia-guida-completa/   301
@@ -53,6 +69,8 @@
 /blog/prenota-i-tuoi-treni-giapponesi-con-japan-bullet-train-e-viaggia-senza-stress /blog/prenota-treni-giappone-japan-bullet-train-senza-stress 301
 /blog/Rabat-in-camper-cosa-vedere-nella-capitale-del-Marocco /blog/rabat-camper-cosa-vedere-capitale-marocco 301
 /blog/ramen-vegetariano-a-fukuoka-l-alternativa-sorprendente-al-tonkotsu /blog/ramen-vegetariano-fukuoka-alternativa-tonkotsu 301
+# Pagina /record/ dismessa (dic 2026): rimanda all'articolo sul record di Sakè
+/record/*  /blog/sake-gatto-viaggiatore-record-mondiale/  301
 /blog/sake-il-gatto-viaggiatore-da-record-mondiale /blog/sake-gatto-viaggiatore-record-mondiale 301
 /blog/viaggio-nel-cuore-di-san-pietroburgo-esplora-la-metropolitana-più-profonda-del-mondo /blog/san-pietroburgo-viaggio-metropolitana-piu-profonda-mondo 301
 /blog/slovenia-in-camper-5-giorni-tra-montagne-e-borghi-storici /blog/slovenia-camper-5-giorni-montagne-borghi-storici 301
@@ -145,7 +163,7 @@
 /categories/podcast/*  /categories/interviste-e-storie-di-viaggio/  301
 /categories/polonia-in-camper/*  /categories/europa-in-camper/  301
 /categories/portogallo-in-camper/*  /categories/europa-in-camper/  301
-/categories/record-mondiale/*  /categories/interviste-e-storie-di-viaggio/  301
+/categories/record-mondiale/*  /categories/interviste/  301
 /categories/relazioni/*  /categories/interviste-e-storie-di-viaggio/  301
 /categories/riflessioni/*  /categories/interviste-e-storie-di-viaggio/  301
 /categories/risparmiare-in-viaggio/*  /categories/vita-in-camper-e-consigli-pratici/  301

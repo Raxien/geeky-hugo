@@ -10,6 +10,11 @@
 # il cui pattern "from" corrisponde vince. Le regole più generiche (i "*" qui
 # sotto) devono quindi restare in fondo al file.
 
+# www.vandipety.com rispondeva 200 con lo stesso contenuto dell'apex (mentre
+# www.vandipety.it è già rediretto da Netlify sul dominio primario): host
+# duplicato. 301 esplicito verso l'apex, prima di ogni altra regola per dominio.
+https://www.vandipety.com/*  https://vandipety.com/:splat  301!
+
 # Netlify CMS: /admin punta all'albero della lingua del dominio richiesto.
 # NOTA: il target usa :splat (non un index.html fisso) perché Sveltia, una volta
 # caricato /admin/index.html, fa fetch relativi a se stesso per config.yml,
@@ -35,6 +40,16 @@ https://www.vandipety.com/admin/*  /en/admin/:splat   200
 # ripasserebbe dal catch-all e fallirebbe di nuovo.
 /it/404.html   /it/404.html   200
 /en/404.html   /en/404.html   200
+
+# Hub destinazione EN: da /destinazioni/<paese-it>/ a /destinations/<country>/
+# (vedi [en.permalinks] in config/_default/languages.toml). Solo .com: su .it
+# /destinazioni/ resta l'URL giusto.
+https://vandipety.com/destinazioni/canada/*       /destinations/canada/     301!
+https://vandipety.com/destinazioni/giappone/*     /destinations/japan/      301!
+https://vandipety.com/destinazioni/marocco/*      /destinations/morocco/    301!
+https://vandipety.com/destinazioni/portogallo/*   /destinations/portugal/   301!
+https://vandipety.com/destinazioni/spagna/*       /destinations/spain/      301!
+https://vandipety.com/destinazioni/*              /destinations/            301!
 
 # Redirect vecchie pagine categoria (consolidamento tassonomia) per gli slug
 # che risultano identici tra IT ed EN (es. "africa", "blog", nomi di città

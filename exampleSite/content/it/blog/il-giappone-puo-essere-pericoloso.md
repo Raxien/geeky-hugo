@@ -15,6 +15,8 @@ Oggi voglio raccontarvi qualcosa che mi è successo qualche giorno fa qui in Gia
 
 {{< indice >}}
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Una passeggiata come tante altre
 
 Era un sabato pomeriggio normale. Niente di speciale, niente di drammatico. Una di quelle giornate in cui guardi il cielo, vedi le nuvole scure e pensi: "Dai, facciamo una passeggiata veloce, prima che arrivi la pioggia." Scendeva una pioggerellina leggera, il tipo che non ti bagna davvero, che quasi nemmeno la senti. Il tipo di pioggia che ti fa pensare: "Dai, giusto un giro al sentiero e poi torniamo, non è niente."

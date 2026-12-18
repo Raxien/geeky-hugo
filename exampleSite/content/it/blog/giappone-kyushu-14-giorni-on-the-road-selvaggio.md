@@ -16,6 +16,8 @@ Se stai cercando un itinerario alternativo in Giappone, sei nel posto giusto.Ogg
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Perché scegliere il Kyushu?
 Kyushu è il volto meno conosciuto del Giappone, ma è forse l’isola più affascinante: **vulcani attivi, onsen fumanti, templi nascosti nel verde, città con storie profonde, coste mozzafiato.**
 Ed è perfetta se hai la possibilità di noleggiare un’auto o un camper, perché **molte delle sue meraviglie sono fuori dalle rotte più battute**. A proposito, scopri [tutte le informazioni per guidare in Giappone qui.](/blog/guidare-in-giappone-tutto-quello-che-ce-da-sapere) Ma niente panico: anche con i mezzi pubblici puoi organizzare tutto, soprattutto fino alla tappa a Kumamoto. Basta un po’ più di tempo, pazienza e… Google Maps (che in Giappone è davvero un grande alleato!).

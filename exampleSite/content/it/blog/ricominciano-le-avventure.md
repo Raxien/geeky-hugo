@@ -20,7 +20,7 @@ Siamo entrati {{< extLink "per la prima volta in Asia" "https://www.youtube.com/
 
 ## E ora?
 
-Le nostre avventure ricominciano esattamente da dove ci eravamo lasciati ovvero in **[Georgia](/categories/georgia)**, pronti per affrontare la difficile strada militare che collega Europa e Asia e che ci porterà al confine con la **Russia!**. 
+Le nostre avventure ricominciano esattamente da dove ci eravamo lasciati ovvero in **[Georgia](/categories/georgia-e-caucaso-in-camper/)**, pronti per affrontare la difficile strada militare che collega Europa e Asia e che ci porterà al confine con la **Russia!**. 
 
 Da qui inizierà un emozionate viaggio di 18.000 km, 7 fusi orari, 3 paesi, innumerevoli incontri e difficoltà che ci condurrà dall'altra parte del mondo!
 

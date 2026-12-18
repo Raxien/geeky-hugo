@@ -4,7 +4,7 @@ description: 'Revelstoke in camper: Mount Revelstoke National Park, Meadows in t
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T08:26:00
 categories:
-  - Canada in camper
+  - Nord America in Camper
 continent: Nord America
 country: Canada
 type: regular

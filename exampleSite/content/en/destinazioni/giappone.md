@@ -1,4 +1,5 @@
 ---
+slug: "japan"
 title: "Japan by campervan: itineraries, guides and vanlife tips | Vandipety"
 description: "Everything you need to travel Japan by campervan: customs, permits, itineraries from Osaka to Hokkaido, what to eat and practical tips from our own experience."
 heading: "Exploring Japan by campervan"

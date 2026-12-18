@@ -20,7 +20,7 @@ Il Kosovo è un paese sicuro e accogliente. Vuoi saperne di più? **Continua a l
 
 Il Kosovo si trova nei Balcani ed è la destinazione meno conosciuta e visitata di questa zona, tant'è che è difficile trovare in rete informazioni in merito a cosa visitare. In questo articolo speriamo di riuscire a condividervi **non solo informazioni utili ma anche le emozioni vissute** in questo paese meraviglioso, invogliandovi magari a partire per scoprire luoghi che meritano davvero un grande riscatto. 
 
-Vi elencheremo le nostre tappe in ordine di visita, partendo da nord dato che abbiamo attraversato la frontiera tra Kosovo e [Montenegro](/blog/montenegro-camper-itinerario-7-giorni-bellezze-paese) per poi terminare le nostre avventure e proseguire in Macedonia del Nord.
+Vi elencheremo le nostre tappe in ordine di visita, partendo da nord dato che abbiamo attraversato la frontiera tra Kosovo e {{< articolo "montenegro-camper-itinerario-7-giorni-bellezze-paese" "Montenegro" >}} per poi terminare le nostre avventure e proseguire in Macedonia del Nord.
  <!-- [Macedonia del Nord](/blog/viaggio-macedonia-del-nord-in-camper-itinerario). -->
 
 ### Pejë: un monastero, una birra e del buon formaggio
@@ -178,7 +178,7 @@ Sono presenti anche alcuni tratti di autostrada: noi abbiamo percorso quella che
 
 Nel momento in cui scriviamo sono totalmente gratuite ma non sappiamo ancora per quanto tempo. 
 
-Segnaliamo che il tratto di strada tra il border del Montenegro e il Kosovo, detto [no man's land](/blog/dogana-mauritania), è stupendo! Una strada in ottimo stato immersa nella natura. 
+Segnaliamo che il tratto di strada tra il border del Montenegro e il Kosovo, detto [no man's land](/blog/viaggio-mauritania-on-the-road-dogane/), è stupendo! Una strada in ottimo stato immersa nella natura. 
 
 ### Servizi e soste
 Noi non abbiamo avuto alcun problema nè parcheggiandoci di giorno nè dormendo in libera tutte le notti.

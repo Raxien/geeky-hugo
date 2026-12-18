@@ -29,7 +29,7 @@ Il prezzo varia in base al cambio euro-lire turche. Attualmente costa 500 Lire T
 {{< youtube2 "jCh6m8fchHI"  "Ecco il nostro ingresso e una vista del campeggio!" >}}
 
 ### Alternativa: Bosphorus Caravan Camp
-Il campeggio {{< extLink "Bosphorus Caravan Camp" "www.bosphoruscaravanpark.com/" >}} è un ottimo campeggio con vista sul mare del Bosforo. {{< extLink "Stando all’ultima recensione" "https://ioverlander.com/places/d6f945a3-ac96-49a5-9b2b-26f5a8cb06fd" >}} **costa 30 euro per 24 ore** e comprende doccia, servizio igienico, acqua, elettricità, spazzatura, WiFi e sicurezza.
+Il campeggio {{< extLink "Bosphorus Caravan Camp" "https://www.bosphoruscaravanpark.com/" >}} è un ottimo campeggio con vista sul mare del Bosforo. {{< extLink "Stando all’ultima recensione" "https://ioverlander.com/places/d6f945a3-ac96-49a5-9b2b-26f5a8cb06fd" >}} **costa 30 euro per 24 ore** e comprende doccia, servizio igienico, acqua, elettricità, spazzatura, WiFi e sicurezza.
 
 Non è tra i più economici e non è centralissimo, richiede di affidarsi a un taxi o a un mezzo pubblico per raggiungere il centro, ma è un’ottima alternativa. {{< extLink "Si trova a questo indirizzo." "https://maps.app.goo.gl/8X73GUVcRYqtQbQdA" >}}
 

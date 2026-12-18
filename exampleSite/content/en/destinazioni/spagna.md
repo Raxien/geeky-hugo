@@ -1,4 +1,5 @@
 ---
+slug: "spain"
 title: "Spain by campervan: Andalusia, itineraries and guides | Vandipety"
 description: "Travelling Spain by campervan: Andalusia, La Mancha, the north of the country, what to eat on the road and the itineraries we followed across Spain."
 heading: "Exploring Spain by campervan"

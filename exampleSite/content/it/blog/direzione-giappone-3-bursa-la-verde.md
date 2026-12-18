@@ -11,7 +11,7 @@ country: Turchia
 draft: false
 ---
 
-Terzo appuntamento di **[Direzione Giappone](/categories/direzione-giappone)** , dopo aver salutato la splendida Istanbul! 
+Terzo appuntamento di **[Direzione Giappone](/blog/dall-italia-al-giappone-in-van/)** , dopo aver salutato la splendida Istanbul! 
 
 Se avete [letto la scorsa puntata](/blog/direzione-giappone-2-istanbul-che-spettacolo) saprete che abbiamo adorato la città, ma i prezzi turistici un po' troppo alti per le nostre tasche e il clima decisamente gelido ci hanno convinti a muoverci verso sud. 
 Potevamo puntare dritti alla costa? Ovviamente no, e quindi ecco qualche deviazione che ne è valsa davvero la pena! 

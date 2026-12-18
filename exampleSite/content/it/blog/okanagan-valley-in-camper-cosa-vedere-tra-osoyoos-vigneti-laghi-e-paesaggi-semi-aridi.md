@@ -4,7 +4,7 @@ description: 'Okanagan Valley in camper: da Osoyoos al lago semi-arido, vigneti,
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/v1788917501/okanaganv-alley_gs8xju.png
 date: 2026-09-08T08:11:00.000
 categories:
-  - Canada in camper
+  - Nord America in Camper
 continent: Nord America
 country: Canada
 type: regular
@@ -16,6 +16,8 @@ language: it
 Quando si pensa al Canada, difficilmente la prima immagine che viene in mente è quella di un paesaggio semi-arido. Noi, prima di arrivare nella **Okanagan Valley**, immaginavamo soprattutto foreste, montagne, ghiacciai e grandi laghi. Poi abbiamo lasciato Vancouver e ci siamo diretti verso l'interno della British Columbia. E il paesaggio ha iniziato lentamente a cambiare. Le foreste si sono diradate, le montagne hanno lasciato spazio a colline più morbide, sono comparsi vigneti, frutteti e laghi e il verde intenso della costa ha lasciato posto a colori molto più caldi. Fino ad arrivare a **Osoyoos**, nella parte meridionale della valle, vicino al confine con gli Stati Uniti. Qui il clima è tra i più caldi e secchi del Canada e il paesaggio sembra quasi appartenere a un altro Paese. È una delle zone più sorprendenti da attraversare **in camper nella British Columbia**.
 
 {{< indice >}}
+
+> Questo articolo fa parte della nostra guida al **[Canada in camper](/destinazioni/canada/)**: itinerari, parchi, burocrazia e consigli per viaggiare con un mezzo straniero.
 
 ## Osoyoos: il paesaggio semi-arido del Canada
 

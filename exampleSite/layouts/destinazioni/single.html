@@ -48,7 +48,7 @@
       <nav aria-label="breadcrumb" class="destination-breadcrumb mb-3">
         <ol class="list-inline mb-0 small">
           <li class="list-inline-item">
-            <a href="{{ "destinazioni" | relLangURL }}">{{ i18n "destinations_breadcrumb_root" }}</a>
+            <a href="{{ with site.GetPage "/destinazioni" }}{{ .RelPermalink }}{{ end }}">{{ i18n "destinations_breadcrumb_root" }}</a>
           </li>
           <li class="list-inline-item">/</li>
           <li class="list-inline-item fw-bold">{{ $heading }}</li>

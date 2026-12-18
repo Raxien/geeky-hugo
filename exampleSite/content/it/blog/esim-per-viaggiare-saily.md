@@ -29,7 +29,7 @@ Nuovo paese, nuova frontiera, nuova SIM da cercare? Anche no. Dopo **quattro ann
 
 Tra visti, dogane, documenti e vaccinazioni di Sakè e Genepì, quando attraversiamo un confine abbiamo già parecchie cose a cui pensare. Avere internet appena arriviamo è una comodità a cui non vogliamo più rinunciare: ci serve per orientarci, cercare informazioni e lavorare anche dall'altra parte del mondo.
 
-Per questo negli **Stati Uniti** stiamo usando {{< extLink "Saily" "https://saily.com/vandipetyblog" >}}, una **eSIM per viaggiare**. Vi raccontiamo come funziona, come attivarla, quale piano scegliere e come avere il **15% di sconto** sul primo acquisto.
+Per questo negli **Stati Uniti** stiamo usando {{< extLink "Saily" "aff:saily" >}}, una **eSIM per viaggiare**. Vi raccontiamo come funziona, come attivarla, quale piano scegliere e come avere il **15% di sconto** sul primo acquisto.
 
 {{< indice >}}
 
@@ -83,10 +83,10 @@ I piani di Saily sono **piani dati**, quindi per chiamare e scrivere di solito u
 
 ## Codice sconto Saily: 15% sul primo acquisto
 
-Con il coupon **vandipetyblog** avete il **15% di sconto sul primo acquisto**, sia dall'app sia dal {{< extLink "sito" "https://saily.com/vandipetyblog" >}}. Basta inserirlo al checkout e controllare che lo sconto sia applicato prima di pagare.
+Con il coupon **vandipetyblog** avete il **15% di sconto sul primo acquisto**, sia dall'app sia dal {{< extLink "sito" "aff:saily" >}}. Basta inserirlo al checkout e controllare che lo sconto sia applicato prima di pagare.
 
 {{< sponsor
-    url="https://saily.com/vandipetyblog"
+    url="aff:saily"
     title="Saily eSIM"
     description="eSIM per viaggiare in oltre 200 destinazioni. Usate il codice vandipetyblog per il 15% di sconto sul primo acquisto."
     logo="images/sponsor/saily-icon-negative-bg.svg"

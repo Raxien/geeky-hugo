@@ -4,7 +4,7 @@ description: "Com'è davvero l'Alaska Highway? Frost heave, ghiaia, buche, canti
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T09:13:00
 categories:
-  - Alaska Highway
+  - Nord America in Camper
 continent: Nord America
 country: Alaska
 type: regular

@@ -17,6 +17,8 @@ Prepara le valigie, prendi il pupazzo preferito del tuo amico a quattro zampe e 
 
 `Fonti ufficiali: Le informazioni complete sono disponibili sul sito del Ministero dell'Agricoltura, delle Foreste e della Pesca giapponese: {{<extLink "MAFF" "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html">}}` 
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)** e delle nostre guide per **[viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**.
+
 ## Burocrazia Giapponese per Importare Animali Domestici
 Il Giappone adotta rigide misure per proteggere la sua fauna locale da malattie infettive, in particolare dalla rabbia. 
 Tali procedure di importazione, visionabili sul sito di competenza giapponese, variano a seconda del paese o della regione di esportazione. 
@@ -108,6 +110,8 @@ In Giappone è essenziale rispettare le usanze locali e l'etichetta riguardo gli
 * Raccogli gli Escrementi: Porta sempre con te sacchetti per raccogliere i bisogni del tuo animale, ma sappi che in Giappone le aree per lo smaltimento dei rifiuti sono per lo più inesistenti e dovrai attrezzarti al meglio in merito, portando i rifiuti in hotel/casa. 
 * Ristoranti: Purtroppo ad oggi non sono molti i locali che permettono di pranzare o cenare in compagnia del proprio animale domestico. Informati bene in anticipo per evitare spiacevoli sorprese. 
 * Rispetta i siti culturali: molti siti culturali in Giappone, come templi e santuari, hanno regole severe riguardo agli animali domestici. Assicurati di verificare in anticipo per assicurarti che il tuo animale domestico sia ammesso e per scoprire eventuali regole o restrizioni aggiuntive. -->
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.
 
 ## Domande frequenti
 

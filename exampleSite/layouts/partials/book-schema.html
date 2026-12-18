@@ -1,0 +1,42 @@
+{{- /* JSON-LD schema.org Book + Offer per un libro di data/libri.yaml.
+     Input: dict "page" (la pagina), "key" (chiave del libro), "book" (la voce).
+     Usato da partials/book-cta.html e dallo shortcode compra-libro: emette il
+     blocco una sola volta per pagina e libro (flag in .Store della pagina),
+     così un articolo con box laterale + compra-libro non lo duplica.
+     Serve l'isbn: senza, niente schema. */ -}}
+{{- $book := .book -}}
+{{- $flag := printf "bookSchema_%s" .key -}}
+{{- if and $book.isbn (not (.page.Store.Get $flag)) -}}
+{{- .page.Store.Set $flag true -}}
+{{- $authors := slice -}}
+{{- range $book.autori }}{{ $authors = $authors | append (dict "@type" "Person" "name" . "url" (absLangURL "about/")) }}{{ end -}}
+{{- $bookLD := dict
+  "@context" "https://schema.org"
+  "@type" "Book"
+  "name" $book.titolo
+  "author" $authors
+  "inLanguage" "it"
+  "isbn" $book.isbn
+  "bookFormat" (printf "https://schema.org/%s" ($book.formato | default "Paperback"))
+  "image" (partial "book-cover.html" (dict "cover" $book.cover "width" 0))
+  "url" $book.url
+  "offers" (dict
+    "@type" "Offer"
+    "price" $book.prezzo
+    "priceCurrency" ($book.valuta | default "EUR")
+    "availability" "https://schema.org/InStock"
+    "url" $book.url
+  )
+-}}
+{{- with $book.sottotitolo }}{{ $bookLD = merge $bookLD (dict "description" .) }}{{ end -}}
+{{- with $book.pagine }}{{ $bookLD = merge $bookLD (dict "numberOfPages" (int .)) }}{{ end -}}
+{{- with $book.data }}{{ $bookLD = merge $bookLD (dict "datePublished" .) }}{{ end -}}
+{{- with $book.asin_ebook -}}
+  {{- $editions := slice
+      (dict "@type" "Book" "bookFormat" (printf "https://schema.org/%s" ($book.formato | default "Paperback")) "isbn" $book.isbn)
+      (dict "@type" "Book" "bookFormat" "https://schema.org/EBook" "identifier" (dict "@type" "PropertyValue" "propertyID" "ASIN" "value" .) "url" (printf "https://www.amazon.it/dp/%s" .)) -}}
+  {{- $bookLD = merge $bookLD (dict "workExample" $editions) -}}
+{{- end -}}
+{{- with $book.editore }}{{ $bookLD = merge $bookLD (dict "publisher" (dict "@type" "Organization" "name" .)) }}{{ end -}}
+<script type="application/ld+json">{{ $bookLD | jsonify | safeJS }}</script>
+{{- end -}}

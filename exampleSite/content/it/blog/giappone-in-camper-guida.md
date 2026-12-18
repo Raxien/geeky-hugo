@@ -93,11 +93,13 @@ Se volete sapere quando escono aggiornamenti, l'edizione inglese o nuovi contenu
 
 ## Il Giappone in camper sul blog
 
-Alcuni temi della guida li abbiamo approfonditi anche qui sul blog. Se state iniziando a organizzare, partite da questi:
+Alcuni temi della guida li abbiamo approfonditi anche qui sul blog: li trovi tutti, insieme agli itinerari e ai racconti, nella pagina [Giappone in camper](/destinazioni/giappone/). Se state iniziando a organizzare, partite da questi:
 
 - **Dove dormire**: {{< articolo "dove-dormire-camper-giappone" "dove dormire in camper in Giappone" >}}, {{< articolo "campeggio-libero-giappone" "campeggio libero in Giappone: si può davvero?" >}} e cosa trovate nelle [michi-no-eki](/blog/sosta-camper-in-giappone-molto-piu-di-un-parcheggio).
 - **Guidare e noleggiare**: [guidare in Giappone](/blog/guidare-in-giappone-tutto-quello-che-ce-da-sapere), {{< articolo "noleggio-camper-giappone" "noleggio camper in Giappone" >}} e {{< articolo "traghetti-giappone-camper" "traghetti in Giappone con il camper" >}}.
 - **Itinerari**: {{< articolo "itinerari-giappone-on-the-road" "gli itinerari in Giappone on the road" >}}, {{< articolo "hanami-in-camper" "l'hanami in camper" >}} e il nostro racconto di [14 giorni nel Kyushu selvaggio](/blog/giappone-kyushu-14-giorni-on-the-road-selvaggio).
+- **Prima di partire**: il [visto per il Giappone](/blog/visto-giappone-italiani-guida-completa/), se il [Giappone è pericoloso](/blog/il-giappone-puo-essere-pericoloso/), la [connessione internet in viaggio](/blog/connessione-viaggio-giappone-japan-wireless/) e, se arrivate in Nord America dopo il Giappone, [come spedire il camper in Canada](/blog/spedire-camper-giappone-canada/).
+- **Città e treni**: [la metro di Tokyo con il Tokyo Metro Pass](/blog/metro-tokyo-guida-completa-risparmiare-tokyo-metro-pass/) e [come prenotare i treni in Giappone](/blog/prenota-treni-giappone-japan-bullet-train-senza-stress/).
 - **Con il proprio mezzo e con gli animali**: [entrare in Giappone con un veicolo senza Carnet de Passages](/blog/come-entrare-in-giappone-con-un-veicolo-senza-carnet-de-passages), [entrare in Giappone con cane o gatto](/blog/entrare-giappone-cane-gatto-evitare-quarantena) e {{< articolo "giappone-con-cane-gatto" "la vita in camper con gli animali" >}}.
 
 ## Domande frequenti

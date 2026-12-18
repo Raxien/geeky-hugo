@@ -14,6 +14,8 @@ Sinceramente queste parole non ci sono venute in mente quando ci abbiamo provato
 
 ![A passeggio per la Danimarca](https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1658859422/Articoli/gatto_guinzaglio_2_v7bb9k.jpg)
 
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## 10 consigli per abituare un gatto al guinzaglio
 
 1. **{{< underline "provare poco per volta">}}**: noi abbiamo iniziato con brevi passeggiate di 10-15 minuti, nelle sere settimanali in cui si trovava meno traffico per le vie della città

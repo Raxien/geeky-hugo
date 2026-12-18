@@ -4,7 +4,7 @@ description: "Dove fare benzina e dormire lungo l'Alaska Highway? Guida pratica 
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T09:21:00
 categories:
-  - Alaska Highway
+  - Nord America in Camper
 continent: Nord America
 country: Alaska
 type: regular

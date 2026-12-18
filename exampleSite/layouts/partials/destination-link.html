@@ -22,7 +22,7 @@
       {{ $hubPage = site.GetPage (printf "destinazioni/%s" $entry.hub) }}
     {{ end }}
     {{ if and $entry.hub $hubPage (gt $countryCount $hubThreshold) }}
-      {{ $href = printf "destinazioni/%s/" $entry.hub }}
+      {{ $href = strings.TrimPrefix "/" $hubPage.RelPermalink }}{{/* URL reale della lingua (EN: /destinations/<slug>/) */}}
     {{ end }}
   {{ end }}
 {{ end }}

@@ -11,7 +11,7 @@ country: Morocco
 draft: false
 ---
 
-Discovering Morocco aboard our campervan was **a decision made on the fly**. We had always been fascinated by the country but had never had the chance to visit. Then one day, while sleeping along the [Andalusian coast](https://vandipety.it/blog/andalusia-on-the-road-alla-scoperta-di-setenil-de-las-bodegas-e-ronda) (guide in Italian) and watching the border of another continent in the distance, we decided to buy ferry tickets and reach **Africa "overland."**
+Discovering Morocco aboard our campervan was **a decision made on the fly**. We had always been fascinated by the country but had never had the chance to visit. Then one day, while sleeping along the [Andalusian coast](/blog/setenil-de-las-bodegas-ronda-andalusia-campervan/) and watching the border of another continent in the distance, we decided to buy ferry tickets and reach **Africa "overland."**
 
 Our decision was certainly influenced by the more-than-positive stories of our friends Rose and Fabio from **"Giramondo ma non troppo"** (which you can {{< extLink "listen to here" "https://youtu.be/bEgypQBv2wI" "Ascolta il podcast dei Giramondo ma non troppo - un anno e mezzo in Marocco e non solo">}}), who never stopped supporting (and putting up with) us, and who gave us invaluable tips on places to [stop and visit](#our-maps). 
 

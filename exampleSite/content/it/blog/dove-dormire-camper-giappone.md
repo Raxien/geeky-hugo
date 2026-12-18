@@ -19,6 +19,8 @@ Noi ci abbiamo dormito per 15 mesi con Toto, il nostro camper, in 44 prefetture 
 
 {{< indice >}}
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Michi-no-eki: le stazioni della strada
 
 *Michi-no-eki* significa letteralmente "stazione della strada". Sono aree di sosta pubbliche lungo le strade nazionali e prefetturali, non sulle autostrade a pedaggio. Ne esistono **oltre 1.200**, dall'Hokkaidō a Okinawa.

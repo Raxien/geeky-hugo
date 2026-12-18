@@ -18,6 +18,8 @@ Se pensi che un santuario sia solo un luogo di preghiera, Kabushima ti sorprende
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## La Leggenda del Santuario di Kabushima
 
 ### Storia e Fondazione

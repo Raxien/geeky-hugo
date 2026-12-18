@@ -17,7 +17,7 @@
   {{- errorf "compra-libro: libro %q non trovato in data/libri.yaml (%s)" $key .Position -}}
 {{- end -}}
 {{- $testo := .Get "testo" | default $book.sottotitolo -}}
-{{- $cover := replace $book.cover "/upload/" "/upload/f_auto,q_auto:eco,w_160/" -}}
+{{- $cover := partial "book-cover.html" (dict "cover" $book.cover "width" 160) -}}
 {{- $track := printf "if(window.gtag)gtag('event','book_click',{book:'%s',page:'%s'})" $key .Page.File.ContentBaseName -}}
 <div class="compra-libro">
   <a class="compra-libro__cover" href="{{ $book.url }}" target="_blank" rel="nofollow sponsored noopener" aria-hidden="true" tabindex="-1" onclick="{{ $track | safeJS }}">
@@ -31,3 +31,5 @@
     {{ i18n "book_buy_button" }} <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
 </div>
+{{- /* Schema.org Book (una sola volta per pagina e libro, vedi partials/book-schema.html) */ -}}
+{{- partial "book-schema.html" (dict "page" .Page "key" $key "book" $book) -}}

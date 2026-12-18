@@ -15,4 +15,6 @@ Noi il Giappone l'abbiamo attraversato da nord a sud, dal traffico di Osaka ai v
 
 Qui trovi tutte le guide pratiche, gli itinerari e i racconti che abbiamo scritto strada facendo: dalla burocrazia doganale alle domande più assurde che ci siamo fatti noi per primi prima di partire.
 
+Se vuoi tutto in un unico posto, abbiamo raccolto 15 mesi di strada nella nostra guida: scopri cosa contiene in [Giappone in camper: la guida che avremmo voluto avere](/blog/giappone-in-camper-guida/).
+
 {{< libri "giappone-in-camper" "verso-lisola-che-ce" >}}

@@ -17,6 +17,8 @@ Il Giappone è un arcipelago lungo oltre 3.000 chilometri, e chi lo gira in camp
 
 Noi i traghetti giapponesi li abbiamo presi più volte, a partire da quello che ci ha portati in Giappone dalla Corea del Sud. Ecco come funzionano.
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Quando serve davvero il traghetto
 
 **Per l'Hokkaidō sì.** Tra Honshū e Hokkaidō non c'è un collegamento stradale, e con il camper si passa in nave. Ci sono traversate brevi dal nord di Honshū verso Hakodate e traversate lunghe, anche notturne, da porti più a sud direttamente verso l'Hokkaidō. Quelle lunghe costano di più, ma vi risparmiano giorni di guida e di autostrada.

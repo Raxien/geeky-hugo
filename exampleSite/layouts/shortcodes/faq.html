@@ -22,7 +22,7 @@
     {{- $a := trim (delimit (after 1 $parts) "\n") "\n \t\r" -}}
     {{- $aHTML := $.Page.RenderString $a -}}
     {{- $items = $items | append (dict "q" $q "a" (string $aHTML)) -}}
-  <details class="faq-item border rounded p-3 mb-2">
+  <details class="faq-item border rounded p-3 mb-2" id="{{ $q | plainify | anchorize }}">{{/* stesso id generato da indice.html (anchorize sul titolo della domanda): i link dell indice alle FAQ ora funzionano */}}
     <summary class="fw-bold" style="cursor:pointer">{{ $q }}</summary>
     <div class="faq-answer mt-2">{{ $aHTML }}</div>
   </details>

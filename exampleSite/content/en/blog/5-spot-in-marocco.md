@@ -73,7 +73,7 @@ As soon as you pass the dam and a couple of tourist resorts, you find yourself f
 
 **_Coordinates_**: {{< extLink "32.114897, -6.406328" "https://www.google.com/maps/place/32%C2%B006'53.6%22N+6%C2%B024'22.8%22W/@32.114897,-6.4089029,17z/data=!3m1!4b1!4m4!3m3!8m2!3d32.114897!4d-6.406328">}}
 
-If you get a craving for pizza, don't worry: at {{< extLink "Snack Pizzeria Slimane" " https://goo.gl/maps/u6ybUJ5bxPwFKo2b8?coh=178573&entry=tt">}} you'll find **a margherita for 22 DH, and you'll leave truly satisfied**!  
+If you get a craving for pizza, don't worry: at {{< extLink "Snack Pizzeria Slimane" "https://goo.gl/maps/u6ybUJ5bxPwFKo2b8?coh=178573&entry=tt">}} you'll find **a margherita for 22 DH, and you'll leave truly satisfied**!  
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1684676852/IMG_1300_uvyhzx.jpg">}}
 

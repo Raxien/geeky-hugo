@@ -9,6 +9,8 @@ type: regular
 ---
 Viaggiare in camper con un cucciolo? Un mix di dolcezza infinita, disastri annunciati e momenti memorabili. [Ecco cosa abbiamo imparato strada facendo](/blog/quando-il-destino-ci-ha-portato-genepi-la-nostra-storia-di-adozione-di-un-cucciolo-in-giappone)!
   
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## 1. Lo spazio è poco! Organizzati bene
 Un cucciolo esplora tutto, anche quello che non dovrebbe. **Crea una zona “sicura” tutta per lui,** con la sua copertina, una cuccia o tappetino, ciotole e qualche gioco. Niente oggetti sparsi o facili da rosicchiare!
 

@@ -68,6 +68,6 @@ L'unico modo per usare le autostrade e i ponti a pagamento in Turchia è tramite
 
 È obbligatorio effettuarlo? No, ma se doveste imbattervi in un tratto di strada a pagamento o ad attraversare un ponte è meglio averlo (costa 13 euro e parte del denaro è già predisposta per il pagamento di alcune tratte).
 
-E per questo primo appuntamento di **[Direzione Giappone](/categories/direzione-giappone/)** è tutto. Arigatou, alla prossima puntata!
+E per questo primo appuntamento di **[Direzione Giappone](/blog/dall-italia-al-giappone-in-van/)** è tutto. Arigatou, alla prossima puntata!
 
 🇮🇹 → 🇯🇵 9087 km (in linea d'aria)

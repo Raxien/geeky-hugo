@@ -18,6 +18,8 @@ Se sei un appassionato di ramen, un food traveler incuriosito, o semplicemente a
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Origini Storiche del Kitakata Ramen
 
 La storia del Kitakata ramen inizia nel **1925** con l'apertura del ristorante **Genraiken** da parte di **Bankinsei**, un giovane cinese immigrato in Giappone. Secondo la storia locale, Bankinsei arrivò in Giappone per cercare suo nonno, ma non riuscendo nell'impresa, decise di stabilirsi a Kitakata e avviare un'attività di ramen.

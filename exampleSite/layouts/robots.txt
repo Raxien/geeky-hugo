@@ -6,16 +6,15 @@
 # dopo il consolidamento in poche macro-categorie con contenuto reale, ha
 # senso lasciarle indicizzabili così possono posizionarsi per query tipo
 # "viaggio in camper marocco".
+# /about/ e /press/ NON vanno bloccate: sono le pagine E-E-A-T (chi siamo,
+# citazioni da terzi) e il blocco le faceva finire "indicizzate ma bloccate",
+# senza contenuto leggibile. Le pagine da tenere fuori dall'indice (es.
+# /la-nostra-carta/) usano "robots: noindex" nel front matter: un Disallow qui
+# impedirebbe a Google di leggere proprio quel noindex.
 User-agent: *
 Disallow: /includes/
-Disallow: /about/
-Disallow: /press/
-Disallow: /la-nostra-carta/
 
 User-agent: Googlebot
 Allow: /includes/
-Disallow: /about/
-Disallow: /press/
-Disallow: /la-nostra-carta/
 
 Sitemap: {{ site.BaseURL }}sitemap.xml

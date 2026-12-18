@@ -4,7 +4,7 @@ description: 'Top of the World Highway in camper: itinerario da Dawson City a Ch
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T09:38:00
 categories:
-  - Canada in camper
+  - Nord America in Camper
 continent: Nord America
 country: Canada
 type: regular

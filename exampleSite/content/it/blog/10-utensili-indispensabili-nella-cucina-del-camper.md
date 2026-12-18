@@ -11,7 +11,7 @@ Da quando il van è diventato la nostra casa abbiamo dovuto imparare a vivere in
 
 ## Preparare ogni giorno colazione, pranzo e cena?
 Hai capito bene! **Questa casa non è un albergo**, direbbe qualcuno.
-Questa casa è un van con cucina, mangiare fuori ha un costo che al momento ruberebbe le finanze dedicate al viaggio (che trovi [nell'articolo dedicato](/blog/un-anno-in-camper-quanto-costa)) e quindi, anche senza grembiuli, mettiamoci ai fornelli!
+Questa casa è un van con cucina, mangiare fuori ha un costo che al momento ruberebbe le finanze dedicate al viaggio (che trovi [nell'articolo dedicato](/blog/quanto-costa-vivere-in-camper/)) e quindi, anche senza grembiuli, mettiamoci ai fornelli!
 
 ## Less is more: la regola vincente
 Se sei mai salito su di un camper/van, se hai mai provato la cucina da campeggio o se hai visto come ci si muove in un semplice monolocale e soprattutto se ti accontenti di un piatto semplice ma cucinato con amore per nutrirti al meglio allora saprai che **non servono chissà quali ingredienti** o quali utensili da chef stellato. 

@@ -18,6 +18,8 @@ Tra i tanti festival estivi, **tre in particolare spiccano** per originalità, s
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## 1. Obon Festival – Sapporo (metà agosto)
 
 ### La Festa degli Antenati

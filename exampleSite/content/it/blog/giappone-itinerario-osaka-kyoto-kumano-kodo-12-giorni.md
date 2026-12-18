@@ -19,6 +19,8 @@ Che tu scelga **treno, camper o auto**, ogni giorno ha un ritmo diverso: dalla s
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Itinerario: come leggere questa guida
 
 Questo itinerario è organizzato **giorno per giorno** e include:

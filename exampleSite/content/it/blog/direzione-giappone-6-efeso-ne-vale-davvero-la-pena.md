@@ -11,7 +11,7 @@ country: Turchia
 draft: false
 ---
 
-Continuano le nostre avventure e in quest'episodio di **[Direzione Giappone](/categories/direzione-giappone)**, sempre dalla Turchia, siamo arrivati **in una delle località più turistiche del paese ovvero Efeso**! Ma varrà il caro prezzo oppure conviene puntare **a qualcosa di meglio** li vicino?
+Continuano le nostre avventure e in quest'episodio di **[Direzione Giappone](/blog/dall-italia-al-giappone-in-van/)**, sempre dalla Turchia, siamo arrivati **in una delle località più turistiche del paese ovvero Efeso**! Ma varrà il caro prezzo oppure conviene puntare **a qualcosa di meglio** li vicino?
 
 ## Efeso e l'imponente biblioteca di Celso
 Poter varcare la soglia di Efeso di prima mattina, ammirare la biblioteca di Celso, immaginarne i 12000 volumi in pergamene, sedere sugli spalti che un tempo permettevano l’accesso a 24000 persone, camminare lungo la via all’epoca costellata di negozi e sentir risuonare solo l’eco dei nostri passi non ha avuto prezzo, se non quello del biglietto ovviamente, **un po’ troppo caro secondo noi per gli standard turchi.**

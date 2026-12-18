@@ -17,6 +17,8 @@ La risposta breve è no: **in Giappone il campeggio libero come lo intendiamo in
 
 La risposta lunga, però, è più interessante. Perché in Giappone in camper si dorme benissimo, e quasi sempre gratis. Basta sapere dove, e come comportarsi.
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Perché in Giappone il campeggio libero non funziona
 
 Il Giappone è un Paese ordinato, densamente abitato e molto attento allo spazio comune. Un veicolo fermo a bordo strada per la notte, con la roba fuori, viene visto come un disturbo. E in un Paese dove la gente si fa scrupolo anche di parlare a voce alta sul treno, il disturbo è la cosa da evitare per eccellenza.

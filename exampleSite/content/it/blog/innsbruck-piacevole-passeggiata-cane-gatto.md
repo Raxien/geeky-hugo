@@ -11,6 +11,8 @@ type: regular
 
 Innsbruck è stata la prima cittadina austriaca che abbiamo visitato con i nostri animali non appena varcato il confine italiano. Abbiamo comprato qualche yogurt a Vipiteno e poi via, superato il Brennero, ci siamo lasciati l'Italia alle spalle. Parcheggiato il van in una viuzza residenziale con case colorate da un lato e ville d'epoca dall'altro, ci siamo avventurati in una passeggiata con Olimpia e Sakè per le vie di Innsbruck. 
 
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## Una passeggiata ad Innsbruck con cane e gatto 
 Abbiamo iniziato il nostro tour della città dal parco del Palazzo Imperiale che offre un giardino piuttosto grande, ben curato, con alberi secolari, un laghetto con anatre, aiuole colorate e numerose panchine. Davvero un bel posticino dove rilassarsi e magari leggere un libro.
 Passando davanti al Palazzo Imperiale e girando sulla destra ci si addentra nel cuore del centro storico, fino ad arrivare al "Tettuccio Dorato" che si affaccia sulla piazza con la Torre Civica. Le facciate dei palazzi sono davvero ben curate e ci sono numerosi negozi, anche di prodotti tipici. Abbiamo proseguito la nostra passeggiata di Innsbruck con cane e gatto verso la statua di Sant'Anna, ammirando i palazzi e le vetrine lungo "Marie Theresien Strasse" fino a raggiungere l'Arco di Trionfo. A questo punto, essendo una giornata soleggiata, girandoci indietro ci si è aperto uno scenario spettacolare davanti agli occhi: le montagne a fare da sfondo a tutti i bellissimi edifici.

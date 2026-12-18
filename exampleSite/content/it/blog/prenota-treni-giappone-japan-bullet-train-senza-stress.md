@@ -12,6 +12,8 @@ country: Giappone
 Stai pianificando un viaggio in Giappone e vuoi esplorare **le meraviglie del paese a bordo dei famosi treni Shinkansen?** {{< extLink "Japan Bullet Train" "https://www.japan-bullettrain.com/?via=vandipety">}} è la soluzione ideale per prenotare i tuoi biglietti in modo semplice, veloce e senza stress,  combinando l'efficienza dei treni giapponesi con la comodità di una prenotazione online senza problemi.
 Infatti, che tu sia un turista, un professionista in viaggio d'affari o faccia parte di un gruppo, **il team di Japan Bullet Train è pronto ad assisterti nel trovare le migliori opzioni di trasporto in tutto il Giappone.**
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Perché Scegliere Japan Bullet Train?
 
 1. Prenotazione Online Semplice e Veloce: **Dimentica le code alle biglietterie.** Prenota i tuoi biglietti comodamente online, da casa o ovunque ti trovi.

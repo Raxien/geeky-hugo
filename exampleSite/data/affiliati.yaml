@@ -1,0 +1,21 @@
+# Link affiliati in UN solo posto. Negli articoli NON scrivere l'URL a mano:
+#   {{< extLink "HeyMondo" "aff:heymondo" >}}
+#   {{< sponsor url="aff:heymondo" title="HeyMondo" ... >}}
+# Se un link affiliato cambia, si modifica solo qui (anche static/admin/shortcodes.js
+# per il CMS usa "aff:heymondo").
+heymondo:
+  nome: "HeyMondo"
+  url: "https://u.gy/vandipetyAssicurazioneHeyMondo"
+  note: "Assicurazione sanitaria e di viaggio: l'unica che consigliamo."
+saily:
+  nome: "Saily"
+  url: "https://saily.com/vandipetyblog"
+  codice: "vandipetyblog"
+  sconto: "15% sul primo acquisto"
+  note: "eSIM per viaggiare, da consigliare soprattutto fuori dall'Europa (in UE basta il roaming)."
+japanroadtrip:
+  nome: "Japan Road Trip"
+  url: "https://japanroadtrip.com/en?mode=vehicles"
+  codice: "VANDIPETY5"
+  sconto: "5% sul noleggio"
+  note: "Noleggio camper in Giappone: lo sconto si ottiene solo con il codice (il link non traccia)."

@@ -1,0 +1,68 @@
+{{ define "main" }}
+{{/* Archivio categoria (/categories/<slug>/). Sostituisce per le categorie il
+     _default/list.html del tema, che aveva solo un H2 "Risultati per <x>"
+     (sembrava una pagina di ricerca interna, e in italiano anche su .com),
+     nessun H1 e nessun testo proprio.
+     - H1: "heading" dal front matter di content/<lingua>/categories/<slug>/_index.md,
+       altrimenti il nome della categoria.
+     - Intro: il corpo di quel _index.md (2-3 paragrafi con link alle guide).
+     - Title/description SERP: seo_title/description dello stesso file (head.html).
+     - Paginatore condiviso con head.html, vedi partials/list-paginator.html. */}}
+{{ $paginator := partial "list-paginator.html" . }}
+<section class="section">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="section-title">
+          <h1 class="h3 title-border">{{ with .Params.heading }}{{ . }}{{ else }}{{ .Title | markdownify }}{{ end }}</h1>
+        </div>
+        {{ if and .Content (eq $paginator.PageNumber 1) }}
+        <div class="content mb-5">
+          {{ .Content }}
+        </div>
+        {{ end }}
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-lg-8 mb-5 mb-lg-0">
+        <div class="border mb-5 pt-4 rounded">
+          <div class="row mx-0 g-5">
+            {{ range $paginator.Pages }}
+            <div class="col-sm-6 mb-4">
+              {{ .Render "post" }}
+            </div>
+            {{ end }}
+          </div>
+        </div>
+
+        {{ if gt $paginator.TotalPages 1 }}
+        <nav aria-label="Page navigation">
+          <ul class="pagination align-items-center justify-content-center">
+            {{ if $paginator.HasPrev }}
+            <li class="page-item prev d-flex align-items-center">
+              <a class="page-link" href="{{ $paginator.Prev.URL }}"><i class="fas fa-arrow-left me-3"></i>{{ i18n "pagination_prev" }}</a>
+            </li>
+            {{ end }}
+            {{ range $paginator.Pagers }}
+            <li class="page-item">
+              <a href="{{ .URL }}" class="page-link {{ if eq . $paginator }}active{{ end }}">{{ .PageNumber }}</a>
+            </li>
+            {{ end }}
+            {{ if $paginator.HasNext }}
+            <li class="page-item next d-flex align-items-center">
+              <a class="page-link arrow" href="{{ $paginator.Next.URL }}">{{ i18n "pagination_next" }}<i class="fas fa-arrow-right ms-3"></i></a>
+            </li>
+            {{ end }}
+          </ul>
+        </nav>
+        {{ end }}
+      </div>
+
+      <aside class="col-lg-4">
+        {{ $widget:= site.Params.widgets.sidebar }}
+        {{ partialCached "widgets/widget-wrapper" ( dict "Widgets" $widget "Scope" . )}}
+      </aside>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -15,6 +15,8 @@ Prima della guerra, Nagasaki era un importante centro industriale e portuale: da
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## La tragedia del 9 agosto 1945
 
 Alle 11:02 del mattino, la bomba al plutonio soprannominata “Fat Man” esplose a circa 470 metri d’altezza sopra il quartiere Urakami, cuore industriale di Nagasaki. **L’esplosione rase al suolo 6,7 km² di città**, causando la morte immediata di circa 35.000-40.000 persone e ferendone oltre 55.000; il numero totale di vittime, comprese quelle decedute nei mesi successivi per le radiazioni, è stimato intorno alle 80.000. 

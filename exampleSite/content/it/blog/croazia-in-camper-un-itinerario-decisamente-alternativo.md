@@ -47,6 +47,6 @@ Il vicino villaggio di **Krapje** è una meta decisamente più pittoresca, carat
 ### Jasenovac 
 Nel villaggio di **Jasenovac** abbiamo voluto effettuare una visita commemorativa al *Campo di Concentramento* utilizzato dal 1941 al 1945 durante la *Seconda Guerra Mondiale*, teatro dello sterminio di serbi, ebrei, zingari e oppositori politici e purtroppo di numerosi bambini. Sul luogo oggi non rimane nulla, se non una vecchia rotaia, un treno, un memoriale e il Museo Commemorativo.
 
-Da qui si può attraversare la dogana per raggiungere la Bosnia ed Erzegovina. Noi abbiamo dovuto proseguire verso il paese di **Slavonski brod** per ritirare la **sim** che ci permette di avere {{<extLink "Internet illimitato in tutto il mondo" "https://connectpls.com/vandipety/">}} (codice sconto: vandipety) e abbiamo attraversato qui la frontiera per raggiungere Banja Luka e continuare le nostre avventure verso Est. 
+Da qui si può attraversare la dogana per raggiungere la Bosnia ed Erzegovina. Noi abbiamo dovuto proseguire verso il paese di **Slavonski brod** per ritirare la **sim** per avere internet in viaggio (oggi fuori dall'Europa usiamo le eSIM di {{<extLink "Saily" "aff:saily">}}, con il codice **vandipetyblog** hai il 15% di sconto) e abbiamo attraversato qui la frontiera per raggiungere Banja Luka e continuare le nostre avventure verso Est. 
 
 {{< youtube2 nd61Q6SZpco>}}

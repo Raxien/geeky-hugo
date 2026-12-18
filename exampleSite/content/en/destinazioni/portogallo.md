@@ -1,4 +1,5 @@
 ---
+slug: "portugal"
 title: "Portugal by campervan: Porto, itineraries and guides | Vandipety"
 description: "Travelling Portugal by campervan: Porto in a day, the north of the country, full itineraries and practical tips for planning a trip along the Atlantic coast."
 heading: "Exploring Portugal by campervan"

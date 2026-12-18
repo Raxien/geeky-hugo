@@ -4,7 +4,7 @@ description: 'Alaska Highway in camper: 2.232 km da Dawson Creek a Delta Junctio
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T09:04:00
 categories:
-  - Alaska Highway
+  - Nord America in Camper
 continent: Nord America
 country: Alaska
 type: regular

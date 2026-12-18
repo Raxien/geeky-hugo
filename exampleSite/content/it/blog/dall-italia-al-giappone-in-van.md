@@ -58,7 +58,7 @@ A quel punto, cartina alla mano, abbiamo solo deciso di affrontare il percorso d
 Potevamo puntare dritto e accorciare le distanze? Certo che no! Eccovi quindi un ulteriore, bizzarro, itinerario in stile Vandipety.
 
 `Aggiornamento` 
-A differenza di quanto avevemo preventivato abbiamo deciso di modificare alcune parti del nostro viaggio. Abbiamo deciso di rimandare [la visita del Kirghizistan](#4-kazakistan-e-Kirghizistan) ma di aggiungere [la visita di San Pietroburgo](#3-russia). Trovi le motivazioni nei paragrafi dedicati.
+A differenza di quanto avevemo preventivato abbiamo deciso di modificare alcune parti del nostro viaggio. Abbiamo deciso di rimandare [la visita del Kirghizistan](#4-kazakistan-e-kirghizistan) ma di aggiungere [la visita di San Pietroburgo](#3-russia). Trovi le motivazioni nei paragrafi dedicati.
 
 ### 1. Turchia
 Sarà il primo paese da attraversare, **partendo da Edirne per raggiungete Istanbul**, attraversare il Bosforo ed entrare ufficialmente in Asia, terzo continente visitato on the road! Prima punteremo verso sud per visitare la costa mediterranea, **poi andremo verso la Cappadocia** e l'interno della Turchia, fino a spingerci **nel profondo est del paese a un passo dall'Iraq e Iran.**
@@ -128,7 +128,7 @@ Per tutto Aprile usciranno due vlog a settimana sul nostro canale ({{<extLink "i
 Insieme ai vlog usciranno dei "mini vlog da 60 secondi" sia su {{<extLink "YouTube come short" "https://www.youtube.com/channel/UCH3tGEnOnx6ql48zZTSiFvw?sub_confirmation=1">}} che su {{<extLink "Instagram come reel " "https://www.instagram.com/vandipety/">}}, per raccontare un po' più "brevemente" questa grande avventura!
 
 ### Blog
-Apre ufficialmente la rubrica **[Direzione Giappone](/categories/direzione-giappone)**, una serie di articoli in cui vi racconteremo aneddoti e informazioni utili su questo grande viaggio!
+Apre ufficialmente la rubrica **[Direzione Giappone](/destinazioni/giappone/)**, una serie di articoli in cui vi racconteremo aneddoti e informazioni utili su questo grande viaggio!
 
 Cosa ne dici, viaggerai con noi in questa folle avventura? 
 

@@ -96,6 +96,10 @@ en:
   Canada:
     hub: canada
     fallback_category_slug: north-america-by-campervan
+  Mexico:
+    fallback_category_slug: north-america-by-campervan
+  United States:
+    fallback_category_slug: north-america-by-campervan
   South Korea:
     fallback_category_slug: south-korea-by-campervan
   Morocco:

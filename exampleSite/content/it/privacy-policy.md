@@ -1,16 +1,16 @@
 ---
 title: Privacy Policy
-description: this is meta-description
+description: "Informativa sulla privacy di vandipety.it: quali dati raccogliamo, come li usiamo e come esercitare i tuoi diritti."
 ---
 # Informativa sulla privacy
 
-Questa privacy policy contiene informazioni importanti sul trattamento e sulla tutela dei dati personali degli Utenti del sito [www.vandipety.it](www.vandipety.it "www.vandipety.it").
+Questa privacy policy contiene informazioni importanti sul trattamento e sulla tutela dei dati personali degli Utenti del sito [www.vandipety.it](https://vandipety.it/).
 
 I dati raccolti tramite il sito sono trattati secondo i principi di correttezza, liceità, trasparenza, limitazione delle finalità e della conservazione, minimizzazione ed esattezza, integrità e riservatezza, come previsto dal Regolamento UE 679/2016 (GDPR).
 
 ##### **Titolare del trattamento dei Dati**
 
-Titolare del trattamento dei dati è **Sara Moressa** – Torino, P. IVA 03471440044, mail [staff@vandipety.it](staff@vandipety.it "staff@vandipety.it"), pec: [sara.moressa@pec.it](sara.moressa@pec.it "sara.moressa@pec.it").
+Titolare del trattamento dei dati è **Sara Moressa** – Torino, P. IVA 03471440044, mail [staff@vandipety.it](mailto:staff@vandipety.it), pec: [sara.moressa@pec.it](mailto:sara.moressa@pec.it).
 
 ##### **Sito Web**
 
@@ -166,7 +166,7 @@ I dati potrebbero essere resi accessibili per un obbligo di legge, che può comp
 
 I dati potrebbero essere visibili alla figura del social media manager o ad un consulente/tecnico informatico che debba operare per la riparazione/manutenzione degli strumenti informatici o per la ordinaria manutenzione del sito.
 
-Per ogni informazione potete scrivere via mail, all’indirizzo: [staff@vandipety.it]().
+Per ogni informazione potete scrivere via mail, all’indirizzo: [staff@vandipety.it](mailto:staff@vandipety.it).
 
 ##### **Trasferimento dei dati personali**
 
@@ -202,7 +202,7 @@ j) proporre reclamo ad un’Autorità di controllo.
 
 ##### **Modalità di esercizio dei diritti**
 
-Per l’esercizio dei suddetti diritti o per ricevere chiarimenti o altre informazioni in merito al trattamento dei dati personali, è possibile scrivere all’indirizzo e-mail [staff@vandipety.it](staff@vandipety.it "staff@vandipety.it") sarà data una risposta entro 30 giorni.
+Per l’esercizio dei suddetti diritti o per ricevere chiarimenti o altre informazioni in merito al trattamento dei dati personali, è possibile scrivere all’indirizzo e-mail [staff@vandipety.it](mailto:staff@vandipety.it) sarà data una risposta entro 30 giorni.
 
 Se si intende proporre un reclamo all’Autorità Garante, è possibile visitare il sito [https://www.garanteprivacy.it/home/diritti/come-agire-per-tutelare-i-tuoi-dati-personali,]() per ogni informazione.
 

@@ -1,0 +1,26 @@
+{{/* Unica fonte del paginatore per le pagine elenco paginate (home, archivi
+     categoria, sezione blog). Serve in DUE punti: nel template che stampa la
+     lista e in head.html (robots noindex + canonical sulle pagine /page/N/).
+     Hugo memorizza il paginatore della pagina alla prima chiamata a .Paginate:
+     se head.html e il template lo chiedessero con argomenti diversi, il secondo
+     riceverebbe quello sbagliato (o un errore). Passando sempre da qui gli
+     argomenti sono identici per costruzione.
+     Restituisce il *Pager, oppure false per le pagine non paginate (mai
+     chiamare .Paginate su quelle: creerebbe URL /page/N/ indesiderati). */}}
+{{ $paginator := false }}
+{{ if .IsHome }}
+  {{/* Home: i primi 5 featured stanno nel blocco "in evidenza" in alto, quindi
+       sono esclusi dalla lista degli ultimi articoli. Prima pagina più corta
+       (12 invece di 20): meno DOM e meno immagini al primo caricamento su
+       mobile; "Mostra altro" carica le successive. */}}
+  {{ $featuredPosts := where (where (where site.RegularPages "Type" "featured") "Draft" "!=" true) "Lang" .Lang }}
+  {{ $excludedPermalinks := slice }}
+  {{ range first 5 $featuredPosts }}
+    {{ $excludedPermalinks = $excludedPermalinks | append .RelPermalink }}
+  {{ end }}
+  {{ $remainingPosts := where (where (where (where site.RegularPages "Section" "in" site.Params.mainSections) "Draft" "!=" true) "Lang" .Lang) "RelPermalink" "not in" $excludedPermalinks }}
+  {{ $paginator = .Paginate $remainingPosts 12 }}
+{{ else if or (eq .Kind "term") (and (eq .Kind "section") (in site.Params.mainSections .Section)) }}
+  {{ $paginator = .Paginate (where .Data.Pages "Section" "in" site.Params.mainSections) }}
+{{ end }}
+{{ return $paginator }}

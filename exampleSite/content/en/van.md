@@ -11,7 +11,7 @@ The {{<extLink "Roadcar 540" "https://www.roadcar-mobile.de/it/modelli/roadcar/r
 We were, and still are, missing those two or three things to make it perform the way we need. Only by actually living on board and weighing every truly necessary need did we decide whether or not to invest in certain accessories, without chasing trends or flashy upgrades.
 We also didn't want to replace the original accessories right away, preferring to use them until the very end to avoid pointlessly wasteful purchases.
 
-On this page you'll find all the [information](#il-van-in-breve) about our van, [the story](#storia-e-evoluzione-del-van) of its evolution, and all the [costs incurred](#i-costi-nel-dettaglio) (purchase and maintenance).
+On this page you'll find all the [information](#the-van-in-brief) about our van, [the story](#history-and-evolution-of-the-van) of its evolution, and all the [costs incurred](https://vandipety.it/van/#i-costi-nel-dettaglio) (purchase and maintenance).
 
 ##### The Van in brief
 

@@ -1,0 +1,7 @@
+{{- /* "aff:<chiave>" -> URL da data/affiliati.yaml; qualsiasi altro URL resta com'è. */ -}}
+{{- $u := trim (string .) " " -}}
+{{- if hasPrefix $u "aff:" -}}
+  {{- $key := strings.TrimPrefix "aff:" $u -}}
+  {{- with index hugo.Data.affiliati $key }}{{ $u = .url }}{{ else }}{{ errorf "affiliato %q non trovato in data/affiliati.yaml" $key }}{{ end -}}
+{{- end -}}
+{{- return $u -}}

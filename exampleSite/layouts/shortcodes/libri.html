@@ -8,7 +8,7 @@
 <div class="row g-3 my-4">
 {{- range .Params }}
   <div class="col-md-6">
-    {{ partial "book-cta.html" (dict "key" . "grid" true) }}
+    {{ partial "book-cta.html" (dict "key" . "grid" true "page" $.Page) }}
   </div>
 {{- end }}
 </div>

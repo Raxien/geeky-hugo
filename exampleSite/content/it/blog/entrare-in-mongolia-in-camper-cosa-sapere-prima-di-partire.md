@@ -75,9 +75,7 @@ Per l'acqua da bere in totale sicurezza, la soluzione più semplice resta compra
 
 ## Assicurazione sanitaria di viaggio
 
-Un viaggio come questo, lontano da ospedali e con distanze enormi tra un centro abitato e l'altro, è il momento giusto per non risparmiare sull'assicurazione sanitaria. Noi viaggiamo con Heymondo:
-
-\*[LINK AFFILIATO HEYMONDO DA INSERIRE]\*
+Un viaggio come questo, lontano da ospedali e con distanze enormi tra un centro abitato e l'altro, è il momento giusto per non risparmiare sull'assicurazione sanitaria. Noi viaggiamo con **{{< extLink "HeyMondo" "aff:heymondo" >}}**, l'assicurazione che usiamo in tutto il mondo.
 
 ## In sintesi: la checklist prima di partire
 

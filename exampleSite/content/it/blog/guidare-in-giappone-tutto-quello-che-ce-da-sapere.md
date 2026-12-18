@@ -13,6 +13,8 @@ libro: giappone-in-camper
 ---
 Guidare in Giappone può sembrare complicato, ma con le giuste informazioni diventa un'esperienza entusiasmante, comoda e spesso l'unico modo per esplorare le aree più remote. Dalle montagne dello Shikoku ai piccoli villaggi del Kyushu, avere un mezzo proprio può fare la differenza. Ecco tutto ciò che c'è da sapere prima di mettersi al volante.
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## 1. Serve la patente internazionale
 Per guidare in Giappone **è necessaria una patente internazionale (IDP) conforme alla Convenzione di Ginevra del 1949**, che si ottiene in Italia tramite la Motorizzazione. Scopri come ottenere la patente internazionale [sul nostro articolo dedicato.](/blog/patente-internazionale-guida-completa-requisiti-costi)
 

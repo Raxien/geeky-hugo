@@ -15,6 +15,8 @@ Prima di raccontarti la nostra avventura ti segnaliamo un paio di informazioni u
 
 ![Riva Lago di Braies](https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1657873911/Articoli/Riva_del_lago_di_Braies.jpg)
 
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## In gita al lago di Braies con cane e gatto
 Noi abbiamo deciso di fermarci a dormire a bordo del nostro van in uno spiazzo libero ad una quindicina di minuti dai parcheggi vicini al lago. Di buon mattino abbiamo raggiunto il parcheggio adibito ai camper (il più vicino al sito, con tariffa 8 euro per 3 ore, 25 euro giornaliero). Alle 8 del mattino iniziavamo la nostra avventura: pochissime persone, clima fresco ideale, prime luci del sole ad illuminare la valle. Avendo con noi Olimpia e Sakè non potevamo fare scelta migliore. Alle 10, quando finivamo la nostra passeggiata, il pontile famoso per le foto più postate sui social era affollatissimo, iniziavano a crearsi code di persone per affittare la barchetta, il parcheggio era al completo e lungo la strada si era creata una colonna di auto di circa 5 chilometri. Devi tener conto che era venerdì 3 giugno, quindi giornata di ponte. Cerca di pianificare al meglio la tua gita se pensi di andare nei weekend o durante le festività.
 

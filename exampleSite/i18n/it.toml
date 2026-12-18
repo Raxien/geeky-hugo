@@ -44,7 +44,7 @@ other = "Di seguito puoi consultare comodamente le mappe relative al nostro viag
 other = "⚠️ in merito agli spot segnati non assicuriamo che esistano ancora! Si prega di mantenere il sito pulito e rispettare le regole.<br><br>Vandipety non si assume alcuna responsabilità derivante dall'utilizzo delle informazioni fornite nel presente."
 
 [assicurazione_text]
-other = "Per viaggiare noi ci assicuriamo con <a href='https://tinyurl.com/VandipetyAssicurazione' target='_blank' rel='nofollow noopener noreferrer' title=\"L'assicurazione giusta per i nomadi digitali\"><span>Heymondo</span></a> che offre grandi benefici e una sottoscrizione mensile che può esser cancellata in qualsiasi momento."
+other = "Per viaggiare noi ci assicuriamo con <a href='{{ .URL }}' target='_blank' rel='nofollow noopener noreferrer' title=\"L'assicurazione giusta per i nomadi digitali\"><span>Heymondo</span></a> che offre grandi benefici e una sottoscrizione mensile che può esser cancellata in qualsiasi momento."
 
 [revolut_title]
 other = "Revolut, la carta giusta per viaggiare senza pensieri"
@@ -337,7 +337,7 @@ other = "Oppure sui"
 other = "Social"
 
 [home_h1]
-other = "Esploriamo il mondo in camper, un chilometro alla volta"
+other = "Viaggiare in camper nel mondo: itinerari, guide pratiche e vita on the road"
 
 [home_featured_h2]
 other = "Articoli in evidenza"
@@ -413,3 +413,24 @@ other = "Stories, foto e aggiornamenti quotidiani da dove ci troviamo adesso."
 
 [book_buy_button]
 other = "Compra su Amazon"
+
+[cookie_preferences]
+other = "Gestisci preferenze cookie"
+
+[recent_posts_title]
+other = "Ultimi articoli"
+
+[category_heading_prefix]
+other = "Articoli su"
+
+[pagination_prev]
+other = "Precedente"
+
+[pagination_next]
+other = "Successivo"
+
+[category_description_fallback]
+other = "Tutti i nostri articoli su {{ .Title }}: guide pratiche, itinerari ed esperienze dirette dal nostro viaggio in camper."
+
+[page_n_suffix]
+other = "pagina {{ .N }}"

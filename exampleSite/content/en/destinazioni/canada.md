@@ -1,4 +1,5 @@
 ---
+slug: "canada"
 title: "Canada by campervan: Rocky Mountains, Alaska Highway and itineraries | Vandipety"
 description: "Travelling Canada by campervan: importing a foreign vehicle, the Alaska Highway, the Rocky Mountains from Banff to Jasper, the Okanagan Valley and practical tips from our own trip."
 heading: "Exploring Canada by campervan"

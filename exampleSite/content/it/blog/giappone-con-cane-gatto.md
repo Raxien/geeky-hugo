@@ -17,6 +17,8 @@ Noi in Giappone ci siamo andati con il nostro cane e il nostro gatto. Lo diciamo
 
 E c'è una domanda da farsi prima di tutto il resto: ne vale la pena?
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Prima di tutto: ne vale la pena?
 
 Dipende da quanto restate. Le regole di ingresso richiedono mesi di preparazione, quindi per un viaggio di due o tre settimane l'animale resta quasi sempre a casa, e ha senso così.

@@ -72,7 +72,7 @@ Non appena superata la diga e un paio di resort turistici ci si ritrova davanti 
 
 **_Coordinate_**: {{< extLink "32.114897, -6.406328" "https://www.google.com/maps/place/32%C2%B006'53.6%22N+6%C2%B024'22.8%22W/@32.114897,-6.4089029,17z/data=!3m1!4b1!4m4!3m3!8m2!3d32.114897!4d-6.406328">}}
 
-Se ti venisse voglia di pizza non temere: da {{< extLink "Snack Pizzeria Slimane" " https://goo.gl/maps/u6ybUJ5bxPwFKo2b8?coh=178573&entry=tt">}} trovi **la margherita a 22 DH e uscirai davvero soddisfatta/o**!  
+Se ti venisse voglia di pizza non temere: da {{< extLink "Snack Pizzeria Slimane" "https://goo.gl/maps/u6ybUJ5bxPwFKo2b8?coh=178573&entry=tt">}} trovi **la margherita a 22 DH e uscirai davvero soddisfatta/o**!  
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1684676852/IMG_1300_uvyhzx.jpg">}}
 

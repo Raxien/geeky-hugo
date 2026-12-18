@@ -19,6 +19,8 @@ Perché Vancouver è proprio questo: una metropoli moderna affacciata sull'ocean
 
 Non è una città da visitare solo guardando i monumenti. Vancouver si vive camminando, pedalando, fermandosi davanti a un tramonto o semplicemente osservando il contrasto tra grattacieli e natura.
 
+> Questo articolo fa parte della nostra guida al **[Canada in camper](/destinazioni/canada/)**: itinerari, parchi, burocrazia e consigli per viaggiare con un mezzo straniero.
+
 ## Dove si trova Vancouver e perché è speciale
 
 Vancouver si trova nella provincia della British Columbia, sulla costa occidentale del Canada.
@@ -96,6 +98,6 @@ Vancouver non è stata solo la prima città canadese che abbiamo visto. È stata
 
 Forse il suo fascino è proprio questo: non devi scegliere tra città e natura. Qui convivono entrambe.
 
-Dopo la città, la nostra rotta ci ha portati sull'acqua: leggi anche il nostro itinerario a [Vancouver Island in camper](/blog/vancouver-island-in-camper/), tra Victoria, foreste millenarie e oceano Pacifico.
+Dopo la città, la nostra rotta ci ha portati sull'acqua: leggi anche il nostro itinerario a {{< articolo "canada-vancouver-island-in-camper" "Vancouver Island in camper" >}}, tra Victoria, foreste millenarie e oceano Pacifico.
 
 Il viaggio continua.

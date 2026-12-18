@@ -92,7 +92,7 @@ Below is the 9-day itinerary that most excited us in Ariège:
 In our itinerary, improvised on the spot (but which gave us so many great moments), we skipped **Toulouse** because reviews about campervan parking weren't the most reassuring. There would have been many more stops worth considering, between small villages and natural sites. Unfortunately we couldn't stay longer in this French region, which nonetheless let us admire all its splendour in just a few days.
 If you cross Ariège to reach Andorra or Spain, or on your way back, we recommend a stop in **L'Hospitalet**, a small village nestled among woods and mountains.
 
-We took advantage of the calm and serenity that Ariège gives off everywhere to fall in love once again with the French countryside, and once again not only thanks to the sweetness of [pain au chocolat!](/blog/pain-au-chocolat-o-chocolatine-la-miglior-colazione). If you'd like, you can discover the full series about our other adventures in France {{< extLink "at this link" "https://www.youtube.com/playlist?list=PLHaclq_J5PZ-jTs94ocJqu6RViwWX7Gm8">}}.
+We took advantage of the calm and serenity that Ariège gives off everywhere to fall in love once again with the French countryside, and once again not only thanks to the sweetness of [pain au chocolat!](https://vandipety.it/blog/pain-au-chocolat-o-chocolatine-la-miglior-colazione/). If you'd like, you can discover the full series about our other adventures in France {{< extLink "at this link" "https://www.youtube.com/playlist?list=PLHaclq_J5PZ-jTs94ocJqu6RViwWX7Gm8">}}.
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/v1690117447/Articoli/ariege/ariege_mirepoix_rgc1wx.jpg">}}
 

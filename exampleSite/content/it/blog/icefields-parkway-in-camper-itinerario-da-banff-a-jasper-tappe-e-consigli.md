@@ -4,7 +4,7 @@ description: 'Icefields Parkway in camper: itinerario da Banff a Jasper, cosa ve
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T08:42:00
 categories:
-  - Canada in camper
+  - Nord America in Camper
 continent: Nord America
 country: Canada
 type: regular

@@ -1,4 +1,5 @@
 ---
+slug: "morocco"
 title: "Morocco by campervan: practical guide, itineraries and food | Vandipety"
 description: "Travelling Morocco by campervan: documents and customs, the Atlantic coast, dream spots, couscous and street food — everything you need to plan the trip."
 heading: "Exploring Morocco by campervan"

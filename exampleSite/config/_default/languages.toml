@@ -37,3 +37,13 @@ copyright = "Vandipety © 2026. Images and content on this site may not be used 
 [en.params.banner]
 content = "We're Paolo, Sara, Olimpia and Sakè, travelling the world and sharing our adventures here."
 button_label = "Get to know us"
+
+# URL inglesi per gli hub destinazione: su .com erano /destinazioni/<paese-in-italiano>/.
+# Il content resta in content/en/destinazioni/ (stesso path dell'IT, così le
+# traduzioni restano accoppiate per hreflang); cambia solo l'URL pubblicato.
+# Slug inglesi nel front matter di ciascun file. 301 dai vecchi URL in
+# netlify-host-redirects.
+[en.permalinks.page]
+destinazioni = "/destinations/:slug/"
+[en.permalinks.section]
+destinazioni = "/destinations/"

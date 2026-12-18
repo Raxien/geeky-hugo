@@ -4,7 +4,7 @@ description: "La storia dell'Alaska Highway: perché fu costruita, chi la realiz
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T09:01:00
 categories:
-  - Alaska Highway
+  - Nord America in Camper
 continent: Nord America
 country: Alaska
 type: regular

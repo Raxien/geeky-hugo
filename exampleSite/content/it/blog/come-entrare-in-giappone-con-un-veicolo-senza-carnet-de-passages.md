@@ -19,6 +19,8 @@ A dicembre 2024 noi siamo entrati in Giappone con il nostro camper italiano, **s
 
 In questa guida ti spiegheremo cosa sono il Carnet de Passages en Douane (CPD d'ora in poi) e il Permesso di Importazione Temporanea (TIP),le procedure per entrare in paese con l'uno o l'altro e come evitare di spendere soldi inutilmente. 
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Carnet de Passages en Douane: cos'è 
 
 Il CPD è un documento simile a un passaporto per veicoli, che garantisce che il tuo mezzo non venga venduto o abbandonato nel paese visitato. Alcuni paesi lo richiedono come garanzia, e per ottenerlo dovrai depositare **una somma più o meno ingente presso una compagnia emittente.** 
@@ -102,6 +104,8 @@ Ne esistono due:
 - **Ninihoken**: facoltativa, copre anche danni alla proprietà di terzi. È un'assicurazione annuale e il prezzo varia in base all'età del guidatore; costa 53,000 yen per gli under 26 mentre 42,000 yen per gli over.
 
 A noi è stata fornita dalla Camellia Line (e abbiamo dovuto pagare in yen in contanti al nostro arrivo), ma se la tua compagnia non dovesse fornirtela alcuni viaggiatori hanno provveduto in autonomia {{<extLink "tramite questo Broker" "https://apexmoto.jp/products/">}} pagando via PayPal.
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.
 
 ## Domande frequenti
 

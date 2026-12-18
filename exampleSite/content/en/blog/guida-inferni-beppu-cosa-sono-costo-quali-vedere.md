@@ -90,7 +90,7 @@ After signing up, you can buy tickets {{< extLink "here" "https://www.klook.com/
 
 ## For campervan travellers
 
-There are [car parks available near the main entrances.](https://vandipety.it/blog/sosta-camper-in-giappone-molto-piu-di-un-parcheggio) (guide in Italian)
+There are [car parks available near the main entrances.](/blog/michi-no-eki-campervan-parking-japan/)
 
 ## Which hells to choose if you're short on time?
 

@@ -2,7 +2,7 @@
 title: "Noleggio camper in Giappone: cosa sapere prima di prenotare"
 author: Paolo
 slug: noleggio-camper-giappone
-description: "Noleggio camper o campervan in Giappone: cosa è incluso, quanto costa la sola andata e il codice sconto del 5%. Leggete qui prima di prenotare."
+description: "Noleggio camper o campervan in Giappone: cosa è incluso, il supplemento per la sola andata e il codice sconto del 5%. Leggete qui prima di prenotare."
 image: "https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1797446738/articoli/viaggi/noleggio-camper-giappone-ckxjkl36"
 date: 2026-12-15T08:02:00+01:00
 categories: ["Giappone in Camper", "Guide pratiche"]
@@ -13,13 +13,15 @@ type: regular
 draft: false
 ---
 
-**Noleggiare un camper sul posto è il modo più semplice per fare un road trip in Giappone**: si atterra, si ritira il mezzo e si parte, senza dogana né spedizioni. Prima di prenotare conviene sapere cosa è incluso, cosa chiedere e quanto costa la sola andata, che per le tratte lunghe arriva a 300-750 euro.
+**Noleggiare un camper sul posto è il modo più semplice per fare un road trip in Giappone**: si atterra, si ritira il mezzo e si parte, senza dogana né spedizioni. Prima di prenotare conviene sapere cosa è incluso, cosa chiedere e quanto incide la sola andata, che prevede un supplemento.
 
 Noi in Giappone ci siamo arrivati con il nostro camper, via terra dall'Italia e poi in nave. Ma siamo realisti: **la maggior parte di chi sogna il Giappone in camper ci arriverà in aereo e noleggerà un mezzo sul posto**. Ed è giusto così.
 
-Per scrivere la nostra guida abbiamo studiato il noleggio nei dettagli. Ecco cosa vale la pena sapere prima di prenotare: cosa trovate incluso, cosa chiedere, quanto costa la sola andata e come risparmiare.
+Per scrivere la nostra guida abbiamo studiato il noleggio nei dettagli. Ecco cosa vale la pena sapere prima di prenotare: cosa trovate incluso, cosa chiedere, come funziona la sola andata e come risparmiare.
 
 {{< indice >}}
+
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
 
 ## Perché noleggiare: il Giappone on the road fai da te
 
@@ -29,12 +31,12 @@ L'unico limite è il tempo: il camper va riconsegnato, e il viaggio va costruito
 
 ## Dove noleggiare camper e campervan: codice sconto Japan Road Trip
 
-Per noleggiare un camper in Giappone potete usare **{{< extLink "Japan Road Trip" "https://japanroadtrip.com/en?mode=vehicles" >}}**, che raccoglie i camper di diverse agenzie giapponesi in un unico sito, in inglese, così potete confrontare modelli, prezzi e sedi di ritiro.
+Per noleggiare un camper in Giappone potete usare **{{< extLink "Japan Road Trip" "aff:japanroadtrip" >}}**, che raccoglie i camper di diverse agenzie giapponesi in un unico sito, in inglese, così potete confrontare modelli, prezzi e sedi di ritiro.
 
 Con il codice **VANDIPETY5** avete il **5% di sconto** sul noleggio. Il codice va inserito **nel campo coupon al momento del checkout**: controllate che lo sconto sia applicato prima di pagare.
 
 {{< sponsor
-    url="https://japanroadtrip.com/en?mode=vehicles"
+    url="aff:japanroadtrip"
     title="Japan Road Trip: 5% di sconto con VANDIPETY5"
     description="Confrontate i camper a noleggio in Giappone e inserite il codice al checkout."
     logo="images/sponsor/japan-road-trip.png"
@@ -62,17 +64,17 @@ Altre cose cambiano molto da un noleggio all'altro, e conviene chiederle esplici
 
 Navigatore e card ETC sono le due cose da controllare anche se noleggiate un'auto o un van invece di un camper.
 
-**Il navigatore.** È quasi sempre presente, ma quasi sempre solo in giapponese. Se vi serve in inglese, chiedetelo come optional. Oppure usate il telefono, che comunque vi servirà: per avere internet anche in Giappone potete usare un'eSIM come quella di {{< extLink "Saily" "https://saily.com/vandipetyblog" >}}, e con il codice **vandipetyblog** avete il 15% di sconto. Vi abbiamo spiegato come funziona in [Saily: l'eSIM per viaggiare](/blog/esim-per-viaggiare-saily).
+**Il navigatore.** È quasi sempre presente, ma quasi sempre solo in giapponese. Se vi serve in inglese, chiedetelo come optional. Oppure usate il telefono, che comunque vi servirà: per avere internet anche in Giappone potete usare un'eSIM come quella di {{< extLink "Saily" "aff:saily" >}}, e con il codice **vandipetyblog** avete il 15% di sconto. Vi abbiamo spiegato come funziona in [Saily: l'eSIM per viaggiare](/blog/esim-per-viaggiare-saily).
 
 **La card ETC.** Il dispositivo per i pedaggi c'è quasi sempre, ma senza la card inserita non serve a niente. Verificate che sia inclusa, altrimenti in autostrada dovrete usare le corsie per il pagamento in contanti.
 
 {{< compra-libro testo="Nella guida c'è il capitolo completo su noleggio e camper proprio, con il portale che usiamo per confrontare le offerte." >}}
 
-## Noleggio con sola andata: quanto costa
+## Noleggio con sola andata: il supplemento
 
 Si può ritirare il camper in una città e lasciarlo in un'altra. È comodo per i percorsi lineari, per esempio da Tokyo verso il sud, ma ha un costo.
 
-Il supplemento per la riconsegna in una sede diversa dipende dalla distanza, dal tipo di mezzo e dal periodo. Per tratte lunghe tra regioni diverse si aggira in genere **tra i 50.000 e i 120.000 yen, cioè circa 300-750 euro**. Ed è un servizio con disponibilità limitata, quindi va prenotato con largo anticipo.
+Il supplemento per la riconsegna in una sede diversa dipende dalla distanza, dal tipo di mezzo e dal periodo. Per le tratte lunghe tra regioni diverse **c'è un supplemento** da chiedere al noleggiatore in fase di preventivo. Ed è un servizio con disponibilità limitata, quindi va prenotato con largo anticipo.
 
 ### Il modo più semplice per risparmiare
 
@@ -89,7 +91,7 @@ Il prima possibile, soprattutto se partite in primavera per i ciliegi, a Capodan
 {{< faq >}}
 ### Quanto costa noleggiare un camper in Giappone?
 
-Dipende da modello, stagione e durata. Il costo che sorprende di più è la sola andata: riconsegnare il camper in un'altra città costa in genere tra i 50.000 e i 120.000 yen (circa 300-750 euro). Con un itinerario ad anello si evita del tutto. Su {{< extLink "Japan Road Trip" "https://japanroadtrip.com/en?mode=vehicles" >}} con il codice VANDIPETY5 avete il 5% di sconto.
+Dipende da modello, stagione e durata. Il costo che sorprende di più è la sola andata: riconsegnare il camper in un'altra città prevede un supplemento, che dipende da distanza, mezzo e periodo. Con un itinerario ad anello si evita del tutto. Su {{< extLink "Japan Road Trip" "aff:japanroadtrip" >}} con il codice VANDIPETY5 avete il 5% di sconto.
 
 ### Serve la patente internazionale per noleggiare un camper o un'auto in Giappone?
 

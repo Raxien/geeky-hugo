@@ -20,6 +20,8 @@ Viaggiate con cane o gatto? Le regole per loro sono semplici e le trovate nella 
 
 {{< indice >}}
 
+> Questo articolo fa parte della nostra guida al **[Messico in camper](/destinazioni/messico/)**, con permessi, itinerari e consigli dalla nostra esperienza.
+
 ## Baja California o Messico continentale: la scelta che cambia tutto
 
 La prima cosa da decidere è **dove** volete viaggiare, perché da questo dipende quale dogana scegliere e quali documenti vi servono.
@@ -224,10 +226,10 @@ Abbiamo scelto 6 mesi perché rispetto alla polizza da 3 mesi la differenza era 
 
 L'assicurazione del veicolo copre le spese mediche solo in caso di incidente stradale ([vedi cosa copre la nostra polizza](#cosa-copre-la-nostra-polizza)). Per tutto il resto (una caduta, un'intossicazione alimentare, un ricovero) serve un'assicurazione di viaggio.
 
-Noi viaggiamo con **{{< extLink "HeyMondo" "https://u.gy/vandipetyAssicurazioneHeyMondo" >}}**: copre fino a 3 milioni di euro di spese mediche, è pensata anche per viaggi lunghi e si gestisce tutto dall'app, chat con il medico compresa. Con il nostro link avete **il 10% di sconto**.
+Noi viaggiamo con **{{< extLink "HeyMondo" "aff:heymondo" >}}**: copre fino a 3 milioni di euro di spese mediche, è pensata anche per viaggi lunghi e si gestisce tutto dall'app, chat con il medico compresa. Con il nostro link avete **il 10% di sconto**.
 
 {{< sponsor
-    url="https://u.gy/vandipetyAssicurazioneHeyMondo"
+    url="aff:heymondo"
     title="HeyMondo"
     description="Ottieni lo sconto del 10% sulla tua assicurazione di viaggio."
     type="link affiliato"
@@ -245,6 +247,8 @@ Noi viaggiamo con **{{< extLink "HeyMondo" "https://u.gy/vandipetyAssicurazioneH
 - [ ] App **CBP Link** ({{< extLink "iPhone" "https://apps.apple.com/mx/app/cbp-link/id1466940099" >}}, {{< extLink "Android" "https://play.google.com/store/apps/details?id=gov.dhs.cbp.cbpone" >}}) scaricata per [registrare l'uscita dagli USA](#come-registrare-luscita-con-lapp-cbp-link) una volta in Messico
 - [ ] [Antirabbica e certificati per cane e gatto](/blog/entrare-in-messico-con-cane-e-gatto-dagli-usa), se viaggiate con animali
 - [ ] [Assicurazione sanitaria](#assicurazione-sanitaria-non-dimenticatela) di viaggio attiva
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.
 
 ## Domande frequenti
 

@@ -132,5 +132,10 @@ Se stai pensando di spedire solo il mezzo e di volare, sappi che in questo momen
  
 Se hai trovato utili queste informazioni, troverai anche dei video dettagliati sull'argomento {{< extLink "sul nostro canale YouTube" "https://www.youtube.com/@vandipety" >}}, dove approfondiamo vari aspetti del viaggio.
 Se sei interessato a percorrere la Transiberiana via terra, abbiamo preparato {{< extLink "una guida completa che puoi acquistare online" "https://amzn.to/3Ec1FQh" >}} per aiutarti a pianificare il tuo viaggio in modo semplice e dettagliato.
+
+{{< compra-libro libro="transiberiana" testo="Per arrivare in Corea attraversi la Russia: la nostra guida alla Transiberiana on the road." >}}
+
 Se hai ulteriori domande o dubbi, siamo felici di rispondere e fornirti tutto il supporto necessario. Non esitare a contattarci!
 Buon viaggio e buona avventura con il tuo animale domestico!
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

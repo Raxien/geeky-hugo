@@ -4,7 +4,7 @@ description: State organizzando un viaggio sull'Alaska Highway? Ecco 9 errori da
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T09:26:00
 categories:
-  - Alaska Highway
+  - Nord America in Camper
 continent: Nord America
 country: Alaska
 type: regular

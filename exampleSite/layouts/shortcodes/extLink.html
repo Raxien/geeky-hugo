@@ -1,0 +1,5 @@
+{{- /* Override del tema: l'URL può essere "aff:<chiave>" (vedi data/affiliati.yaml). */ -}}
+{{ $text := .Get 0 }}
+{{ $url := partial "affiliate-url.html" (.Get 1) }}
+{{ $title := .Get 2 }}
+<a href="{{ $url }}" target="_blank" rel="nofollow noopener noreferrer" title="{{ $title }}" style="margin:0;padding:0;display:inline">{{$text}}&nbsp;<i class="fa fa-external-link-alt"></i></a>

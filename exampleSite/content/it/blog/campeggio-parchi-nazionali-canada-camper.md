@@ -14,6 +14,8 @@ country: Canada
 
 Se stai pianificando un giro in camper tra le Rocky Mountains o in qualsiasi altro parco nazionale del Canada, questa guida ti spiega come funziona il sistema di prenotazione dei campeggi, quali regole rispettare per la sosta e come muoverti se arrivi senza un posto riservato.
 
+> Questo articolo fa parte della nostra guida al **[Canada in camper](/destinazioni/canada/)**: itinerari, parchi, burocrazia e consigli per viaggiare con un mezzo straniero.
+
 ## Come funzionano le prenotazioni dei campeggi nei parchi nazionali
 
 Tutti i campeggi ufficiali si prenotano tramite il sito ufficiale di {{< extLink "Parks Canada" "https://reservation.pc.gc.ca/" >}}, l'unico canale valido per garantirsi una piazzola nei parchi più richiesti.

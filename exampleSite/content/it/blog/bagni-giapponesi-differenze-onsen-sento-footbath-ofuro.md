@@ -15,6 +15,8 @@ In Giappone, l'acqua calda rappresenta molto più di un semplice momento per lav
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Onsen: il bagno termale naturale
 
 Un **onsen** è una sorgente termale naturale, con acqua ricca di minerali che sgorga dal sottosuolo a una temperatura minima di 25°C. Queste acque sono classificate dal governo giapponese e vantano proprietà benefiche per la pelle, le ossa, la circolazione e il benessere generale.

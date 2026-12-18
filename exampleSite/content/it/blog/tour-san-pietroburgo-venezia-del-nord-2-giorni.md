@@ -54,6 +54,8 @@ Prima dell’apertura dei ponti in centro città si anima con numerosi piccoli c
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1727247897/Articoli/Russia/San%20Pietroburgo/san-pietroburgo-ponti-aperti-notte_z1gexc.jpg">}}
 
+{{< compra-libro libro="transiberiana" testo="Da San Pietroburgo a Vladivostok: la nostra guida per attraversare la Russia on the road." >}}
+
 ## Giorno 2: La Fortezza di Pietro e Paolo, l’Incorniciatore Aurora e il Tour della Metropolitana
 
 ### La fortezza di Pietro e Paolo

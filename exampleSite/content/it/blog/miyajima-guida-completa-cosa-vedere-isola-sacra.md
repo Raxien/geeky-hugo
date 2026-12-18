@@ -11,6 +11,8 @@ country: Giappone
 ---
 Miyajima è una delle destinazioni più iconiche e magiche del Giappone, un angolo di pace sospeso tra mare e montagna. Il suo **torii galleggiante** è uno dei simboli più riconoscibili del paese, ma l’isola ha tanto altro da offrire. Scopri insieme a noi cosa vedere, dove passeggiare e quale curiosità unica non perdere.
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## 1. Il Torii galleggiante di Itsukushima
 
 Il **torii di Itsukushima** è l’attrazione principale e simbolo di Miyajima. Costruito nell’acqua, sembra galleggiare durante l'alta marea, creando un effetto magico, come se l’isola fosse sospesa tra il cielo e il mare. È uno dei luoghi più fotografati del Giappone, e non a caso.

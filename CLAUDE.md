@@ -95,10 +95,24 @@ The site uses a custom Hugo theme located in `themes/geeky-hugo/`:
 ## Content Guidelines
 
 ### Blog Posts
-- All posts are in `exampleSite/content/blog/`
+- All posts are in `exampleSite/content/it/blog/` (IT) and `exampleSite/content/en/blog/` (EN)
 - Posts are in Markdown format with YAML frontmatter
 - Content focuses on travel destinations, van life, and travel guides
-- Categories organized by continent and country
+- Categories organized by continent and country: use only the existing macro-categories (one `_index.md` per category in `content/<lang>/categories/`); never invent a new category for a single post
+
+### Data di aggiornamento (`lastmod`)
+La data di aggiornamento (sitemap `<lastmod>` e `dateModified` nello schema) viene SOLO dal campo `lastmod:` nel front matter, altrimenti dalla data di pubblicazione (non più dai commit git, vedi `config.toml`).
+
+Quando modifichi un articolo:
+- **Aggiorna `lastmod:`** (data e ora di oggi, es. `lastmod: 2026-12-18T10:00:00+01:00`) se la modifica cambia davvero il contenuto per il lettore: informazioni, prezzi, regole o procedure aggiornate, nuove sezioni o FAQ, riscrittura o ottimizzazione SEO del testo, nuove foto o esperienze.
+- **NON toccare `lastmod:`** per modifiche meccaniche o di massa: box CTA (`compra-libro`, `leggi-anche`, `seguici-youtube`), link interni aggiunti o corretti, refusi, categorie, front matter tecnico, shortcode, modifiche fatte su molti articoli insieme.
+- In caso di dubbio su una modifica a molti articoli: non aggiornare. Su un singolo articolo con contenuto nuovo: aggiorna.
+- Alla fine, nel riepilogo, indica a quali articoli hai aggiornato `lastmod:`.
+
+### Link affiliati
+Gli URL affiliati stanno SOLO in `exampleSite/data/affiliati.yaml` (oggi: `heymondo`, `saily`). Negli articoli non scrivere l'URL ma la chiave: `{{< extLink "HeyMondo" "aff:heymondo" >}}`, `{{< sponsor url="aff:saily" ... >}}`. Lo shortcode `{{< assicurazione >}}` usa già `heymondo`.
+- Assicurazione sanitaria/di viaggio: consigliare solo HeyMondo, nessun'altra compagnia (le assicurazioni del veicolo restano).
+- eSIM/internet fuori Europa: Saily (codice `vandipetyblog`, 15%). Non usare più ConnectPls.
 
 ### Navigation Structure
 The site has a hierarchical navigation with destinations grouped by:

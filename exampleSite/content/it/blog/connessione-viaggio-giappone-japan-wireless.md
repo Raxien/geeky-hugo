@@ -14,6 +14,8 @@ Se stai pianificando un viaggio in Giappone, **avere una connessione internet af
 
 Noi abbiamo avuto **l'opportunità di testare entrambe le opzioni per tre mesi durante il nostro viaggio in Giappone,** e vogliamo condividere con te la nostra reale esperienza. Abbiamo utilizzato sia l'eSIM che il router WiFi in diverse situazioni, dalle città affollate alle aree rurali più remote, e possiamo confermare che entrambe le soluzioni **sono state fondamentali** per rendere il nostro viaggio ancora più piacevole e senza preoccupazioni.
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## eSIM Japan Wireless: Connettività istantanea
 L'eSIM di Japan Wireless **è la scelta perfetta** per i viaggiatori solitari:
 * **Attivazione immediata:** Basta scansionare un codice QR per essere online appena atterri in Giappone, senza dover attendere e inserire una scheda fisica.

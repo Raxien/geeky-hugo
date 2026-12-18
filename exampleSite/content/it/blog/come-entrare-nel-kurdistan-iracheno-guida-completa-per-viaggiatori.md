@@ -136,3 +136,5 @@ Scopri il nostro itinerario di [7 giorni nel Kurdistan iracheno](/blog/itinerari
 ## Conclusione
 
 Entrare nel Kurdistan iracheno è un’esperienza unica, ma richiede pianificazione. Con una buona pianificazione, un itinerario ben pensato e attenzione alla sicurezza, vivrai un viaggio indimenticabile tra cultura, storia e paesaggi mozzafiato. **Pronto a partire?** Condividi la tua esperienza nei commenti o [scopri l'itinerario di 7 giorni!](/blog/itinerario-di-7-giorni-in-kurdistan-iracheno-in-camper-celebrando-il-nawruz)
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

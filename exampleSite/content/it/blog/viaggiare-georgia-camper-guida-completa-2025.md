@@ -1,15 +1,19 @@
 ---
-title: 'Viaggiare in Georgia in Camper: Guida completa - 2025'
-description: 'Scopri come viaggiare in Georgia in camper da italiano: requisiti visto, assicurazione TPL, patente internazionale, dogane, strade, campeggi e aree sosta. Consigli pratici per risparmiare con Revolut e app essenziali per un viaggio sicuro.'
+title: 'Viaggiare in Georgia in camper: guida completa'
+seo_title: 'Georgia in camper: documenti, assicurazioni, dogane e soste'
+description: 'Georgia in camper da italiano: assicurazione sanitaria obbligatoria e TPL, patente, valichi con Turchia, Armenia e Russia, strade, soste, soldi e animali. Aggiornata a dicembre 2026.'
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1754036785/Articoli/Blog/guida-georgia-in-camper-2025_tvalhb.png
 date: 2025-07-31T07:00:00+01:00
+lastmod: 2026-12-18T12:00:00+01:00
 categories: ["Georgia e Caucaso in Camper"]
 language: it
 type: featured   
 continent: Europa
 country: Georgia
 ---
-Se stai pianificando un'avventura **on the road in Georgia con il tuo camper**, questo paese del Caucaso offre paesaggi mozzafiato tra montagne, mari e città antiche come [Tbilisi](/blog/tbilisi-9-luoghi-imperdibili-consiglio-dove-mangiare) e Batumi. Per gli italiani, **entrare in Georgia in camper è relativamente semplice**, ma richiede preparazione su documenti, assicurazioni e logistica. In questa guida aggiornata al 2025, copriamo tutto: dal visto alla patente, dalle dogane ai campeggi, con tips per ottimizzare i costi.
+> **Aggiornato a dicembre 2026**: assicurazione sanitaria obbligatoria per i turisti dal 2026, nuovi prezzi della TPL, limiti di velocità e alcol, cambio, carburante, frontiere con l'Azerbaigian e titolazione per il rientro degli animali nell'UE.
+
+Se stai pianificando un'avventura **on the road in Georgia con il tuo camper**, questo paese del Caucaso offre paesaggi mozzafiato tra montagne, mari e città antiche come [Tbilisi](/blog/tbilisi-9-luoghi-imperdibili-consiglio-dove-mangiare) e Batumi. Per gli italiani, **entrare in Georgia in camper è relativamente semplice**, ma richiede preparazione su documenti, assicurazioni e logistica. In questa guida aggiornata a dicembre 2026 copriamo tutto: dal visto alla patente, dalle dogane ai campeggi, con tips per ottimizzare i costi.
 
 {{< indice >}}
 
@@ -18,26 +22,31 @@ Per entrare in Georgia come cittadino italiano **via terra**, è necessario un p
 
 Controlla sempre {{< extLink "il sito Viaggiare Sicuri della Farnesina per aggiornamenti" "https://www.viaggiaresicuri.it/find-country/country/GEO" >}}, specialmente in caso di tensioni regionali.
 
+### Assicurazione sanitaria obbligatoria
+**Dal 1° gennaio 2026 l'assicurazione sanitaria e infortuni è obbligatoria per tutti i turisti stranieri.** Deve avere una copertura minima di 30.000 GEL ed essere valida per tutto il soggiorno (giorni di arrivo e partenza compresi), con date di inizio e fine indicate, in inglese o georgiano, cartacea o digitale. Può esserti chiesta alla frontiera.
+
+Noi viaggiamo con **{{< extLink "HeyMondo" "aff:heymondo" >}}**, l'assicurazione che usiamo in tutto il mondo: puoi scaricare il certificato in inglese direttamente dall'app.
+
 ## Assicurazione veicolo
-La Georgia richiede un'assicurazione di responsabilità civile (TPL - Third Party Liability) **per tutti i veicoli stranieri**, inclusi i camper. Questa copre danni a terzi e deve essere acquistata prima o all'ingresso. Il sito ufficiale è {{< extLink "https://tpl.ge/" "https://tpl.ge/" >}}, **dove puoi comprarla online in pochi minuti**; È possibile scegliere la validità da 15 giorni fino ad un 1 anno, con costi variabili a seconda della durata e del veicolo. Per un auto/camper si parte da 30 GEL (circa 10 €) per 15 giorni fino a 295 GEL (95,66 €) per un anno. Al confine, è disponibile presso chioschi dedicati, ma online eviti code e costa decisamente meno. Senza TPL, rischi multe o rifiuto all'ingresso. 
+La Georgia richiede un'assicurazione di responsabilità civile (TPL - Third Party Liability) **per tutti i veicoli stranieri**, inclusi i camper. Questa copre danni a terzi e deve essere acquistata prima o all'ingresso. Il sito ufficiale è {{< extLink "https://tpl.ge/" "https://tpl.ge/" >}}, **dove puoi comprarla online in pochi minuti**; Per un'auto o un camper le tariffe sono: 15 giorni 30 GEL, 30 giorni 50 GEL, 90 giorni 90 GEL, 1 anno 295 GEL (circa 10-105 € al cambio attuale). I massimali sono di 30.000 GEL per persona e 50.000 GEL per danni a cose a sinistro. Al confine è disponibile presso chioschi dedicati, ma online eviti la coda. Senza TPL rischi una multa di 100-200 GEL. 
 
-I **mezzi leggeri fino a 3,5 tonnellate possono stare 90 giorni**, mentre i mezzi più pesanti possono rimanere massimo **60 giorni**. Se rimani oltre il termine autorizzato, la Georgia applica una multa di **50 GEL al giorno**, con un massimo di **1.000 GEL** totali. La multa viene riscossa al momento dell'uscita dal paese presso l'ufficio bancario al valico di frontiera.
+Auto, camper e moto immatricolati all'estero possono restare in Georgia **fino a 90 giorni**; per i mezzi pesanti i termini possono essere diversi, informati in dogana. Se rimani oltre il termine autorizzato è prevista una multa, che viene riscossa all'uscita dal paese.
 
-Se hai bisogno di estendere la tua permanenza, puoi richiedere un'estensione formale fino a 30 giorni aggiuntivi a 5 GEL al giorno, oppure uscire e rientrare immediatamente per "resettare" il conteggio dei giorni (pratica comune tra i camperisti).
+Secondo le guide di viaggio molti camperisti escono e rientrano per "resettare" il conteggio dei giorni, ma non è una regola scritta: chiedi conferma in dogana prima di contarci.
 
-{{< underline "Nota:" >}} la tua RC auto italiana non è valida qui, quindi integra con una polizza europea estesa se necessario.
+{{< underline "Nota:" >}} la Carta Verde italiana non copre la Georgia: la TPL georgiana è l'unica valida.
 
 ## Patente di guida: Cosa Serve per Guidare in Georgia
-La patente italiana (o UE) è riconosciuta in Georgia per un periodo fino a 1 anno dall'ingresso, **senza bisogno di traduzione obbligatoria.** Non è richiesta ma è consigliato [ottenere un Permesso di Guida Internazionale (o Patente Internazionale)](/blog/patente-internazionale-guida-completa-requisiti-costi) prima di partire, rilasciato dall'ACI in Italia e valido 1 anno.
+La patente italiana (o UE) è riconosciuta in Georgia fino a 12 mesi dall'ultimo ingresso (porta sempre l'originale e il passaporto: le copie non vengono accettate), **senza bisogno di traduzione obbligatoria.** Non è richiesta ma è consigliato [ottenere un Permesso di Guida Internazionale (o Patente Internazionale)](/blog/patente-internazionale-guida-completa-requisiti-costi) prima di partire.
 
-Ricorda: la guida è destra mentre i limiti di velocità urbani sono di 50-60 km/h, extraurbani 90-110 km/h. Tolleranza zero per l'alcol (0,0 g/l), **con multe severe.**
+Ricorda: la guida è a destra e i limiti di velocità sono circa 60 km/h in città, 20 km/h nelle zone residenziali, 90 km/h fuori città e 110 km/h in autostrada. Il limite per l'alcol è di 0,3 g/l, con sospensione della patente da 6 mesi a 1 anno se lo superi: il nostro consiglio è di non bere affatto prima di guidare.
 
 {{< leggi-anche url="/blog/patente-internazionale-guida-completa-requisiti-costi" >}}
 
 ## Procedure doganali e valichi di Confine
 All'ingresso, le dogane georgiane sono efficienti ma richiedono pazienza: Il guidatore passa con il camper per ispezione veicolo (presenta documenti auto, TPL e passaporto), mentre i passeggeri vanno separatamente per controlli personali.
 
-Tempi medi: 1-2 ore, ma porta acqua. Dichiarazioni doganali in inglese, georgiano o russo; dichiara contanti oltre 25.000 GEL (~9.000€).
+Tempi medi: 1-2 ore, ma porta acqua. Dichiarazioni doganali in inglese, georgiano o russo; dichiara contanti e titoli dal valore di 30.000 GEL in su (circa 10.700 €).
 
 Per accorciare i tempi di ingresso consigliamo di presentarsi presto al mattino in modo da essere i primi in coda.
 
@@ -50,10 +59,10 @@ Dalla Turchia esistono tre valici per entrare in Georgia:
 - valico di {{< extLink "Posof-Vale (Borjomi)" "https://maps.app.goo.gl/yNifPupN3fMx8zAKA" >}}.
 - valico di {{< extLink "Aktas Sinir Kapisi" "https://maps.app.goo.gl/hXwijnqkH7mGaDq76" >}} sul lago Aktas. La strada può essere innevata in inverno.
 
-Stando alle ultime notizie tutti e tre i valici sono aperti 24 ore su 24.
+Secondo le ultime informazioni (2025) tutti e tre i valichi sono aperti 24 ore su 24.
 
 #### Dalla Russia
-Dalla Russia esiste solo {{< extLink "il valico di Kazbegi-Verkhni Lars" "https://maps.app.goo.gl/fFvUcVRUfns6X5Ha7" >}} (Stepantsminda), sempre aperto e trafficato. Per raggiungerlo bisogna {{< extLink "guidare lungo la spettacolare Military" "/blog/direzione-giappone-26--la-military-road-un-viaggio-mozzafiato-attraverso-il-caucaso/" >}}.
+Dalla Russia esiste solo {{< extLink "il valico di Kazbegi-Verkhni Lars" "https://maps.app.goo.gl/fFvUcVRUfns6X5Ha7" >}} (Stepantsminda), sempre aperto e trafficato, che oggi è anche tra i valichi ammessi con l'[e-visa russo](/blog/viaggiare-russia-guida-completa-11-punti-2025/). Per raggiungerlo bisogna [guidare lungo la spettacolare Military Road](/blog/direzione-giappone-26--la-military-road-un-viaggio-mozzafiato-attraverso-il-caucaso/).
 
 Il tratto di strada che divide la dogana russa da quella georgiana ("No Man's Land") **è in pessimo stato** quindi presta attenzione.
 
@@ -65,17 +74,17 @@ Dall'Armenia esistono principalmente tre valici:
 - il valico di {{< extLink "Goguti" "https://maps.app.goo.gl/LA8a7WZRTTqfdxRL7" >}}.
 - il valico di {{< extLink "Ninotsminda" "https://maps.app.goo.gl/JFGjt9RTt2EPSbmi8" >}}.
 
-Tutti e tre i confini sono aperti 24 ore su 24.
+Secondo le ultime informazioni (2025) tutti e tre i confini sono aperti 24 ore su 24.
 
 #### Dall'Azerbaigian
-Al momento in cui stiamo scrivendo quest'articolo i valici con l'Azerbaigian **sono ancora chiusi.**
+Le frontiere terrestri dell'Azerbaigian restano chiuse ai turisti, con proroghe periodiche. Nel 2026 è ripartito solo il treno passeggeri Tbilisi-Baku: **con il camper non si passa**. Verifica la situazione prima di partire.
 
 ## Condizioni delle strade
-Preparati ad un terreno variegato. Le strade georgiane sono migliorate negli ultimi anni, ma variano. Principali autostrade come Tbilisi-Batumi sono asfaltate, ben mantenute e adatte a camper standard (limite peso 3,5 tonnellate su alcune). In montagna (Svaneti, Tusheti), **aspettati sterrati ripidi**, passi alti come Abano (2.900m) e curve strette. Consigliato a camper 4x4 se esplori off-road. Inverno nevoso, estate polverosa; porta catene e controlla meteo. 
+Preparati ad un terreno variegato. Le strade georgiane sono migliorate negli ultimi anni, ma variano. Principali autostrade come Tbilisi-Batumi sono asfaltate, ben mantenute e adatte a camper standard (limite peso 3,5 tonnellate su alcune). In montagna (Svaneti, Tusheti), **aspettati sterrati ripidi**, passi alti come l'Abano (circa 2.850 m) e curve strette. Consigliato a camper 4x4 se esplori off-road. Inverno nevoso, estate polverosa; porta catene e controlla meteo. 
 
 {{< youtube2 "6fX8k38WaGI" "Poi anche senza 4x4 tutto si fa..." >}}
 
-Benzina disponibile (95 ottani ~1,2€/l), ma scorte limitate nelle aree remote. Usa app come Google Maps o Yandex Maps **per aggiornamenti reali**; evita guida notturna in zone isolate per sicurezza.
+Il carburante costa circa 1,5 €/l (verifica i prezzi aggiornati su {{< extLink "GlobalPetrolPrices" "https://www.globalpetrolprices.com/Georgia/" >}}), ma scorte limitate nelle aree remote. Usa app come Google Maps o Yandex Maps **per aggiornamenti reali**; evita guida notturna in zone isolate per sicurezza.
 
 ## Campeggi e aree sosta
 Il campeggio in Georgia **è un must per i camperisti**, con opzioni libere e strutturate. Il campeggio selvaggio è tollerato in aree rurali non protette, ma rispetta natura e locali (no fuochi vicino foreste). Per soste organizzate, prova campeggi come quelli vicino Batumi o Kutaisi, con servizi base (elettricità, acqua, docce) a 10-20 GEL/notte. In zone popolari come Kazbegi, trova aree attrezzate con vista sul Caucaso. 
@@ -88,14 +97,16 @@ Le app fondamentali da avere per trovare soste sono Park4Night per soste libere 
 {{< leggi-anche url="/blog/camper-le-applicazioni-da-avere-per-viaggiare/" >}}
 
 ## Gestione Finanze: Risparmia con Revolut
-La valuta è il Lari Georgiano (GEL, 1€ ~2,7 GEL). Cambia al confine o in banca, ma per evitare commissioni su prelievi e pagamenti, [usa Revolut: app bancaria gratuita con carta virtuale/multivaluta.](/blog/perche-revolut-e-la-migliore-carta-per-viaggiare-all-estero-risparmia-in-viaggio/) Converti euro in GEL senza pagare commissioni, preleva gratis fino a 200€/mese e paga contactless ovunque. Trovi maggiori informazioni nell'articolo [dedicato qui](/blog/perche-revolut-e-la-migliore-carta-per-viaggiare-all-estero-risparmia-in-viaggio/)
+La valuta è il Lari Georgiano (GEL, 1 € ≈ 2,8 GEL a dicembre 2026). Cambia al confine o in banca, ma per evitare commissioni su prelievi e pagamenti, [usa Revolut: app bancaria gratuita con carta virtuale/multivaluta.](/blog/perche-revolut-e-la-migliore-carta-per-viaggiare-all-estero-risparmia-in-viaggio/) Converti euro in GEL senza pagare commissioni, preleva gratis entro i limiti mensili del tuo piano (controlla le condizioni nell'app) e paga contactless ovunque. Trovi maggiori informazioni nell'articolo [dedicato qui](/blog/perche-revolut-e-la-migliore-carta-per-viaggiare-all-estero-risparmia-in-viaggio/)
 
 ## Entrare con un animale
 Per entrare in Georgia con un animale domestico (cani, gatti o furetti), è necessario rispettare i requisiti di importazione:
 
 - **Microchip:** Il tuo animale deve essere identificato con un microchip ISO 11784/11785 a 15 cifre.
-- **Vaccinazioni:** Cani e gatti devono essere vaccinati contro la rabbia almeno 21 giorni e non oltre 11 mesi prima dell’ingresso. I cani devono inoltre essere vaccinati contro cimurro, epatite, leptospirosi, parvovirus e parainfluenza; i gatti contro rinotracheite virale felina, panleucopenia e leucemia felina. [Le vaccinazioni devono essere registrate su un certificato sanitario internazionale.](/blog/viaggiare-cane-gatto-guida-completa)
+- **Vaccinazioni:** la vaccinazione antirabbica è obbligatoria (fatta da almeno 21 giorni e da non più di 11 mesi prima dell'ingresso); le altre vaccinazioni sono fortemente consigliate. [Le vaccinazioni devono essere registrate su un certificato sanitario internazionale.](/blog/viaggiare-cane-gatto-guida-completa)
 - **Certificato sanitario:** È richiesto un certificato veterinario internazionale, rilasciato da un veterinario autorizzato in Italia o nel paese di provenienza prima dell’ingresso.
+
+**Per rientrare nell'UE dalla Georgia serve la titolazione anticorpale antirabbica**: la Georgia non è nella lista dei paesi esenti. Fai il prelievo in Italia prima di partire.
 
 Trovi maggiori informazioni nell'articolo dedicato
 {{< leggi-anche url="/blog/viaggiare-cane-gatto-guida-completa">}}
@@ -104,7 +115,7 @@ Trovi maggiori informazioni nell'articolo dedicato
 - **Sicurezza:** La Georgia è stabile, ma evita proteste a Tbilisi e zone confine con Ossezia/Abkhazia (occupate da Russia).
 - **Crimine basso:** Il livello di criminalità è basso, ma custodisci il camper e non lasciare oggetti di valore incustoditi, specialmente nelle aree urbane o turistiche.
 - **Clima e Stagioni:** Estate calda (giugno-settembre), inverni nevosi in alto; primavera/autunno ideali per camper.
-- **Salute:** Vaccini base, acqua imbottigliata, assicurazione viaggio con copertura medica/veicolo.
+- **Salute:** Vaccini base, acqua imbottigliata e [assicurazione sanitaria obbligatoria](#assicurazione-sanitaria-obbligatoria) (noi usiamo {{< extLink "HeyMondo" "aff:heymondo" >}}).
 - **Lingua e Cultura:** Inglese limitato fuori città; impara basi georgiane. Prova il khachapuri e il vino locale!
 
 Con questa guida, il tuo viaggio in Georgia in camper sarà indimenticabile!

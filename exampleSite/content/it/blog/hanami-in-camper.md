@@ -19,6 +19,8 @@ Ecco gli spot che abbiamo messo nella nostra guida, in ordine di fioritura, tra 
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Atami: i primi ciliegi del Giappone
 
 **Quando**: fine gennaio, inizio febbraio.

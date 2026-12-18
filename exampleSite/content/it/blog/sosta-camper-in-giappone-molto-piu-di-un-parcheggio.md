@@ -14,6 +14,8 @@ Viaggiare in camper in Giappone è un’esperienza che sorprende ogni giorno. No
 
 Nel Paese del Sol Levante esistono luoghi chiamati **Michi no Eki**, letteralmente _"stazione su strada"_. Sono **aree di sosta gratuite** che si possono trovare un po’ ovunque, pensate per accogliere i viaggiatori e offrire molto più di un semplice parcheggio.
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Cosa troverai in una Michi no Eki
 La prima volta che ci siamo fermati in una Michi no Eki ci aspettavamo poco più di un’area di sosta. E invece abbiamo trovato **un piccolo centro vivo**, dove si intrecciano **sapori locali, profumi stagionali e storie del territorio**.
 

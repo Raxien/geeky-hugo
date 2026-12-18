@@ -134,3 +134,8 @@ weight = 3
 name = "Il viaggio"
 url = "trip/"
 weight = 4
+
+[[footer]]
+name = "I nostri libri"
+url = "libri/"
+weight = 5

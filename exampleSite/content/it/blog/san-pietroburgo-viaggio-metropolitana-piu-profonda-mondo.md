@@ -17,6 +17,8 @@ La metropolitana di San Pietroburgo è famosa per la sua profondità, dovuta all
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1728354508/Articoli/Russia/San%20Pietroburgo/metro-san-pietroburgo-stazione_nrepxx.jpg">}}
 
+{{< compra-libro libro="transiberiana" testo="Da San Pietroburgo a Vladivostok: la nostra guida per attraversare la Russia on the road." >}}
+
 ## Stazioni d'arte: un patrimonio da scoprire
 Ogni stazione è un'opera d'arte a sé stante. Mosaici, sculture e decorazioni in stile sovietico adornano le pareti e i soffitti, raccontando storie di passato, lavoro e progresso.
 

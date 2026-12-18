@@ -307,14 +307,15 @@ CMS.registerEditorComponent(leggiAncheComponent('blog_en'));
 // articoli finora sempre scritto a mano con extLink, mai col box sponsor.
 // ---------------------------------------------------------------------------
 const SPONSOR_PATTERN = /^{{<\s*sponsor\s+([\s\S]*?)\s*>}}$/m;
-const HEYMONDO_URL = 'https://tinyurl.com/VandipetyAssicurazione';
+// Il link vero sta in data/affiliati.yaml (chiave heymondo): qui solo il riferimento.
+const HEYMONDO_URL = 'aff:heymondo';
 // Lookahead che richiede la presenza dell'URL Heymondo nel blob attributi, PRIMA del
 // gruppo di cattura vero e proprio (identico a SPONSOR_PATTERN) — serve a far sì che
 // SOLO i blocchi che linkano già Heymondo vengano riconosciuti come questo preset
 // quando Sveltia rilegge un articolo esistente; qualunque altro sponsor (Japan
 // Wireless, Klook, ...) resta di competenza del componente generico sotto. Per questo
 // i preset vanno registrati PRIMA del generico: il primo pattern che fa match vince.
-const HEYMONDO_PATTERN = /^{{<\s*sponsor\s+(?=[\s\S]*?url="https:\/\/tinyurl\.com\/VandipetyAssicurazione")([\s\S]*?)\s*>}}$/m;
+const HEYMONDO_PATTERN = /^{{<\s*sponsor\s+(?=[\s\S]*?url="(?:aff:heymondo|https:\/\/tinyurl\.com\/VandipetyAssicurazione)")([\s\S]*?)\s*>}}$/m;
 
 function sponsorFields(defaults) {
   const d = defaults || {};

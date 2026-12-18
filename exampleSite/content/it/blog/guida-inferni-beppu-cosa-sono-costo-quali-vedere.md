@@ -16,6 +16,8 @@ Il nome "inferni" non è casuale: queste sorgenti non sono onsen in cui immerger
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Un itinerario tra vapori e stupore: i sette inferni di Beppu
 
 Puoi decidere di visitarli tutti in mezza giornata (o con calma in un giorno intero), ma se il tempo stringe, **due pozze in particolare** ti lasceranno senza fiato e meritano da sole la deviazione.

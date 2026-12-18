@@ -3,12 +3,13 @@
 <section class="section">
   <div class="container">
     <div class="section-title">
-      <h2 class="h4">{{ i18n "search_results_for" }} <span class="title-border"><script>
-        var keyword = (window.location.search).substr(3);
-        var result = keyword.replace(/\+/g, " ").replace(/%20/g, " ");
-        document.write(result);
-      </script>
-      </span></h2>
+      <h2 class="h4">{{ i18n "search_results_for" }} <span class="title-border" id="search-keyword"></span>
+      <script>
+        /* Query decodificata (URLSearchParams gestisce + e %XX, es. "c'è") e
+           inserita come testo: prima era document.write della stringa grezza,
+           che mostrava "l%27isola" e permetteva di iniettare HTML dall'URL. */
+        document.getElementById("search-keyword").textContent = new URLSearchParams(window.location.search).get("s") || "";
+      </script></h2>
     </div>
 
     <div class="row">

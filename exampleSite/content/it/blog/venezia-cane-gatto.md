@@ -15,6 +15,8 @@ Tieni però conto che con 118 isolette, 150 canali e 400 ponti, questa città tu
 Potresti metterci ore ed ore a passeggiare per le vie ed i canali uno diverso dagli altri, e non averne mai abbastanza perché dietro l'angolo ci sarà sempre un nuovo stupore. Ricordati che non sei sola/o, bensì responsabile di 4 zampe ed una coda scodinzolante che ti seguirà con dedizione. 
 Per visitare in tranquillità Venezia con il proprio cane e gatto è obbligatorio avere con sè gli appositi sacchetti per raccogliere le deiezioni. Ti consigliamo anche una buona scorta d’acqua potabile per evitare problemi causati dall’alta umidità della laguna, soprattutto in estate, e di fare attenzione ai rumori che potrebbero infastidire il tuo animale, soprattutto un gatto. Sakè è abituato a muoversi in città, ma non sceglieremmo Venezia come una delle prime gite al guinzaglio. 
 
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## Dove soggiornare a Venezia con animali
 Ormai è molto semplice fare una ricerca sui siti di pernottamento utilizzando il filtro "animali ammessi" per capire se essi sono ben accetti presso la struttura in cui vorresti soggiornare. Questo può valere sia per alberghi che per appartamenti in centro città, sia nei sobborghi se il tuo budget richiede una spesa meno costosa. 
 Per quanto riguarda noi, abbiamo soggiornato con il camper in una zona vicino a Mestre, precisamente Campalto, da cui abbiamo raggiunto Venezia comodamente in pullman (circa 15 minuti, passaggio ogni 20 minuti in giornata, meno tratte la sera)

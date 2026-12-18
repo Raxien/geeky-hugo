@@ -4,7 +4,7 @@ description: 'Alaska Highway itinerario completo: cosa vedere, dove fermarsi e q
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T09:29:00
 categories:
-  - Alaska Highway
+  - Nord America in Camper
 continent: Nord America
 country: Alaska
 type: regular

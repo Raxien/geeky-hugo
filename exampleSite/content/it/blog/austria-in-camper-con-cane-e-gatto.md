@@ -17,6 +17,8 @@ Vuoi scoprire tutto il nostro itinerario? Le tappe che ti elenchiamo sono state 
 
 {{< indice >}}
 
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## Itinerario
 
 Se vuoi leggere il nostro itinerario in breve lo trovi [nella sezione itinerario in breve](#in-breve), mentre se vuoi sapere le nostre considerazioni e quali tappe riteniamo **imperdibili** puoi [leggere le nostre considerazioni](#considerazioni).
@@ -34,7 +36,7 @@ Nel primo pomeriggio ci siamo spostati presso un piccolo laghetto, a **Rieden am
 
 **{{< underline "Giorno 6">}}**: **Rosenheim** è ultima città tedesca prima di rientrare in Austria. Il centro città è pulito e ordinato (il sabato mattina si svolge anche un mercato interessante!), nell'immediata periferia puoi passeggiare in un bellissimo parco sulla riva del fiume. Purtroppo nei pressi dei laghi limitrofi è vietato l'accesso agli animali, quindi abbiamo optato per spostarci nelle campagne di **Teisendorf**. Sosta in libera. 
 
-**{{< underline "Giorno 7">}}**: siamo giunti a **Salisburgo** in una calda domenica di inizio giugno. Essendo giorno festivo abbiamo potuto parcheggiare gratuitamente in città, in modo da lasciare gli animali a bordo (e all'ombra) per visitare un paio di siti di interesse. Se vuoi scoprire più curiosità sulla città, ti rimandiamo all'[articolo dedicato](/blog/salisburgo-tour-culinario-palle-di-mozart-e-birrificio-stiegl), in cui ti portiamo con noi ad assaggiare cioccolato e birra!
+**{{< underline "Giorno 7">}}**: siamo giunti a **Salisburgo** in una calda domenica di inizio giugno. Essendo giorno festivo abbiamo potuto parcheggiare gratuitamente in città, in modo da lasciare gli animali a bordo (e all'ombra) per visitare un paio di siti di interesse.
 La tappa successiva per noi è stata **Thalgau**, un borgo piccolino incastonato in un ventaglio di montagne.
 Sosta in libera in uno spiazzo vicino a un parco giochi. 
 

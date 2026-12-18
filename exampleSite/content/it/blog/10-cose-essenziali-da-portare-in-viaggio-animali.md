@@ -8,7 +8,7 @@ type: regular
 draft: false
 ---
 
-Viaggiamo [da un anno](/blog/un-anno-in-camper-quanto-costa) on the road con il nostro cane e il nostro gatto ed eccoti una comoda lista di cosa dovresti assolutamente portare con te per **rendere il tuo viaggio indimenticabile** insieme al tuo fido compagno a quattro zampe 🐶🐱!
+Viaggiamo [da anni](/blog/quanto-costa-vivere-in-camper/) on the road con il nostro cane e il nostro gatto ed eccoti una comoda lista di cosa dovresti assolutamente portare con te per **rendere il tuo viaggio indimenticabile** insieme al tuo fido compagno a quattro zampe 🐶🐱!
 
 ## Gli essenziali per un viaggio indimenticabile
 

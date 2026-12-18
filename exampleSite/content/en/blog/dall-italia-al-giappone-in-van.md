@@ -127,7 +127,7 @@ Throughout April, two vlogs a week will come out on our channel ({{<extLink "sub
 Alongside the vlogs there will be "60-second mini vlogs" both on {{<extLink "YouTube as shorts" "https://www.youtube.com/channel/UCH3tGEnOnx6ql48zZTSiFvw?sub_confirmation=1">}} and on {{<extLink "Instagram as reels" "https://www.instagram.com/vandipety/">}}, to tell this big adventure a little more "briefly"!
 
 ### Blog
-We're officially opening the **[Overlanding to Japan](https://vandipety.it/categories/direzione-giappone)** (in Italian) series, a set of articles where we'll share anecdotes and useful information about this big trip!
+We're officially opening the **[Overlanding to Japan](https://vandipety.it/categories/giappone-in-camper/)** (in Italian) series, a set of articles where we'll share anecdotes and useful information about this big trip!
 
 What do you say, will you travel with us on this crazy adventure? 
 

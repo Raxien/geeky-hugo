@@ -14,6 +14,8 @@ Sogni di visitare il Giappone per un periodo prolungato? Che tu voglia esplorare
 
 {{< indice >}}
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## Visto Turistico: L'opzione classica (Fino a 90 giorni)
 
 ### Come funziona
@@ -52,7 +54,7 @@ Per ottenere questo visto devi soddisfare i seguenti criteri:
 
 - **Reddito minimo annuo:** Almeno 10 milioni di yen (circa €60.000 al cambio odierno) comprovato tramite dichiarazioni dei redditi o contratti di lavoro
 - **Attività lavorativa remota:** Devi lavorare per aziende o clienti al di fuori del Giappone
-- **Assicurazione sanitaria:** **{{< extLink "Copertura assicurativa" "https://tinyurl.com/VandipetyAssicurazione">}}** valida per tutta la durata del soggiorno
+- **Assicurazione sanitaria:** **{{< extLink "Copertura assicurativa" "aff:heymondo">}}** valida per tutta la durata del soggiorno
 - **Passaporto valido:** Con scadenza non inferiore alla durata del visto richiesto
 
 {{< leggi-anche url="blog/connessione-viaggio-giappone-japan-wireless/" >}}
@@ -97,7 +99,7 @@ Per richiedere il Working Holiday Visa devi:
 - **Età:** Avere tra i 18 e i 30 anni al momento della richiesta
 - **Scopo principale:** Il viaggio deve essere motivato principalmente dalle vacanze e dalla scoperta culturale, non dal lavoro
 - **Risorse economiche:** Dimostrare di avere fondi sufficienti per mantenerti inizialmente (generalmente almeno €3.000)
-- **Assicurazione:** Possedere **{{< extLink "un'assicurazione sanitaria" "https://tinyurl.com/VandipetyAssicurazione">}}** e di viaggio valida
+- **Assicurazione:** Possedere **{{< extLink "un'assicurazione sanitaria" "aff:heymondo">}}** e di viaggio valida
 - **Casellario giudiziale:** Non avere precedenti penali
 - **Prima volta:** Non aver mai ottenuto un Working Holiday Visa per il Giappone in passato
 
@@ -160,7 +162,7 @@ I requisiti variano notevolmente in base al tipo specifico di attività.
 **Per il Long Stay turistico (persone facoltose):**
 - **Età minima:** 18 anni
 - **Requisito economico:** Risparmi personali (o insieme al coniuge) superiori a **30 milioni di yen**
-- **Assicurazione medica privata:** Deve coprire morte, infortuni e malattie **{{< extLink "durante il soggiorno" "https://tinyurl.com/VandipetyAssicurazione">}}**
+- **Assicurazione medica privata:** Deve coprire morte, infortuni e malattie **{{< extLink "durante il soggiorno" "aff:heymondo">}}**
 - **Coniuge accompagnatore:** Il coniuge può accompagnare con lo stesso visto (devono vivere insieme e viaggiare insieme in Giappone)
 - **Nota importante:** I figli **non possono accompagnare** con questo visto
 
@@ -174,7 +176,7 @@ I requisiti variano notevolmente in base al tipo specifico di attività.
 
 **Per il Long Stay turistico:**
 1. Raccogli la documentazione: estratti conto bancari degli ultimi 6 mesi che dimostrino risparmi superiori a 30 milioni di yen
-2. Ottieni **{{< extLink "un'assicurazione medica privata valida per il Giappone" "https://tinyurl.com/VandipetyAssicurazione">}}**
+2. Ottieni **{{< extLink "un'assicurazione medica privata valida per il Giappone" "aff:heymondo">}}**
 3. Puoi richiedere direttamente il visto presso l'Ambasciata/Consolato OPPURE far richiedere un Certificate of Eligibility tramite un proxy in Giappone
 4. Presenta domanda di visto con tutta la documentazione
 5. Una volta in Giappone, puoi richiedere l'estensione da 6 mesi a 1 anno presso l'ufficio immigrazione regionale
@@ -269,7 +271,7 @@ Indipendentemente dal visto, porta sempre con te:
 - Biglietto aereo di ritorno o proseguimento
 - Prenotazione alberghiera o lettera di invito
 - Prova di fondi sufficienti (estratto conto bancario)
-- {{< extLink "Assicurazione di viaggio" "https://tinyurl.com/VandipetyAssicurazione">}}
+- {{< extLink "Assicurazione di viaggio" "aff:heymondo">}}
 
 ### Comportamento all'Immigrazione
 
@@ -292,3 +294,5 @@ Il Giappone offre oggi più opportunità che mai per i cittadini italiani che de
 La chiave è pianificare per tempo, preparare accuratamente la documentazione e scegliere l'opzione più adatta alle proprie esigenze. Con la giusta preparazione, il tuo sogno di vivere in Giappone per mesi può diventare realtà.
 
 Sayonara e buon viaggio! 🇯🇵✈️
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

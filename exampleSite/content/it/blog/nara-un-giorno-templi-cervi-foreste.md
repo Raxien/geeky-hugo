@@ -13,6 +13,8 @@ Hai solo un giorno per scoprire Nara? Nessun problema: **ecco un itinerario perf
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Come arrivare a Nara
 
 Nara è facilissima da raggiungere sia da **Kyoto** che da **Osaka**:

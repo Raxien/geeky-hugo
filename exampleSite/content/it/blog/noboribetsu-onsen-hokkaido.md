@@ -14,6 +14,8 @@ Una delle destinazioni più iconiche per ammirare le onsen giapponesi è sicuram
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## Dove si trova Noboribetsu?
 
 Noboribetsu è situata sulla costa sud-orientale di Hokkaido, a circa un'ora e mezza di auto o treno dalla città di Sapporo. La città è famosa per il suo vasto e variegato complesso termale, che si estende lungo la valle di Jigokudani, la "Valle dell'Inferno".

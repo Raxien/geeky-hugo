@@ -1,4 +1,4 @@
-{{ $url := .Get "url" }}
+{{ $url := partial "affiliate-url.html" (.Get "url") }}
 {{ $title := .Get "title" }}
 {{ $description := .Get "description" }}
 {{ $type := .Get "type" }}

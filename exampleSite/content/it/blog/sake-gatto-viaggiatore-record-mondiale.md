@@ -12,6 +12,8 @@ draft: false
 Il nostro Sakè non è un gatto qualunque. Con il suo spirito avventuroso, **ha conquistato il titolo di gatto più viaggiatore al mondo**, eguagliando il record esistente e diventando una leggenda per chi ama viaggiare — e per chi ama i gatti, ovviamente.
 Quella che era nata come un’idea scherzosa si è trasformata in un’avventura epica, portandolo a esplorare gli angoli più remoti del pianeta con un coraggio fuori dal comune.
 
+> Viaggi con cane o gatto? Parti dalla nostra **[guida completa per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/)**: documenti, vaccini, frontiere e consigli pratici.
+
 ## L'inizio
 Tutto è iniziato il 18 maggio 2022, quando abbiamo deciso di cambiare vita e vivere in camper: prima in Europa, poi in Africa. 
 Arrivati in Senegal, però, ci siamo chiesti: **esisterà un record di paesi visitati con un gatto?**

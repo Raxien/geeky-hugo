@@ -5,7 +5,7 @@ slug: assicurazione-camper-canada-usa-messico
 description: "Assicurare un camper europeo in Canada, USA e Messico non è semplice: ecco dove l'abbiamo trovata, quanto costa e come funziona l'assistenza stradale."
 image: "https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1790380536/articoli/viaggi/assicurazione-camper-europe-nord-america-jygslmeb"
 date: 2026-09-25T10:00:00+02:00
-categories: ["Assicurazione"]
+categories: ["Nord America in Camper", "Guide pratiche"]
 continent: Nord America
 country: Canada
 countries: ["Stati Uniti", "Messico"]
@@ -16,6 +16,8 @@ draft: false
 Se viaggi con un camper immatricolato in Europa, trovare un'assicurazione valida in Nord America non è affatto scontato. La maggior parte delle compagnie locali lavora solo con veicoli targati USA o Canada, e le opzioni per un mezzo straniero si riducono a poche realtà specializzate.
 
 In questo articolo trovi le due compagnie che abbiamo usato per assicurare Toto, i costi reali e come abbiamo gestito l'assistenza stradale in caso di guasto o incidente.
+
+> Fa parte delle nostre guide per il **Nord America in camper**: [Canada in camper](/destinazioni/canada/), [Messico in camper](/destinazioni/messico/), [come spedire il camper dal Giappone al Canada](/blog/spedire-camper-giappone-canada/) ed [entrare in Messico in camper](/blog/entrare-in-messico-in-camper-dogane-tip-fmm/).
 
 ## Perché è difficile assicurare un camper europeo
 
@@ -42,7 +44,7 @@ Per **1 mese**, Canada incluso:
 
 ## InterSecureGroup
 
-{{< extLink "InterSecureGroup" "https://intersecuregroup.com/" >}} offre due livelli di copertura, entrambi tramite la compagnia National Unity, classificazione Motorhome Class B, validi per USA e Canada. Offre due opzioni che costa per 1 mese, Canada incluso:
+{{< extLink "InterSecureGroup" "https://intersecuregroup.com/" >}} offre due livelli di copertura, entrambi tramite la compagnia National Unity, classificazione Motorhome Class B, validi per USA e Canada. Ecco quanto costano le due opzioni per 1 mese, Canada incluso:
 
 **Liability only:** 69,70 USD
 
@@ -75,7 +77,7 @@ Per il traino e i guasti meccanici in USA e Canada usiamo {{< extLink "Good Sam"
 
 **Per attivarlo** serve solo un indirizzo, per esempio quello di un hotel o di un campeggio dove ti trovi. Non chiedono altri documenti.
 
-La consigliamo vivamente perché i USA e Canadai costi per il traino sono molto cari. Per un camper, essere trainati per soli 40km, può costare anche 400 dollari.
+La consigliamo vivamente perché in USA e Canada i costi per il traino sono molto cari. Per un camper, essere trainati per soli 40km, può costare anche 400 dollari.
 
 ## Quanto costa in totale
 
@@ -87,3 +89,5 @@ Mettendo insieme assicurazione ed assistenza stradale, il costo indicativo è:
 | Good Sam, piano Platinum (annuale) | 79,95 USD |
 
 Le cifre variano in base alla durata della polizza assicurativa che scegli, mentre Good Sam è un abbonamento annuale valido indipendentemente da quanto tempo resti nel continente.
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

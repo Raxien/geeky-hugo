@@ -18,6 +18,8 @@ Questa metropolitana non è solo un mezzo di trasporto, ma un vero e proprio mus
 La Metropolitana di Mosca è aperta tutti i giorni, 365 giorni all’anno, dalle 5:30 di mattina fino all’una di notte.
 Nella maggior parte dei vagoni della metropolitana di Mosca si può trovare la connessione al **Wifi gratuito**, mentre nelle stazioni, data la profondità sottoterra, potrebbe non esserci segnale internet. 
  
+{{< compra-libro libro="transiberiana" testo="Da Mosca parte la Transiberiana: la nostra guida per percorrerla on the road." >}}
+
 ## App utili
 
 Per evitare di perderti all’interno delle numerose fermate della metropolitana ti consigliamo di scaricare la mappa, o richiederla in una delle stazioni. A proposito, scarica l’applicazione **"Yandex Maps"** ({{< extLink "versione iOS" "https://apps.apple.com/us/app/yandex-maps-navigator/id313877526">}} o {{< extLink "versione Android" "https://play.google.com/store/apps/details?id=ru.yandex.yandexmaps&hl=en_IN">}}), unica app che funziona sul suolo Russo, per tracciare il percorso più opportuno da effettuare da un punto all’altro della città.

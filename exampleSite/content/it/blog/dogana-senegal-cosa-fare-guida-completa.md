@@ -1,15 +1,18 @@
 ---
-title: "Viaggio in Senegal in camper: Guida a dogana e informazioni Utili"
+title: "Senegal in camper: dogana di Diama o Rosso, passavant e costi"
 author: Paolo
-description: "Tutto quello che devi sapere se vuoi entrare in Senegal in moto, auto o camper!"
+description: "Entrare in Senegal in camper, auto o moto: Diama o Rosso, visto, passavant o Carnet de Passages, assicurazione Carte Brune, rinnovi e problemi reali in dogana."
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1681839060/Articoli/Copertine/Senegal_in_Van_nbfqyv.jpg
 date: 2023-03-26T17:00:00.000
+lastmod: 2026-12-18T12:00:00+01:00
 categories: ["Africa in Camper", "Guide pratiche"]
 continent: Africa
 country: Senegal
 type: regular
 draft: false
 ---
+> **Aggiornato a dicembre 2026**: abbiamo aggiunto le novità sul ponte di Rosso, sul visto e sulla febbre gialla. I costi e i racconti in dogana sono quelli che abbiamo vissuto nel 2023: le tariffe ufficiali non vengono pubblicate e cambiano spesso.
+
 Se vuoi arrivare in Senegal a bordo del tuo mezzo che sia moto, auto o camper e non sai come fare, **sei nel posto giusto**! 
 Entrare in Senegal con il proprio mezzo è fattibile con le dovute accortezze e armandosi di pazienza.
 Il nostro ingresso nel paese non è stato dei migliori quindi nel corso della nostra permanenza abbiamo **deciso di raccogliere varie informazioni che ti mettiamo a disposizione** se fossi intenzionato a intraprendere la stessa avventura. 
@@ -17,16 +20,19 @@ Mettiti comodo e buona lettura.
 
 {{< indice >}}
 
+`Aggiornamento 2026` 
+**Ponte di Rosso**: è in costruzione dal 2021 e dovrebbe sostituire il traghetto (bac). Le autorità hanno rinviato l'apertura al traffico al **2027**: fino ad allora a Rosso si attraversa ancora con il bac.
+
 `Aggiornamento 2024` 
 A seguito delle elezioni presidenziali tenutesi in Senegal a marzo 2024 la situazione nella dogana di Rosso sembra essere cambiata.
 
 Inoltre gli amici di {{< extLink "@R4 Team Piemonte" "https://www.instagram.com/r4teampiemonte/">}} sono andati da Saluzzo fino a Dakar ad agosto 2024 passando proprio presso questa dogana e grazie all'aiuto di un passeur hanno pagato circa 200 euro impiegando 4 ore a uscire dalla Mauritania e entrare in Senegal senza alcun problema. 
-Lasciamo di seguito i contatti:
+Lasciamo di seguito il contatto che ci hanno segnalato nel 2024 (non verificato da noi):
 
 **Ifra Ril Passeur**  
 **+222 48 58 71 16**
 
-Consigliamo comunque di **proseguire la lettura dell'articolo** e di verificare su iOverlander ({{< extLink "qui" "https://www.ioverlander.com/places/98598-rosso">}} e {{< extLink "qui" "https://www.ioverlander.com/places/100969-border-rosso-mauretanie-to-senegal">}}) la situazione aggiornata.
+Consigliamo comunque di **proseguire la lettura dell'articolo** e di verificare su iOverlander ({{< extLink "qui" "https://www.ioverlander.com/places/98598-rosso">}} e {{< extLink "qui" "https://www.ioverlander.com/places/100969-border-rosso-mauretanie-to-senegal">}}) la situazione aggiornata (per vedere le schede serve un account gratuito).
 
 ## Premessa
 Prima di iniziare una piccola premessa: per arrivare al confine senegalese dal nord bisogna attraversare prima **il Marocco** (guarda {{< extLink "qui la nostra avventura" "https://www.youtube.com/watch?v=9fsV_nTm9bg">}}) e poi **la Mauritania** ([clicca qui se vuoi avere informazioni in merito](/blog/viaggio-mauritania-on-the-road-dogane/)). Se vuoi intraprendere quest'avventura ti consigliamo vivamente di leggere i precedenti articoli per conoscere la condizione delle strade e i costi da sostenere per arrivare a destinazione!
@@ -44,13 +50,13 @@ Entrambe hanno i loro **pro** e soprattutto **contro** e la scelta dipende essen
 ### Rosso
 {{< procontro pro1="Facilmente raggiungibile con qualsiasi mezzo" pro2="Raggiungibile in qualsiasi stagione" contro1="Estremamente corrotta" contro2="Costi esorbitanti per entrare (e uscire)">}}
 
-La strada è molto facile da percorrere, tutta asfaltata e facilmente raggiungibile a bordi di qualsiasi mezzo.
+La strada è molto facile da percorrere, tutta asfaltata e facilmente raggiungibile a bordo di qualsiasi mezzo.
 Il vero problema è l'estrema corruzione che si riflette in costi esorbitanti se si vuole passare da questa dogana. Quando eravamo al famoso [Zebrabar](/blog/guida-senegal-in-camper-itinerari/), abbiamo sentito di persone che hanno sborsato addirittura 1000 euro per entrare (e immaginiamo lo stesso per uscire dal Senegal)!
 
 ### Diama
 {{< procontro pro1="Economica" pro2="Poco frequentata" contro1="Meno facile da raggiungere" contro2="Durante la stagione delle piogge raggiungibile solo con un 4x4">}}
 
-L'unico problema di questa dogana è la strada in quanto dall'ultima "città" della Mauritania al confine ci sono 48 chilometri di strada sterrata **in pessime condizioni** il cui tempo di percorrenza è di circa 2 ore e mezza. Questa strada diventa **impraticabile per i mezzi non 4x4** durante la stagione delle piogge. Ha di positivo che si trova all'interno del **parco del Dwailing** e permette di avvistare numerosi animali selvatici, soprattutto facoceri e uccelli di tutti i colori che migrano verso il vicino [parco del Djoudj](/blog/informazioni-viaggio-senegal).
+L'unico problema di questa dogana è la strada in quanto dall'ultima "città" della Mauritania al confine ci sono 48 chilometri di strada sterrata **in pessime condizioni** il cui tempo di percorrenza è di circa 2 ore e mezza. Questa strada diventa **molto difficile, a volte impraticabile per i mezzi non 4x4** durante la stagione delle piogge, da agosto a novembre. Ha di positivo che si trova all'interno del **parco del Diawling** e permette di avvistare numerosi animali selvatici, soprattutto facoceri e uccelli di tutti i colori che migrano verso il vicino [parco del Djoudj](/blog/informazioni-viaggio-senegal).
 
 Prestando attenzione, la strada si riesce a percorrere anche con un camper mansardato (come {{< extLink "hanno fatto i nostri amici" "https://youtu.be/bEgypQBv2wI">}}).
 
@@ -80,13 +86,15 @@ Se come noi hai deciso di andare verso la dogana di Diama, una volta lasciata la
 ### Dove fare il visto
 Lasciandoti la Mauritania alle spalle procedi verso **l'edificio di destra** con il passaporto ben stretto in mano. È un passaggio abbastanza veloce. Giusto il tempo di prendere le impronte e scattare una fotografia con una webcam.
 
-La durata del visto di permanenza in Senegal, in qualità di turista, è di **90 giorni**.
+Con il passaporto italiano non serve un visto da richiedere prima: in qualità di turista puoi restare in Senegal fino a **90 giorni**. A dicembre 2024 il governo senegalese ha annunciato di voler applicare la **reciprocità dei visti** ai paesi che li chiedono ai cittadini senegalesi, Unione Europea compresa: per quanto ci risulta non è ancora applicata, ma controlla prima di partire.
+
+**Febbre gialla**: la Mauritania è in parte considerata a rischio febbre gialla, quindi entrando da lì può esserti chiesto il certificato di vaccinazione. Verifica le regole aggiornate prima di partire.
 
 ### Dove fare le pratiche del mezzo
 Una volta ottenuto il visto, sempre con la Mauritania alle spalle procedi verso **l'edificio di sinistra** con il libretto di circolazione (o una fotocopia, non si sa mai) per sbrigare tutte le faccende relative al mezzo. Qui esistono varie possibilità che dipendono dall'età del mezzo o dal fatto che tu abbia o meno il **Carnet de passages** (CdP da ora in poi).
 
 ### Carnet de Passages: serve?
-Per entrare in Senegal non è richiesto il CdP (se non sai di cosa si tratta trovi maggiori informazioni in merito a questo documento sul sito dell'{{< extLink "ACI" "https://www.aci.it/il-club/soci-in-viaggio/per-chi-va-allestero/carnet-de-passages-en-douane.html">}}) ma è consigliato in quanto:
+Per entrare in Senegal non è richiesto il CdP (se non sai di cosa si tratta trovi maggiori informazioni in merito a questo documento sul sito dell'{{< extLink "ACI" "https://aci.gov.it/servizio/carnet-de-passages-en-douane/">}}) ma è consigliato in quanto:
 - non avrai problemi burocratici
 - non avrai costi aggiuntivi 
 - fa sì che ti venga rilasciato un passavant da rinnovare solo una volta
@@ -107,7 +115,7 @@ Se si ha il CdP bisogna rinnovarlo solo una volta presso la dogana di Dakar.
 Se si ha il Passavant si può rinnovare al massimo due volte ogni 15 giorni presso le dogane di:
     - Saint Louis
     - Dakar
-    - Kaolak
+    - Kaolack
     - Tambacounda
     - Ziguinchor
 
@@ -122,9 +130,11 @@ Non c'è un luogo ben preciso all'interno della dogana quindi dovrai chiedere. N
 ### Ma quanto mi costa?
 Se hai deciso di andare verso la dogana di Diama, prima di poterla raggiungere e in uscita dalla Mauritania, ti aspettano alcune "tasse" obbligatorie da pagare: le trovi tutte nel [dettaglio nell'articolo dedicato](/blog/viaggio-mauritania-on-the-road-dogane/#quanto-abbiamo-speso).
 
-Sia arrivando dalla dogana della Mauritania che per uscire da quella Senegalese bisogna attraversare un semplice ponte alla cui fine è presente una sbarra che per può esser alzata alla modica cifra di 800 oug (moneta della Mauritania) o 8 euro.
+Sia arrivando dalla dogana della Mauritania che per uscire da quella Senegalese bisogna attraversare un semplice ponte alla cui fine è presente una sbarra che nel 2023 poteva essere alzata alla modica cifra di 800 oug (moneta della Mauritania) o 8 euro (al ritorno, nell'[articolo sulla Mauritania](/blog/viaggio-mauritania-on-the-road-dogane/#quanto-abbiamo-speso), trovi quanto abbiamo pagato contrattando).
 
 Il visto è gratuito per i cittadini che possiedono il passaporto italiano.
+
+*Le cifre che seguono sono quelle del 2023: non sono pubblicate ufficialmente e cambiano da un doganiere all'altro, quindi controlla le segnalazioni più recenti su iOverlander e sul forum HUBB.*
 
 Se hai il **Carnet de passages** non avrai altri costi aggiuntivi mentre se devi ottenere il **passavant** i costi sono, in teoria, i seguenti:
 - veicolo con meno di 8 anni: {{< underline "10 euro">}}
@@ -133,9 +143,11 @@ Se hai il **Carnet de passages** non avrai altri costi aggiuntivi mentre se devi
 Nella realtà, a meno che non usi [qualche escamotage](#trucchi-e-consigli), ti toccherà pagare 250 euro a prescindere dall'età del mezzo.
 Questi sono i costi per chi proviene dalla Mauritania, se provieni dalla Guinea o dalla Gambia il costo è **di circa 10 euro!**
 
-L'assicurazione per il veicolo costa 30 euro ed è valida per 30 giorni (oltre a risultare valida anche in Gambia).
+L'assicurazione per il veicolo (la *Carte Brune* CEDEAO, valida nei paesi ECOWAS) nel 2023 costava 30 euro per 30 giorni ed era valida anche in Gambia.
 
-Riassumendo:
+Una nota se pensi di vendere o sdoganare il mezzo: il Senegal non permette di **immatricolare** veicoli con più di 10 anni. Non riguarda chi entra da turista con passavant o CdP.
+
+Riassumendo (2023):
 -   con CdP: totale 38 euro
 -   senza CdP: totale 288 euro
  
@@ -163,13 +175,13 @@ Ci siamo recati al terzo giorno a Saint Louis, dove il doganiere è stato irremo
 Dogane in cui abbiamo rinnovato successivamente senza problemi:
 
 - Dakar
-- Zuguinchor 
+- Ziguinchor 
 
 Il nostro dubbio quindi è che venga "manomesso" il documento iniziale qualora non sia stato effettuato in anticipo a pagamento tramite la famosa agenzia di riferimento. 
 
 Nel caso si voglia stare di più in Senegal con il proprio mezzo o nel caso in cui vengano creati problemi con il passavant, si può uscire dal paese entrando in Gambia o Guinea Bissau.
-In Gambia il visto costa 5000 F a persona più 5000 F per il mezzo e in uscita si ha diritto a un nuovo passavant pagando 2500 F. Questo avviene se si sta più di un giorno. Nel caso del solo attraversamento pare non venga rilasciato un nuovo passavant.
-Entrando dalla Guinea Bisseau il passavant per il Senegal costa 4 euro.
+Nel 2023 in Gambia il visto costava 5000 F a persona più 5000 F per il mezzo e in uscita si ha diritto a un nuovo passavant pagando 2500 F. Questo avviene se si sta più di un giorno. Nel caso del solo attraversamento pare non venga rilasciato un nuovo passavant.
+Entrando dalla Guinea-Bissau il passavant per il Senegal costava 4 euro (2023).
 
 ## Trucchi e consigli
 Un po' di consigli utili e due trucchi da usare se vuoi procedere in autonomia senza passeur. 
@@ -208,3 +220,5 @@ Per altre informazioni, itinerari e mappe sul Senegal e sui paesi da attraversar
 - [Senegal: guida completa](/blog/guida-senegal-in-camper-itinerari/)
 - [Senegal: il nostro itinerario e le mappe](/blog/informazioni-viaggio-senegal/)
 - [Mauritania: come attraversare la dogana](/blog/viaggio-mauritania-on-the-road-dogane/)
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

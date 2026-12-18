@@ -23,7 +23,7 @@ logo_height = "40px"
 mainSections = ["blog"]
 mobile = ""
 navbar_fixed = false
-recent_post_title = "Ultimi Post"
+# recent_post_title: spostato in i18n (recent_posts_title), era italiano anche su .com
 search = true
 ai_summary_enabled = false 
 revolut = "https://revolut.com/referral/?referral-code=paolot2jp!OCT1-26-AR-L1&geo-redirect"

@@ -27,7 +27,7 @@ Questi luoghi ci sono stati consigliati da Davide, e ci sentiamo di consigliarte
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1683208308/IMG_0737_foal8a.jpg">}}
 
 **{{< underline "Museo Straat">}}**: è il {{<extLink "museo di street-art" "https://https://straatmuseum.com/en/">}} nel quartiere nord della città. Troverai opere anche sui muri dei palazzi limitrofi, ma la suo interno si nascondono delle vere opere d'arte. Tra queste citiamo anche le opere dell'italiano Millo (che potete vedere anche {{<extLink "a Torino per esempio" "https://www.turismotorino.org/it/esperienze/cultura/musei-e-fondazioni/arte-barriera-murales-millo">}}) Potresti anche vedere qualche artista all'opera. 
-Il quartiere è raggiungibile {{<extLink "https://reisinfo.gvb.nl/en/lijnen/F4/dienstregeling/heen/4257/ma-tm-vr " " gratuitamente con il traghetto F4">}}.
+Il quartiere è raggiungibile {{<extLink "gratuitamente con il traghetto F4" "https://reisinfo.gvb.nl/en/lijnen/F4/dienstregeling/heen/4257/ma-tm-vr">}}.
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1683208301/IMG_1447_qfofcr.jpg">}}
 

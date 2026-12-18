@@ -87,7 +87,7 @@ Follow our adventure [from Italy to Japan](/blog/italy-to-japan-overland-van-jou
 
 ### Destination spotlights
 Deep dives into specific regions and places, such as:
-- [Morocco's 5 dream spots](/blog/morocco-5-dream-spots/)
+- [Morocco's 5 dream spots](/blog/morocco-campervan-5-dream-spots/)
 - Hidden gems in Georgia
 - The beauty of Casamance in Senegal
 - And much more

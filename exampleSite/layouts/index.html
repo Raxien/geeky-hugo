@@ -246,11 +246,9 @@
   <div class="container">
     <div class="row row-mobile">
       <div class="col-lg-16 mb-5 mb-lg-0">
-        {{with site.Params.recent_post_title}}
         <div class="section-title">
-          <h2 class="h3 title-border">{{ . | markdownify}}</h2>
+          <h2 class="h3 title-border">{{ i18n "recent_posts_title" }}</h2>
         </div>
-        {{end}}
       </div>
     </div>
     <div class="row">
@@ -258,17 +256,9 @@
         <div class="border pt-4 mb-5 rounded">
           <div class="row mx-0 g-5">
             <!-- recent post -->
-            {{ $featuredPosts := where (where (where site.RegularPages "Type" "featured") "Draft" "!=" true) "Lang" .Lang }}
-            {{ $firstFiveFeatured := first 5 $featuredPosts }}
-            {{ $excludedPermalinks := slice }}
-            {{ range $firstFiveFeatured }}
-              {{ $excludedPermalinks = $excludedPermalinks | append .RelPermalink }}
-            {{ end }}
-            {{ $remainingPosts := where (where (where (where site.RegularPages "Section" "in" site.Params.mainSections) "Draft" "!=" true) "Lang" .Lang) "RelPermalink" "not in" $excludedPermalinks }}
-            {{/* Prima pagina più corta (12 invece di 20): meno DOM e meno immagini
-                 lazy da gestire al primo caricamento su mobile. "Mostra altro"
-                 carica le successive. */}}
-            {{ $paginator := .Paginate $remainingPosts 12 }}
+            {{/* Paginatore condiviso con head.html (noindex/canonical su /page/N/):
+                 la logica (esclusione dei featured, 12 per pagina) sta lì. */}}
+            {{ $paginator := partial "list-paginator.html" . }}
             {{ range $paginator.Pages }}
             <div class="col-md-6 mb-4">
               {{ .Render "post" }}

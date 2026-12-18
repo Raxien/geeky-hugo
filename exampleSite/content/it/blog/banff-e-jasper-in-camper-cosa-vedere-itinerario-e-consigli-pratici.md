@@ -4,7 +4,7 @@ description: 'Banff e Jasper in camper: itinerario di 7 giorni, cosa vedere, Ice
 image: /uploads/okanaganvalley.png
 date: 2026-08-23T08:58:00
 categories:
-  - Canada in camper
+  - Nord America in Camper
 continent: Nord America
 country: Canada
 type: regular

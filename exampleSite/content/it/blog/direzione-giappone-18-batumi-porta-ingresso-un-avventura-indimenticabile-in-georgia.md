@@ -10,7 +10,7 @@ country: Georgia
 draft: false
 ---
 
-Dopo due mesi e più passati in **[Turchia](/categories/Turchia)** è giunta l'ora di lasciarci alle spalle il mondo mussulmano ed entrare in un nuovo paese toltalmente ortodosso, 30 esimo paese di quest'avventura che [ci sta portando in Giappone](/blog/dall-italia-al-giappone-in-van): **benvenuta Georgia!**
+Dopo due mesi e più passati in **[Turchia](/categories/turchia-in-camper/)** è giunta l'ora di lasciarci alle spalle il mondo mussulmano ed entrare in un nuovo paese toltalmente ortodosso, 30 esimo paese di quest'avventura che [ci sta portando in Giappone](/blog/dall-italia-al-giappone-in-van): **benvenuta Georgia!**
 
 ## Un caleidoscopio di contrasti tra grattacieli, storia e sapori autentici
 Sognavamo da tempo di visitare la Georgia, **un paese avvolto nel mistero e ricco di fascino**. Finalmente, dopo varie vicissitudini, siamo riusciti a realizzare il nostro sogno, raggiungendolo a bordo del nostro van insieme a Olimpia e Sakè. La Georgia è stato il trentesimo paese che abbiamo visitato in questo modo e l'attesa è stata ampiamente ricompensata.

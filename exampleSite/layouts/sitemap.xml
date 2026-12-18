@@ -2,25 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml"
   xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  {{/* Le pagine sezione (.Kind "section") sono escluse, tranne l'indice
-       /destinazioni/ che è una landing page vera (elenco hub per paese) e
-       come tale va nel sitemap. */}}
-  {{ range .Data.Pages }}{{ if and (or (ne .Kind "section") (eq .RelPermalink "/destinazioni/")) (ne .Params.sitemap_ignore true) (ne .RelPermalink "/") }}
+  {{/* Incluse: home, pagine singole, archivi categoria e l'indice
+       /destinazioni/ (landing vera, elenco hub per paese). Escluse le altre
+       pagine sezione, "sitemap_ignore: true" e tutto ciò che
+       partials/is-indexable.html considera noindex (robots noindex, categorie
+       thin): la sitemap deve elencare solo URL indicizzabili, coerente con il
+       meta robots di head.html. */}}
+  {{ range .Data.Pages }}{{ if and (or (ne .Kind "section") (eq .Section "destinazioni")) (ne .Params.sitemap_ignore true) (partial "is-indexable.html" .) }}
   <url>
     <loc>{{ .Permalink }}</loc>{{ if not .Lastmod.IsZero }}
     <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>{{ end }}{{ with .Sitemap.ChangeFreq }}
     <changefreq>{{ . }}</changefreq>{{ end }}{{ if ge .Sitemap.Priority 0.0 }}
-    <priority>{{ .Sitemap.Priority }}</priority>{{ end }}{{ if .IsTranslated }}{{ range .Translations }}
+    <priority>{{ .Sitemap.Priority }}</priority>{{ end }}{{ if .IsTranslated }}{{ $alternates := slice }}{{ range .AllTranslations }}{{ if partial "is-indexable.html" . }}{{ $alternates = $alternates | append . }}{{ end }}{{ end }}{{ if ge (len $alternates) 2 }}{{ range $alternates }}
     <xhtml:link
                 rel="alternate"
                 hreflang="{{ .Language.Lang }}"
                 href="{{ .Permalink }}"
-                />{{ end }}
+                />{{ end }}{{ range $alternates }}{{ if eq .Language.Lang "it" }}
     <xhtml:link
                 rel="alternate"
-                hreflang="{{ .Language.Lang }}"
+                hreflang="x-default"
                 href="{{ .Permalink }}"
-                />{{ end }}
+                />{{ end }}{{ end }}{{ end }}{{ end }}
     {{ $page := . }}
     {{ $videoIDs := findRE `data-video-id="[a-zA-Z0-9_-]+"` .Content }}
     {{ range $videoIDs }}

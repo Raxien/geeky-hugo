@@ -62,7 +62,7 @@ Many motorways in Japan are toll roads **and can be quite expensive**. If you re
 
 ## 11. Sleeping in a campervan: where is it allowed?
 Sleeping in your vehicle isn't banned in Japan, but it's important to do it in the right places. Here are the most common options:
-* **Michi-no-Eki (道の駅):** these are free rest areas, often surrounded by nature or next to villages, where you're allowed to spend the night in a campervan. They have toilets open 24 hours a day and often sell local produce. [Find out more in our article here.](https://vandipety.it/blog/sosta-camper-in-giappone-molto-piu-di-un-parcheggio) (guide in Italian)
+* **Michi-no-Eki (道の駅):** these are free rest areas, often surrounded by nature or next to villages, where you're allowed to spend the night in a campervan. They have toilets open 24 hours a day and often sell local produce. [Find out more in our article here.](/blog/michi-no-eki-campervan-parking-japan/)
 * **Motorway service areas (SA/PA):** on motorways there are equipped areas where you can stop for the night. They're safe, clean and often have restaurants and shops open even in the evening.
 * **Camper parks or campsites:** there are several, although less common than in Europe. Some need to be booked in advance.
 * **Private car parks (like Times Parking):** in cities you can stop for a few hours, but overnight parking isn't always allowed (read the signs by translating them with Google Translate).

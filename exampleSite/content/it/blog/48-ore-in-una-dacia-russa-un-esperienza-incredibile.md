@@ -21,6 +21,8 @@ Non riuscivo a credere ai miei occhi. La piccola dependance a lato, con le paret
 
 Ci siamo ritrovati con i pigiami in una borsa, il cibo per gli animali nell’altra, pronti a dormire nei due letti singoli, in una stanza più grande del nostro van, tanto che ci sembrava quasi di poter giocare a nascondino tra quelle quattro mura. 
 
+{{< compra-libro libro="transiberiana" testo="Vuoi attraversare la Russia on the road? Tutto quello che serve è nella nostra guida." >}}
+
 ## Colazione da re e regina 
 La colazione è stata tutta una sorpresa. Abbiamo assaggiato gli **“Etchpetchmac”**, triangolini di pasta sfoglia ripiena, un mix di verdure, una deliziosa caciotta locale e due dolci tipici tatari: i **“Talkysh Kaleve”** - piccole piramidi di farina di frumento, burro, miele, zucchero e acqua - e i **“Çäkçäk”** - un agglomerato grande quanto una pallina di tennis di pasta non lievitata, tagliata e arrotolata in palline fritte nell'olio e inzuppate di miele.
 **Il tutto accompagnato da tazze di caffè lungo, chiacchiere e confidenze, con Emil** che ascoltava paziente e curioso e non mancava di dispensare consigli utilissimi e dettagli sul passato e sul presente dei luoghi che stavamo scoprendo. 

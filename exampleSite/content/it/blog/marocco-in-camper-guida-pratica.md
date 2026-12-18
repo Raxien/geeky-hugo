@@ -95,10 +95,10 @@ Porta con te un quad o mezzo leggero, molto apprezzato da camperisti esperti per
 
 ## Connessione e Telefonia
 
-Maroc Telecom è il principale operatore per SIM mobili locali.  
-- Un pacchetto di telefonia dati e chiamate costa circa 5 euro per la SIM e 5 euro per ogni ricarica mensile.  
-- La copertura è estesa, anche nelle zone desertiche e interne.  
-- Applicazioni come WhatsApp e Skype funzionano bene dove il segnale è forte, anche se Skype può essere limitato in alcune aree.
+In Marocco le SIM prepagate di Maroc Telecom, Orange e inwi si comprano facilmente all'arrivo (serve il passaporto).
+- Prezzi, offerte e copertura dei tre operatori li confrontiamo in {{< articolo "marocco-quale-operatore-internet-scegliere" "quale operatore internet scegliere in Marocco" >}}.
+- Se preferisci non cambiare SIM, puoi usare un'eSIM come {{< extLink "Saily" "aff:saily" >}}: con il codice **vandipetyblog** hai il 15% di sconto.
+- Nelle zone desertiche e interne la copertura può mancare: scarica le mappe offline prima di partire.
 
 ## Sicurezza e Comportamenti Consigliati
 

@@ -51,5 +51,5 @@ Il must have per chi ama l'avventura fuori dalle rotte battute, per chi deve aff
 ## Conclusione: la tecnologia al servizio dell'avventura
 Le app non tolgono il fascino del viaggio in camper, ma lo rendono più pratico e organizzato. Da Google Maps per la navigazione a Park4Night per le soste, queste applicazioni sono alleate preziose per ogni camperista. Tu quali usi? Conosci altre app utili per viaggiare in camper? Lascia un commento e condividi i tuoi consigli con la community!
 
-Se vuoi scoprire altri suggerimenti per la vita in camper, leggi il nostro articolo su [come organizzare un viaggio in camper](/blog/organizzare-viaggio-camper-guida-completa/).
+Se vuoi scoprire altri suggerimenti per la vita in camper, trovi tutti i nostri articoli nella categoria [vita in camper](/categories/vita-in-camper/).
 

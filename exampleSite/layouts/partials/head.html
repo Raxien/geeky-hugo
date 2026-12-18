@@ -16,9 +16,21 @@
 {{- else if .Params.seo_title }}{{ $pageTitle = .Params.seo_title }}
 {{- else if .Title }}{{ $pageTitle = .Title }}
 {{- else }}{{ $pageTitle = .Site.Params.title }}{{ end -}}
+{{- /* Pagine /page/N/ (home, categorie, blog): stesso .Permalink della pagina 1,
+       quindi senza questo avevano title, canonical e robots della pagina 1 ->
+       N copie della home "index, follow" con canonical verso la home. Ora:
+       canonical su se stesse, "noindex, follow" (i link agli articoli restano
+       seguiti) e numero di pagina nel title. */ -}}
+{{- $pageNumber := 1 -}}
+{{- $canonical := .Permalink -}}
+{{- with partial "list-paginator.html" . }}{{ if gt .PageNumber 1 }}{{ $pageNumber = .PageNumber }}{{ $canonical = absURL .URL }}{{ end }}{{ end -}}
+{{- if gt $pageNumber 1 }}{{ $pageTitle = printf "%s (%s)" $pageTitle (i18n "page_n_suffix" (dict "N" $pageNumber)) }}{{ end -}}
+{{- $indexable := partial "is-indexable.html" . -}}
+{{- $description := .Description -}}
+{{- if not $description }}{{ if eq .Kind "term" }}{{ $description = i18n "category_description_fallback" (dict "Title" .Title) }}{{ else }}{{ $description = .Site.Params.description }}{{ end }}{{ end -}}
 <title>{{ $pageTitle }}</title>
-<meta name="description" content="{{ if .Description }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-<meta name="robots" content="{{ with .Params.robots }}{{ . }}{{ else }}index, follow{{ end }}">
+<meta name="description" content="{{ $description }}">
+<meta name="robots" content="{{ with .Params.robots }}{{ . }}{{ else }}{{ if or (gt $pageNumber 1) (not $indexable) }}noindex, follow{{ else }}index, follow{{ end }}{{ end }}">
 
  {{ if hugo.IsProduction }}
 <!-- Start iubenda -->
@@ -101,16 +113,23 @@
 <!-- canonical: sia www che apex servono lo stesso contenuto su entrambi i
      domini (vedi netlify-host-redirects), senza questo tag è un rischio di
      contenuto duplicato agli occhi di Google. -->
-<link rel="canonical" href="{{ .Permalink }}">
+<link rel="canonical" href="{{ $canonical }}">
 
 <!-- multilingual SEO optimizations -->
 <!-- .Permalink (non absLangURL) per risolvere correttamente il baseURL di
      ciascuna traduzione in modalità multihost: it e en vivono su domini
      diversi (vandipety.it / vandipety.com), non su un prefisso di path dello
      stesso dominio, quindi absLangURL restituirebbe sempre il dominio della
-     pagina corrente per tutte le voci del loop. -->
-{{ if .IsTranslated }}
-{{ range .AllTranslations }}
+     pagina corrente per tutte le voci del loop.
+     Solo pagine indicizzabili (pagina 1, non noindex): un hreflang verso una
+     pagina noindex (es. categoria EN con 1 solo articolo) è un errore per
+     Google, quindi le traduzioni non indicizzabili vengono saltate e il
+     blocco esce solo se restano almeno 2 versioni (questa compresa). -->
+{{ if and .IsTranslated $indexable (eq $pageNumber 1) }}
+{{ $alternates := slice }}
+{{ range .AllTranslations }}{{ if partial "is-indexable.html" . }}{{ $alternates = $alternates | append . }}{{ end }}{{ end }}
+{{ if ge (len $alternates) 2 }}
+{{ range $alternates }}
 <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
 {{ end }}
 <!-- x-default deve puntare a UNA sola versione, la lingua di default del sito
@@ -118,9 +137,10 @@
      pagina corrente: puntandolo a .Permalink la versione IT dichiarava
      x-default = URL IT e la EN dichiarava x-default = URL EN, dando a Google due
      canonici di fallback in conflitto per lo stesso gruppo di traduzioni. -->
-{{ range .AllTranslations }}
+{{ range $alternates }}
 {{ if eq .Lang "it" }}
 <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+{{ end }}
 {{ end }}
 {{ end }}
 {{ end }}

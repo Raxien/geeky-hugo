@@ -22,7 +22,7 @@ We've changed a lot since we set off. If we once needed to know where we'd wake 
 
 ### Where we've been
 
-We've written about every leg of the trip as it happened. To name a few of the countries we crossed: a first long trip southwest — Italy, France, [Portugal](/destinazioni/portogallo/), [Spain](/destinazioni/spagna/), [Morocco](/destinazioni/marocco/), Mauritania and Senegal — and a second one heading east — Turkey, Iraq, Georgia and the Caucasus, Russia, Mongolia, South Korea and [Japan](/destinazioni/giappone/). We're now between [Canada](/destinazioni/canada/) and the United States. You'll find all the guides, itineraries and real costs on the [Destinations](/destinazioni/) page.
+We've written about every leg of the trip as it happened. To name a few of the countries we crossed: a first long trip southwest — Italy, France, [Portugal](/destinations/portugal/), [Spain](/destinations/spain/), [Morocco](/destinations/morocco/), Mauritania and Senegal — and a second one heading east — Turkey, Iraq, Georgia and the Caucasus, Russia, Mongolia, South Korea and [Japan](/destinations/japan/). We're now between [Canada](/destinations/canada/) and the United States. You'll find all the guides, itineraries and real costs on the [Destinations](/destinations/) page.
 
 ### Dig deeper
 

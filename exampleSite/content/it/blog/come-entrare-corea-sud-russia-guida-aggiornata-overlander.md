@@ -31,6 +31,8 @@ In caso di tifoni o meteo avverso la traversata può essere cancellata e ti tocc
 Trovi gli uffici della DuWon a Vladivostok {{< extLink "a quest'indirizzo" "https://maps.app.goo.gl/Vgwo16BjmLCavanu8" >}}.
 
 
+{{< compra-libro libro="transiberiana" testo="Per arrivare al traghetto per la Corea attraversi la Russia: la nostra guida alla Transiberiana on the road." >}}
+
 ## Il traghetto GNL Ferry da Vladivostok a Sokcho
 
 Da agosto 2025 è stata inaugurata una nuova tratta da Vladivostok a Sokcho. Stando {{< extLink "al loro sito web" "https://gnlferry.com/main" >}} (solo in coreano e russo):  
@@ -153,3 +155,5 @@ Questi accorgimenti ti permetteranno di affrontare la traversata con serenità e
 
 ## Pronto per l’avventura? Condividi la tua esperienza!
 Entrare in Corea del Sud dalla Russia in camper è un’esperienza unica, ma richiede preparazione. Hai domande o vuoi un consiglio personalizzato? Scrivici nei commenti o contattaci direttamente tramite il nostro form! Se hai già fatto questo viaggio, condividi i tuoi suggerimenti qui sotto: la tua esperienza potrebbe ispirare e aiutare altri overlander a realizzare il loro sogno asiatico!
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

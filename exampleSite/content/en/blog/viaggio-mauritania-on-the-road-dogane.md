@@ -47,7 +47,7 @@ By doing this, the next day we reached the capital during the lunchtime lull and
 ## Useful information
 
 ### Documents
-To travel in Mauritania you need a passport valid for at least six months. **You'll need to get a paid visa at customs and a paid passavant for the vehicle.** For costs, you'll find everything in the dedicated section further [below](#Spesa).
+To travel in Mauritania you need a passport valid for at least six months. **You'll need to get a paid visa at customs and a paid passavant for the vehicle.** For costs, you'll find everything in the dedicated section further [below](#how-much-we-spent).
 
 `Update`
 Starting from January 2025, Mauritania allows you to apply for a visa online. You can submit the application {{< extLink "by visiting this address" "https://anrpts.gov.mr/visa/requestvisa" >}} and following the guided process.
@@ -60,7 +60,7 @@ You can withdraw from ATMs in the cities and exchange money at customs (not reco
 {{< card>}}
 
 ### Health insurance
-Before setting off we recommend taking out **health insurance.** As always, we recommend **{{<extLink "Heymondo" "https://tinyurl.com/VandipetyAssicurazione">}}** health insurance, which offers unlimited coverage worldwide.
+Before setting off we recommend taking out **health insurance.** As always, we recommend **{{<extLink "Heymondo" "aff:heymondo">}}** health insurance, which offers unlimited coverage worldwide.
 
 ### Customs
 Entering Mauritania with your own vehicle **is fairly straightforward.** You can handle all the steps on your own, or rely on a passeur, agreeing on a price beforehand (about 20 euros), who will help you cross the no-man's-land coming from Morocco and handle the various procedures for you at the offices.

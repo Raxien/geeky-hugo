@@ -5,7 +5,7 @@ slug: spedire-camper-giappone-canada
 description: "Come abbiamo spedito il camper dal Giappone al Canada: costi reali, RoRo o container, batteria al litio e sdoganamento a Vancouver. Scopri la guida completa."
 image: "https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1790378178/articoli/viaggi/spedire-camper-container-v3eofgho"
 date: 2026-09-24T10:00:00+02:00
-categories: ["Spedizione camper"]
+categories: ["Guide pratiche", "Nord America in Camper"]
 continent: Asia
 country: Giappone
 type: featured
@@ -17,6 +17,8 @@ Dopo un anno in giro per il Giappone, è arrivato il momento di lasciare il paes
 In questa guida trovi cosa abbiamo fatto, con quale spedizioniere, **quanto abbiamo speso davvero** e quali imprevisti abbiamo incontrato (uno è costato parecchio).
 
 {{< indice >}}
+
+> Fa parte delle nostre guide per il **Nord America in camper**: [Canada in camper](/destinazioni/canada/), [Messico in camper](/destinazioni/messico/), [l'assicurazione per Canada, USA e Messico](/blog/assicurazione-camper-canada-usa-messico/) ed [entrare in Messico in camper](/blog/entrare-in-messico-in-camper-dogane-tip-fmm/).
 
 ## In breve: la nostra spedizione
 
@@ -60,7 +62,7 @@ Durante il tragitto il container non viaggia sempre sulla stessa nave dall'origi
 
 Abbiamo contattato varie compagnie, ma **solo una si è resa disponibile, ed era anche la più economica**: {{< extLink "Hollis" "https://ioverlander.com/places/b19d882a-6896-4f4b-a7ca-b5399ffe4540" >}}. Le altre non volevano farci condividere il container, e per noi era fondamentale: dividere il container con un amico motociclista, conosciuto a Vladivostok due anni prima, ci ha fatto risparmiare tantissimo.
 
-**Come l'abbiamo contattato:** la prima [mail a Hollis](mailto:info@kairosone.jp) è rimasta senza risposta. Ci ha aiutato un **amico spedizioniere italiano** che lo conosceva direttamente e ci ha messo in contatto. Da lì abbiamo sbrigato tutto in fretta **via WhatsApp**. Di seguito i contatti:
+**Come l'abbiamo contattato:** la prima [mail a Hollis](mailto:info@kairosone.jp) è rimasta senza risposta. Ci ha aiutato un **amico spedizioniere italiano** che lo conosceva direttamente e ci ha messo in contatto. Da lì abbiamo sbrigato tutto in fretta **via WhatsApp**.
 
 Il giorno della consegna:
 
@@ -163,6 +165,8 @@ Il consiglio: tieni un margine di budget per questo tipo di imprevisti.
 ## E ora, Nord America
 
 Il camper è arrivato, la batteria è di nuovo collegata e siamo pronti. **Seguici** per scoprire come abbiamo adattato il camper a carichi e scarichi in USA e dove andremo.
+
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.
 
 ## Domande frequenti
 

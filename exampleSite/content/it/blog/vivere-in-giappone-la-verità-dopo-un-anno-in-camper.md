@@ -4,7 +4,7 @@ description: Conviene vivere in Giappone? Vi raccontiamo pro, contro, costi e ve
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/v1789837331/un-anno-in-giappone-esperienza_qvryiz.png
 date: 2026-09-19T11:25:00.000
 categories:
-  - Giappone
+  - Giappone in Camper
 continent: Asia
 country: Giappone
 type: featured
@@ -54,7 +54,7 @@ Ora tocca fare i cattivi. Non prendetevela se amate il Giappone: raccontiamo sol
 
 {{< youtube2 "IsXNysrjzHs" >}}
 
-**Farsi amici giapponesi non è semplice.** Anche i camperisti locali, pur riconoscendoci e scrivendoci sui social dopo averci incrociati, raramente si fermavano a fare due chiacchiere. È una cultura molto più riservata della nostra, e forse anche per questo, tra tutte le città che abbiamo attraversato, non ne abbiamo trovata una in cui dire "qui mi fermerei a vivere": ne parliamo anche in [Tokyo ci ha delusi]([/blog/tokyo-ci-ha-delusi/]\(https://vandipety.it/blog/tokyo-ci-ha-delusi/\)).
+**Farsi amici giapponesi non è semplice.** Anche i camperisti locali, pur riconoscendoci e scrivendoci sui social dopo averci incrociati, raramente si fermavano a fare due chiacchiere. È una cultura molto più riservata della nostra, e forse anche per questo, tra tutte le città che abbiamo attraversato, non ne abbiamo trovata una in cui dire "qui mi fermerei a vivere": ne parliamo anche in [Tokyo ci ha delusi](/blog/tokyo-ci-ha-delusi/).
 
 **Vivere con gli animali è complicato.** Le aree cani sono pochissime, spesso a pagamento o con orari fissi, quasi come un asilo. È raro vedere un giapponese passeggiare in città con il cane: di solito il rituale è uscire, andare al parchetto e tornare subito a casa. Genepì l'abbiamo sempre portata ovunque con noi, come facevamo con in Italia, ma qui è più difficile far socializzare gli animali.
 
@@ -69,7 +69,7 @@ Oltre ai contro generali, ce ne sono alcuni specifici di chi si muove con un mez
 - **Rumore notturno**: i giapponesi tendono a lasciare l'aria condizionata o il riscaldamento acceso tutta la notte anche nei parcheggi, e con le finestre aperte per il caldo, dormire può diventare complicato.
 
 {{< sponsor 
-    url="https://heymondo.it?utm_medium=Afiliado&utm_source=VANDIPETY&utm_campaign=PRINCIPAL&cod_descuento=VANDIPETY&ag_campaign=INPUT&agencia=SaXPQpDWZVhQgQkpyDBwl6vglf3XxokNJb2cMUHr"
+    url="aff:heymondo"
     title="HeyMondo"
     description="Ottieni lo sconto del 10% sulla tua prossima assicurazione."
     type="link affiliato"
@@ -80,16 +80,19 @@ Oltre ai contro generali, ce ne sono alcuni specifici di chi si muove con un mez
 
 Ed eccoci alla domanda vera. Dopo un anno qui, l'immagine un po' da turisti che avevamo del Giappone prima di partire è cambiata parecchio. Ci sentiamo fortunati per l'esperienza fatta, ma restare a vivere qui in modo stabile non è affatto semplice come sembra dai social.
 
-Il primo ostacolo è burocratico: per vivere in Giappone serve un visto lavorativo, ottenibile in due modi. Il primo è farsi assumere da un'azienda giapponese, un'opzione che non ci interessa per le dinamiche lavorative locali. Il secondo è aprire un'attività, ma le regole per il visto da imprenditore (il cosiddetto Business Manager) sono cambiate proprio da poco, e in modo drastico. {{< extLink "Dal 16 ottobre 2025 il capitale minimo richiesto per aprire un'azienda è salito da 5 a 30 milioni di yen" "[https://www.bakermckenzie.com/en/insight/publications/2026/02/japan-revises-business-manager-visa-requirements](https://www.bakermckenzie.com/en/insight/publications/2026/02/japan-revises-business-manager-visa-requirements)" >}}, circa 162mila euro, sei volte l'importo precedente, a cui si aggiungono requisiti più stringenti su competenze linguistiche, esperienza gestionale e obbligo di assumere personale. Il risultato, secondo gli stessi dati diffusi dalle autorità, {{< extLink "è che le domande mensili per questo visto sono crollate del 96%" "[https://www.asahi.com/ajw/articles/16560614](https://www.asahi.com/ajw/articles/16560614)" >}}.
+Il primo ostacolo è burocratico: per vivere in Giappone serve un visto lavorativo, ottenibile in due modi. Il primo è farsi assumere da un'azienda giapponese, un'opzione che non ci interessa per le dinamiche lavorative locali. Il secondo è aprire un'attività, ma le regole per il visto da imprenditore (il cosiddetto Business Manager) sono cambiate proprio da poco, e in modo drastico. {{< extLink "Dal 16 ottobre 2025 il capitale minimo richiesto per aprire un'azienda è salito da 5 a 30 milioni di yen" "https://www.bakermckenzie.com/en/insight/publications/2026/02/japan-revises-business-manager-visa-requirements" >}}, circa 162mila euro, sei volte l'importo precedente, a cui si aggiungono requisiti più stringenti su competenze linguistiche, esperienza gestionale e obbligo di assumere personale. Il risultato, secondo gli stessi dati diffusi dalle autorità, {{< extLink "è che le domande mensili per questo visto sono crollate del 96%" "https://www.asahi.com/ajw/articles/16560614" >}}.
 
 Anche una volta ottenuto, il visto dura inizialmente un solo anno: bisogna sperare in un primo rinnovo, poi in uno successivo, e solo dopo eventualmente ambire a qualcosa di più stabile. Nel frattempo, , fino a 30 volte l'importo precedente per la residenza permanente. E per ottenere proprio la residenza permanente servono 10 anni consecutivi nel paese, senza uscire per più di 3 mesi all'anno: **un solo sgarro e il conteggio ricomincia da zero.**
 
 C'è poi un tema meno pratico ma altrettanto pesante: per quanto sforzo metterete nell'imparare la lingua, la cultura, per quanto costruirete un'attività, difficilmente verrete riconosciuti come uno di loro. Resterete sempre il turista, **lo straniero**: un aspetto che pesa meno se si ha un partner giapponese, che porta con sé una famiglia e una rete già radicata nel paese, ma che per due stranieri come noi è tutto da costruire da zero. A questo si aggiunge la distanza dalla famiglia, essendo il Giappone un'isola lontana da tutto.
 
-Detto questo, non è impossibile: sono tantissime le persone, italiani compresi, che hanno scelto di costruire la propria vita lì e ci sono riuscite, spesso anche senza un coniuge giapponese. Se vi interessa leggere storie vere di chi ce l'ha fatta, abbiamo raccolto diverse interviste con connazionali che si sono trasferiti in Giappone, come quella di [Miru](/blog/mirko-insegnante-youtuber-giappone/) o di [Valentina](/blog/valentina-famiglia-periferia-tokyo/) (trovi la playlist completa delle interviste {{< extLink "qui" "[https://www.youtube.com/playlist?list=PLHaclq_J5PZ82KTzZfE4a2O8DOfIGxFeN](https://www.youtube.com/playlist?list=PLHaclq_J5PZ82KTzZfE4a2O8DOfIGxFeN)" >}}).
+Detto questo, non è impossibile: sono tantissime le persone, italiani compresi, che hanno scelto di costruire la propria vita lì e ci sono riuscite, spesso anche senza un coniuge giapponese. Se vi interessa leggere storie vere di chi ce l'ha fatta, abbiamo raccolto diverse interviste con connazionali che si sono trasferiti in Giappone, come quella di [Miru](/blog/mirko-insegnante-youtuber-giappone/) o di [Valentina](/blog/valentina-famiglia-periferia-tokyo/) (trovi la playlist completa delle interviste {{< extLink "qui" "https://www.youtube.com/playlist?list=PLHaclq_J5PZ82KTzZfE4a2O8DOfIGxFeN" >}}).
 
 ## Non un addio, solo un arrivederci
 
 Per noi, in questo momento, la risposta è no: non c'è quella chiamata forte che ci spinga a fare tutti gli sforzi economici, culturali e linguistici necessari per restare. Ma non è un no per sempre. Magari un domani rivedremo questo video e ci diremo che ci mancava il Giappone: intanto, questo articolo resta anche come promemoria di un'esperienza che ci ha cambiati.
 
-Se volete ripercorrere le nostre tappe in Giappone, o seguirci nel nuovo continente che stiamo per raggiungere, trovate tutti i link qui sotto oppure potete ripercorrere la storia completa del nostro viaggio leggendo il nostro libro {{< extLink "Verso l'isola che c'è" "[https://amzn.to/4fhGbAY](https://amzn.to/4fhGbAY)" >}}.
+Se volete ripercorrere le nostre tappe in Giappone, o seguirci nel nuovo continente che stiamo per raggiungere, trovate tutti i link qui sotto oppure potete ripercorrere la storia completa del nostro viaggio leggendo il nostro libro {{< extLink "Verso l'isola che c'è" "https://amzn.to/4fhGbAY" >}}.
+
+{{< compra-libro libro="verso-lisola-che-ce" testo="Tutto il viaggio via terra dall'Italia al Giappone, con Olimpia e Sakè." >}}
+

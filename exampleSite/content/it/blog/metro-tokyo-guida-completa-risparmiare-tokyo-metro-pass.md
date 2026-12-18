@@ -13,6 +13,8 @@ Se stai pianificando un viaggio a Tokyo, uno degli aspetti più importanti da co
 
 {{< indice >}}
 
+> Questo articolo fa parte della nostra guida al **[Giappone in camper](/destinazioni/giappone/)**: lì trovi itinerari, soste, regole della strada e tutti i consigli pratici per organizzare il viaggio.
+
 ## La Metro di Tokyo: Un sistema complesso ma efficiente
 
 Tokyo vanta uno dei sistemi metropolitani più estesi e frequentati al mondo, con oltre 13 linee e centinaia di stazioni che collegano ogni angolo della città. La metropolitana di Tokyo è gestita principalmente da due operatori:

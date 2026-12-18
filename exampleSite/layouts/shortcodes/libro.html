@@ -8,4 +8,4 @@
                                               permette di mescolare posizionali e con nome)
 */ -}}
 {{- $key := cond .IsNamedParams (.Get "libro") (.Get 0) -}}
-{{ partial "book-cta.html" (dict "key" $key "intro" (.Get "testo")) }}
+{{ partial "book-cta.html" (dict "key" $key "intro" (.Get "testo") "page" .Page) }}

@@ -5,7 +5,7 @@ description: "Una delle domande che ci fate più spesso: come si fa la revisione
 slug: "revisione-camper-in-viaggio"
 image: "https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1790013781/articoli/viaggi/revisione-in-giro-mondo-3mtfog6p"
 date: 2026-09-21T10:00:00+01:00
-categories: ["Domande frequenti", "Documenti e procedure"]
+categories: ["Guide pratiche"]
 continent: ""
 country: Italia
 type: regular
@@ -29,3 +29,4 @@ In pratica: **nessuna scorciatoia**, nessun timbro estero che vale qualcosa. La 
 Quello che invece facciamo costantemente, ovunque ci troviamo, è la manutenzione ordinaria: cambi olio, controlli ai freni, alle sospensioni, ai filtri, tutto quello che serve per tenere Toto in salute durante un viaggio così lungo. {{< extLink "Meccanici bravi e affidabili si trovano quasi ovunque" "https://youtu.be/ohRvx7q1bII" >}}, e anzi, in alcuni paesi lavorano meglio e costano meno che in Italia.
 
 Quello che nessun meccanico all'estero può darci, però, è la revisione con valore legale per l'Italia. Per quella, l'unica strada è tornare, o farci rappresentare da chi è rimasto lì.
+Dogane, visti, permessi, assicurazioni e documenti per il mezzo e per gli animali: trovi tutte le nostre esperienze nelle **[guide pratiche per viaggiare in camper all'estero](/categories/guide-pratiche/)**.

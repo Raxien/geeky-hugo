@@ -10,7 +10,7 @@ country: Turchia
 draft: false
 ---
 
-Secondo appuntamento di **[Direzione Giappone](/categories/direzione-giappone)** sempre dalla Turchia, ma questa volta direttamente dall’antica Costantinopoli: benvenuti a Istanbul! 
+Secondo appuntamento di **[Direzione Giappone](/blog/dall-italia-al-giappone-in-van/)** sempre dalla Turchia, ma questa volta direttamente dall’antica Costantinopoli: benvenuti a Istanbul! 
 
 Se avete [letto la scorsa puntata](/blog/direzione-giappone-1-ultimi-giorni-in-europa) saprete che siamo arrivati via terra a Istanbul parcheggiando presso il camping comunale, poco fuori dal centro città ma vicinissimo a tutte le attrazioni grazie alla comodissima e velocissima metropolitana. 
 Saliamo allora su per le scale mobili, mescoliamoci fra le persone del posto, leggiamo i nomi delle fermate e indichiamo con le dita come bambini curiosi quelle moschee che svettano al di là del fiume. 

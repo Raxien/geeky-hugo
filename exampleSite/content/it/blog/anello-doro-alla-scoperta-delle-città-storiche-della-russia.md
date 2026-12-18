@@ -22,6 +22,8 @@ Vladimir, Suzdal, Ivanovo, Kostroma, Yaroslavl, Rostov Velikij, Pereslavl
 Di solito **la partenza e la tappa finale coincidono con Mosca.**
 Noi, che amiamo fare un po’ di testa nostra, abbiamo fatto il giro al contrario, proseguendo poi in direzione est, verso Kazan e Vladivostok, [ma questa è un’altra storia.](/blog/dall-italia-al-giappone-in-van)
 
+{{< compra-libro libro="transiberiana" testo="Dall'Anello d'Oro a Vladivostok: la nostra guida per attraversare la Russia on the road." >}}
+
 ## Le 8 tappe dell’Anello d’oro 
 
 ### Sergeiev Posad

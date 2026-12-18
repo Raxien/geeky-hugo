@@ -70,7 +70,7 @@ A due passi dalla cattedrale ci si può concedere una passeggiata nei giardini d
 ## Ti è venuta fame? 
 In ogni angolo troverai un locale dove consumare tapas, ma ti consigliamo di non perderti il famoso boccadillo della città: **El Bocadillo de Calamares**, ovvero il panino con i calamari fritti! Fa strano che nel centro della Spagna, a ben 350 km dalla costa, il piatto tipico siano i calamari. Il motivo? **Nessuno lo sa**, ma così è. Buon appetito 😂
 
-Se cerchi bene puoi trovare qualche buona offerta, noi ne abbiamo preso uno {{< extLink "da asporto a 3,95 euro" "https://goo.gl/maps/RL1j29kre6bmYvYh6">}} e l'abbiamo consumato al fresco nel [giardino botanico](#4-ammirare-gli-interni-della-stazione-di-atocha). **Era a dir poco delizioso!**
+Se cerchi bene puoi trovare qualche buona offerta, noi ne abbiamo preso uno {{< extLink "da asporto a 3,95 euro" "https://goo.gl/maps/RL1j29kre6bmYvYh6">}} e l'abbiamo consumato al fresco nel [giardino botanico](#7-ammirare-gli-interni-della-stazione-di-atocha). **Era a dir poco delizioso!**
 
 ## Cosa ne pensiamo di Madrid?
 Purtroppo Madrid, fra tutte le capitali europee, è quella che finora **ci ha emozionati di meno.** 

@@ -14,6 +14,8 @@ Che tu viaggi in treno, in camper o in auto, ecco **cinque destinazioni ideali p
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## 1. Dazaifu: tra prugni in fiore, cultura e spiritualità
 
 A soli **30 minuti da Fukuoka**, Dazaifu è una delle mete più amate del Kyushu, che racchiude: **spiritualità, storia, cibo e paesaggi incantevoli**.

@@ -11,7 +11,7 @@ type: featured
 draft: false
 ---
 
-Compared to other cities in [Morocco](/blog/morocco-by-campervan-complete-guide-2025/), Rabat stands out for its modernity and elegance, which feel even more striking when, like us, you arrive in the city by campervan, having driven through towns ravaged by poverty and beaches reduced to open-air dumps. 
+Compared to other cities in [Morocco](/blog/morocco-by-campervan-complete-guide/), Rabat stands out for its modernity and elegance, which feel even more striking when, like us, you arrive in the city by campervan, having driven through towns ravaged by poverty and beaches reduced to open-air dumps. 
 
 Rabat is home to the Royal Palace, government offices, public transport, and plenty of cultural and architectural riches, along with quite a few traces of the past. Since it's not a very sprawling city, you can fit your visit into half a day or a full day and enjoy its distinctly relaxed atmosphere.
 

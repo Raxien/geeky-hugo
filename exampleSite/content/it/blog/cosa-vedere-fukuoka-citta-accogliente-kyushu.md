@@ -15,6 +15,8 @@ Se stai viaggiando nel sud del Giappone o atterri qui con un volo internazionale
 
 {{< indice >}}
 
+> Stai organizzando un viaggio on the road? Nella pagina **[Giappone in camper](/destinazioni/giappone/)** trovi tutti i nostri itinerari e le guide pratiche, da Hokkaidō a Kyūshū.
+
 ## 1. Una passeggiata rilassante al Parco Ōhori
 Inizia la giornata con una camminata nel verde al **Ōhori Park** (大濠公園), un’enorme oasi urbana con un lago centrale, ponti in pietra, carpe giganti e cigni.  
 
