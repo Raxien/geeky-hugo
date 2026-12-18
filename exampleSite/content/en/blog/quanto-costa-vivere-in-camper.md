@@ -2,8 +2,8 @@
 title: 'How much does it cost to live in a campervan? Our real costs after 4 years'
 author: Paolo
 slug: how-much-does-it-cost-to-live-in-a-campervan
-seo_title: 'How much does it cost to live in a campervan: €48,833 in 4 years, the real numbers'
-description: 'How much does it cost to live in a campervan? 1,578 days, 39 countries and 135,000 km: €31 a day for two, costs year by year and by category, our first year on €1,000 a month and how to save.'
+seo_title: 'How much does it cost to live in a campervan: €51,945 in over 4 years, the real numbers'
+description: 'How much does it cost to live in a campervan? more than 4 years and 39 countries: €31 a day for two, costs year by year and by category, our first year on €1,000 a month and how to save.'
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1761120912/articoli/viaggi/quanto-costa-camper-g2xp792q.png
 date: 2025-10-21T08:00:00+02:00
 lastmod: 2026-12-18T12:00:00+01:00
@@ -12,7 +12,7 @@ type: featured
 draft: false
 ---
 
-> **Updated December 2026** with our numbers after 4 years on the road: 1,578 days, 135,000 km, 39 countries and 4 continents. We've also brought together here our first-year review and our 1,000-day review: all the numbers are in one place.
+> **Updated 18 December 2026** with the real spending from our tracker (1,675 days on the road) and our 4-year review: 135,000 km, 39 countries and 4 continents. We've also brought together here our first-year review and our 1,000-day review: all the numbers are in one place.
 
 **"How much does it cost to live in a campervan?"** It's one of the questions we get asked most often, right after "but what do you live on?". The answer? **It depends**.
 
@@ -22,12 +22,10 @@ The truth is that **living in a campervan can be remarkably cheap or surprisingl
 
 ## The numbers at a glance
 
-- **1,578 days** on the road (more than 4 years)
-- **135,000 km** driven
-- **39 countries**, 4 continents
-- **€48,833** in total spending, everything included (ferries and campervan shipping too)
+- **1,675 days** on the road (figures as of 18 December 2026)
+- **135,000 km** driven and **39 countries** on 4 continents (at our 4-year review, September 2026)
+- **€51,945** in total spending, everything included (ferries and campervan shipping too)
 - About **€31 a day for two**, or about €15.50 each
-- About **36 cents per km** driven, of which about 10 cents is fuel
 
 {{< indice >}}
 
@@ -35,9 +33,9 @@ The truth is that **living in a campervan can be remarkably cheap or surprisingl
 
 ### Total spending and cost per day
 
-With **€48,833 spent over 1,578 days**, the average cost is about **€31 a day**, for two people, with a dog and a cat on board and the campervan included. That's about **€930 a month for two people**. Divided by the kilometres driven, it comes to about **36 cents per km**.
+With **€51,945 spent over 1,675 days** (figures as of 18 December 2026), the average cost is about **€31 a day**, for two people, with a dog and a cat on board and the campervan included. That's about **€940 a month for two people**.
 
-This total really does include everything: diesel, food, overnight stops, sightseeing, customs and visas, insurance, internet, vet bills, maintenance and even **shipping the campervan by sea**. Those are the heaviest and least repeatable costs of our journey: **leaving out transport and shipping (€7,725)**, the total drops to about **€41,100**, or about **€26 a day** for two.
+This total really does include everything: diesel, food, overnight stops, sightseeing, customs and visas, insurance, internet, vet bills, maintenance and even **shipping the campervan by sea**. Those are the heaviest and least repeatable costs of our journey: **leaving out transport and shipping (€7,725)**, the total drops to **€44,220**, or about **€26.40 a day** for two.
 
 What we haven't included is the purchase of the van and its fittings, which you'll find [on the page about our van](/van/).
 
@@ -47,29 +45,29 @@ What we haven't included is the purchase of the van and its fittings, which you'
 |---|---|---|
 | **2022** (from 18 May) | €6,154.41 | about €27 |
 | **2023** | €10,026.92 | about €27.50 |
-| **2024** | €15,186.23 | about €41.50 |
-| **2025** | €8,809.59 | about €24 |
-| **2026** (to September, partial) | about €8,656 | – |
-| **Total** | **€48,833** | **about €31** |
+| **2024** | €15,056.03 | about €41 |
+| **2025** | €8,939.79 | about €24.50 |
+| **2026** (to 18 December) | €11,768.12 | about €33.50 |
+| **Total** | **€51,945.27** | **about €31** |
 
-The years here are **calendar years**: 2022 starts on the day we left, and 2026 stops at our 4-year review (September 2026). The "first year" we talk about further down, on the other hand, runs **from 18 May 2022 to 18 May 2023** and cost €10,417.41: both numbers are correct, only the period changes.
+The years here are **calendar years**: 2022 starts on the day we left, and 2026 runs to 18 December 2026. The "first year" we talk about further down, on the other hand, runs **from 18 May 2022 to 18 May 2023** and cost €10,417.41: both numbers are correct, only the period changes.
 
-Why was 2024 the most expensive year? It was the year of Russia and, above all, of two ferries with the campervan: **Russia-South Korea (€1,972.89)** and **Korea-Japan (€942.31)**. 2025, spent almost entirely in Japan, was the cheapest. In 2026 the big item is the container shipment from Japan to Canada.
+Why was 2024 the most expensive year? It was the year of Russia and, above all, of two ferries with the campervan: **Russia-South Korea (€1,972.89)** and **Korea-Japan (€942.31)**. 2025, spent almost entirely in Japan, was the cheapest. In 2026 the big item is the container shipment from Japan to Canada: **€4,386.60**, plus €242 for a delay in releasing the container.
 
 ### Spending by category
 
 | Category | Spending | % of total |
 |---|---|---|
-| Groceries | €13,798 | 28% |
-| Fuel | €13,180 | 27% |
-| Transport and ferries | €7,725 | 16% |
-| Other | €4,409 | 9% |
+| Groceries | €15,400 | 30% |
+| Fuel | €14,392 | 28% |
+| Transport and ferries | €7,725 | 15% |
+| Other | €4,409 | 8% |
 | Insurance | €3,597 | 7% |
-| Pets | €2,931 | 6% |
-| Campervan (maintenance) | €2,272 | 5% |
+| Pets | €2,960 | 6% |
+| Campervan (maintenance) | €2,542 | 5% |
 | Internet | €644 | 1% |
-| Medical expenses | €277 | 1% |
-| **Total** | **€48,833** |  |
+| Medical expenses | €277 | under 1% |
+| **Total** | **€51,945** |  |
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1790011926/articoli/viaggi/Screenshot 2026-09-21 alle 11.31.55-5l2l9qg4" >}}
 
@@ -146,7 +144,7 @@ The first is about daily habits: **how fast you move** (longer stops mean less f
 
 ### Groceries: the biggest item
 
-Groceries are the top item in our budget (**28%**). We almost always cook on board, and we treat ourselves to some local dishes when we cross a new country, but the daily spending is mostly at the supermarket or local market.
+Groceries are the top item in our budget (**30%**). We almost always cook on board, and we treat ourselves to some local dishes when we cross a new country, but the daily spending is mostly at the supermarket or local market.
 
 The difference between cooking and eating out is substantial: **if you always cook** you'll spend roughly €250-350 a month, **if you eat out 2-3 times a week** it goes up to €450-650, and **if you eat out almost all the time** expect to spend €800-1,200 or more.
 
@@ -156,13 +154,13 @@ To save money: **local markets** (usually cheaper than supermarkets for fruit an
 
 ### Fuel: the most variable cost
 
-Fuel comes right behind groceries (**27%**), just €618 less: moving costs almost as much as eating, especially on the longest stretches such as Siberia or the North American highways. ToTo does about 14 km to the litre.
+Fuel comes right behind groceries (**28%**), about €1,000 less: moving costs almost as much as eating, especially on the longest stretches such as Siberia or the North American highways. ToTo does about 14 km to the litre.
 
 Four factors affect this cost: the **vehicle's consumption** (a 5-metre van uses much less than a 10-metre motorhome), the **distance** (long stops cut costs), the **roads** (climbs and mountains increase consumption) and the **local price**, which varies hugely: in October 2025 in Japan we paid about €0.80 a litre for diesel, while in other countries it can cost twice as much.
 
 ### Transport, ferries and shipping the campervan
 
-This is the most unusual item in the budget (**16%**), because it covers not only getting around but also the international logistics of the campervan. In 4 years we've shipped ToTo by sea **5 times**:
+This is the most unusual item in the budget (**15%**), because it covers not only getting around but also the international logistics of the campervan. In 4 years we've shipped ToTo by sea **5 times**:
 
 - RoRo Russia-South Korea ([more information here](/blog/how-to-enter-south-korea-from-russia-overlander-guide/))
 - RoRo Korea-Japan ([2 separate legs](/blog/how-to-enter-japan-without-carnet-de-passages/))
@@ -183,13 +181,13 @@ Insurance accounts for **7%** of our budget. **Campervan insurance** includes co
 
 ### Maintenance and repairs
 
-In 4 years campervan maintenance has cost us **€2,272 (5%)**. **Routine maintenance** (oil and filter changes at €80-150 a time, tyre checks at €20-50) is predictable.
+In 4 years campervan maintenance has cost us **€2,542 (5%)**. **Routine maintenance** (oil and filter changes at €80-150 a time, tyre checks at €20-50) is predictable.
 
 **Unexpected repairs**, on the other hand, are the real problem: mechanical failures, electrical problems and sudden breakdowns can cost serious money. That's why we recommend building an **emergency fund**, which lets you face them with more peace of mind.
 
 ### Pets
 
-Food and vet bills for Olimpia and Sakè make up **6%** of the total (€2,931). This also includes the paperwork for border crossings, which can be a lot with pets: you'll find everything in our [guide to travelling with a dog and a cat](https://vandipety.it/blog/viaggiare-cane-gatto-guida-completa/) (in Italian).
+Food and vet bills for Olimpia and Sakè make up **6%** of the total (€2,960). This also includes the paperwork for border crossings, which can be a lot with pets: you'll find everything in our [guide to travelling with a dog and a cat](https://vandipety.it/blog/viaggiare-cane-gatto-guida-completa/) (in Italian).
 
 ### Energy and utilities
 
@@ -225,7 +223,7 @@ You don't need **health insurance** if you live in a campervan in your country o
 
 ### 3. Free and low-cost overnight stops
 
-We've often wondered: **if we'd slept in a hotel or a campsite every night, how much would we have spent?** With free or low-cost spots we save an average of **€15-30 a night**, or **€450-900 a month**: over 1,578 days on the road, it's one of the biggest savings of all.
+We've often wondered: **if we'd slept in a hotel or a campsite every night, how much would we have spent?** With free or low-cost spots we save an average of **€15-30 a night**, or **€450-900 a month**: over 1,675 days on the road, it's one of the biggest savings of all.
 
 ### 4. Work while you travel
 
@@ -287,10 +285,10 @@ We didn't choose the campervan to save money (although it helps), but to **live 
 
 {{< faq >}}
 ### How much does it cost to live in a campervan per month?
-In our experience (1,578 days, 135,000 km, 39 countries) the average is about **€31 a day for two**, or about **€930 a month for two people**, ferries and campervan shipping included. Without transport and shipping it drops to about €26 a day. The figure varies a lot depending on country, season and travel style.
+In our experience (more than 1,670 days and 39 countries) the average is about **€31 a day for two**, or about **€940 a month for two people**, ferries and campervan shipping included. Without transport and shipping it drops to about €26.40 a day. The figure varies a lot depending on country, season and travel style.
 
 ### How much does it cost to live in a campervan for a year?
-Over 4 years we've spent an average of about €11,000-12,000 a year for two people, campervan and pets included. The cheapest year was 2025 (€8,809.59, almost all in Japan), the most expensive 2024 (€15,186.23, with two ferries for the campervan).
+Over 4 years we've spent an average of about €11,000-12,000 a year for two people, campervan and pets included. The cheapest year was 2025 (€8,939.79, almost all in Japan), the most expensive 2024 (€15,056.03, with two ferries for the campervan).
 
 ### How much does the first year in a campervan cost?
 Our first year (18 May 2022 to 18 May 2023) cost **€10,417.41** for two, on a starting budget of €1,000 a month: less than €15 a day each, everything included, for 13 countries, 2 continents and 30,000 km.
@@ -299,7 +297,7 @@ Our first year (18 May 2022 to 18 May 2023) cost **€10,417.41** for two, on a 
 Yes, but it takes planning. In our case it's a combination of **initial savings** (10 years of work before leaving), **occasional or passive income** (YouTube, articles, collaborations, book royalties), **lower costs** than settled life and **conscious frugal choices**.
 
 ### What is the most unpredictable cost of van life?
-One-off expenses: vet problems, repairs and above all logistics. Our 5 campervan shipments by sea fall under transport and ferries, which accounts for 16% of our total budget: the container shipment from Japan to Canada alone cost more than €4,000.
+One-off expenses: vet problems, repairs and above all logistics. Our 5 campervan shipments by sea fall under transport and ferries, which accounts for 15% of our total budget: the container shipment from Japan to Canada alone cost more than €4,000.
 
 ### Is living in a campervan cheaper than living in a house?
 For us spending didn't go up compared with life in Turin: it just moved. Rent and bills were replaced by the costs of the campervan and travelling, while food stayed about the same as always.

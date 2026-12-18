@@ -1,7 +1,7 @@
 ---
 title: 'Quanto costa vivere in camper? I nostri costi reali dopo 4 anni'
-seo_title: 'Quanto costa vivere in camper: 48.833€ in 4 anni, i conti veri'
-description: 'Quanto costa vivere in camper? 1.578 giorni, 39 paesi e 135.000 km: 31€ al giorno in due, spese anno per anno e per categoria, il primo anno con 1.000€ al mese e le strategie per risparmiare.'
+seo_title: 'Quanto costa vivere in camper: 51.945€ in oltre 4 anni, i conti veri'
+description: 'Quanto costa vivere in camper? Oltre 4 anni e 39 paesi: 31€ al giorno in due, spese anno per anno e per categoria, il primo anno con 1.000€ al mese e le strategie per risparmiare.'
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1761120912/articoli/viaggi/quanto-costa-camper-g2xp792q.png
 date: 2025-10-21T08:00:00+02:00
 lastmod: 2026-12-18T12:00:00+01:00
@@ -9,7 +9,7 @@ categories: ["Vita in Camper"]
 type: featured
 ---
 
-> **Aggiornato a dicembre 2026** con il bilancio dopo 4 anni di viaggio: 1.578 giorni, 135.000 km, 39 paesi e 4 continenti. In questo articolo abbiamo riunito anche il nostro primo bilancio dopo 1 anno e quello dopo 1.000 giorni: tutti i numeri sono qui.
+> **Aggiornato al 18 dicembre 2026** con le spese reali del nostro tracker (1.675 giorni di viaggio) e il bilancio dei 4 anni: 135.000 km, 39 paesi e 4 continenti. In questo articolo abbiamo riunito anche il nostro primo bilancio dopo 1 anno e quello dopo 1.000 giorni: tutti i numeri sono qui.
 
 **"Quanto costa vivere in camper?"** È una delle domande che ci sentiamo fare più spesso, subito dopo "ma di cosa vivete?". La risposta? **Dipende**.
 
@@ -19,12 +19,10 @@ La verità è che **vivere in camper può essere straordinariamente economico op
 
 ## I numeri in breve
 
-- **1.578 giorni** di viaggio (oltre 4 anni)
-- **135.000 km** percorsi
-- **39 paesi**, 4 continenti
-- **48.833€** di spese totali, tutto compreso (traghetti e spedizioni del camper inclusi)
+- **1.675 giorni** di viaggio (dati al 18 dicembre 2026)
+- **135.000 km** percorsi e **39 paesi** in 4 continenti (al bilancio dei 4 anni, settembre 2026)
+- **51.945€** di spese totali, tutto compreso (traghetti e spedizioni del camper inclusi)
 - Circa **31€ al giorno in due**, cioè circa 15,50€ a testa
-- Circa **36 centesimi per ogni km** percorso, di cui circa 10 centesimi di carburante
 
 {{< indice >}}
 
@@ -32,9 +30,9 @@ La verità è che **vivere in camper può essere straordinariamente economico op
 
 ### Bilancio totale e costo al giorno
 
-Con **48.833€ spesi in 1.578 giorni**, il costo medio è di circa **31€ al giorno**, in due persone, con un cane e un gatto a bordo e il camper compreso. Al mese fanno circa **930€ per due persone**. Diviso per i km percorsi, sono circa **36 centesimi per ogni km**.
+Con **51.945€ spesi in 1.675 giorni** (dati al 18 dicembre 2026), il costo medio è di circa **31€ al giorno**, in due persone, con un cane e un gatto a bordo e il camper compreso. Al mese fanno circa **940€ per due persone**.
 
-In questo totale c'è davvero tutto: gasolio, cibo, soste, visite, dogane e visti, assicurazioni, internet, veterinario, manutenzione e anche le **spedizioni del camper via nave**. Sono le spese più pesanti e meno ripetibili del nostro viaggio: **esclusi trasporti e spedizioni (7.725€)**, il totale scende a circa **41.100€**, cioè circa **26€ al giorno** in due.
+In questo totale c'è davvero tutto: gasolio, cibo, soste, visite, dogane e visti, assicurazioni, internet, veterinario, manutenzione e anche le **spedizioni del camper via nave**. Sono le spese più pesanti e meno ripetibili del nostro viaggio: **esclusi trasporti e spedizioni (7.725€)**, il totale scende a **44.220€**, cioè circa **26,40€ al giorno** in due.
 
 Nei calcoli non abbiamo invece incluso l'acquisto del van e dei suoi accessori, che trovi [nella pagina dedicata al nostro van](/van/).
 
@@ -44,29 +42,29 @@ Nei calcoli non abbiamo invece incluso l'acquisto del van e dei suoi accessori, 
 |---|---|---|
 | **2022** (dal 18 maggio) | 6.154,41€ | circa 27€ |
 | **2023** | 10.026,92€ | circa 27,50€ |
-| **2024** | 15.186,23€ | circa 41,50€ |
-| **2025** | 8.809,59€ | circa 24€ |
-| **2026** (fino a settembre, parziale) | circa 8.656€ | – |
-| **Totale** | **48.833€** | **circa 31€** |
+| **2024** | 15.056,03€ | circa 41€ |
+| **2025** | 8.939,79€ | circa 24,50€ |
+| **2026** (fino al 18 dicembre) | 11.768,12€ | circa 33,50€ |
+| **Totale** | **51.945,27€** | **circa 31€** |
 
-Gli anni qui sono **anni solari**: il 2022 parte dal giorno della partenza, il 2026 si ferma al bilancio dei 4 anni (settembre 2026). Il "primo anno" di cui parliamo più sotto va invece **dal 18 maggio 2022 al 18 maggio 2023** ed è costato 10.417,41€: i due numeri sono entrambi corretti, cambia solo il periodo.
+Gli anni qui sono **anni solari**: il 2022 parte dal giorno della partenza, il 2026 arriva al 18 dicembre 2026. Il "primo anno" di cui parliamo più sotto va invece **dal 18 maggio 2022 al 18 maggio 2023** ed è costato 10.417,41€: i due numeri sono entrambi corretti, cambia solo il periodo.
 
-Perché il 2024 è l'anno più caro? È l'anno della Russia e soprattutto dei due traghetti con il camper: **Russia-Corea del Sud (1.972,89€)** e **Corea-Giappone (942,31€)**. Il 2025, passato quasi tutto in Giappone, è stato invece il più economico. Nel 2026 pesa la spedizione in container dal Giappone al Canada.
+Perché il 2024 è l'anno più caro? È l'anno della Russia e soprattutto dei due traghetti con il camper: **Russia-Corea del Sud (1.972,89€)** e **Corea-Giappone (942,31€)**. Il 2025, passato quasi tutto in Giappone, è stato invece il più economico. Nel 2026 pesa la spedizione in container dal Giappone al Canada: **4.386,60€**, più 242€ per un ritardo nel rilascio del container.
 
 ### Spese per categoria
 
 | Categoria | Spesa | % sul totale |
 |---|---|---|
-| Alimentari | 13.798€ | 28% |
-| Carburante | 13.180€ | 27% |
-| Trasporti e traghetti | 7.725€ | 16% |
-| Altro | 4.409€ | 9% |
+| Alimentari | 15.400€ | 30% |
+| Carburante | 14.392€ | 28% |
+| Trasporti e traghetti | 7.725€ | 15% |
+| Altro | 4.409€ | 8% |
 | Assicurazione | 3.597€ | 7% |
-| Animali | 2.931€ | 6% |
-| Camper (manutenzione) | 2.272€ | 5% |
+| Animali | 2.960€ | 6% |
+| Camper (manutenzione) | 2.542€ | 5% |
 | Internet | 644€ | 1% |
-| Spese mediche | 277€ | 1% |
-| **Totale** | **48.833€** |  |
+| Spese mediche | 277€ | meno dell'1% |
+| **Totale** | **51.945€** |  |
 
 {{< image src="https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1790011926/articoli/viaggi/Screenshot 2026-09-21 alle 11.31.55-5l2l9qg4" >}}
 
@@ -143,7 +141,7 @@ Il primo riguarda le abitudini quotidiane: **quanto velocemente ti sposti** (sos
 
 ### Alimentari: la voce più pesante
 
-Gli alimentari sono la prima voce del nostro bilancio (**28%**). Cuciniamo quasi sempre a bordo, e non ci facciamo mancare qualche piatto tipico quando attraversiamo un paese nuovo, ma la spesa quotidiana resta soprattutto quella del supermercato o del mercato locale.
+Gli alimentari sono la prima voce del nostro bilancio (**30%**). Cuciniamo quasi sempre a bordo, e non ci facciamo mancare qualche piatto tipico quando attraversiamo un paese nuovo, ma la spesa quotidiana resta soprattutto quella del supermercato o del mercato locale.
 
 La differenza tra cucinare e mangiare fuori è sostanziale: **se cucini sempre** spendi indicativamente 250-350€ al mese, **se mangi fuori 2-3 volte a settimana** si sale a 450-650€, **se mangi fuori quasi sempre** preparati a spendere 800-1.200€ e oltre.
 
@@ -153,13 +151,13 @@ Per risparmiare: **mercati locali** (di solito più economici dei supermercati p
 
 ### Carburante: il costo più variabile
 
-Il carburante segue a ruota gli alimentari (**27%**), con appena 618€ di differenza: muoversi costa quasi quanto mangiare, soprattutto nei tratti più lunghi come la Siberia o le highway nordamericane. ToTo consuma circa 14 km con un litro.
+Il carburante segue a ruota gli alimentari (**28%**), con circa 1.000€ di differenza: muoversi costa quasi quanto mangiare, soprattutto nei tratti più lunghi come la Siberia o le highway nordamericane. ToTo consuma circa 14 km con un litro.
 
 Quattro fattori influenzano questa spesa: il **consumo del mezzo** (un van di 5 metri consuma molto meno di un motorhome di 10), la **percorrenza** (le soste lunghe abbattono i costi), le **strade** (salite e montagna aumentano i consumi) e il **prezzo locale**, che cambia tantissimo: a ottobre 2025 in Giappone abbiamo pagato il diesel circa 0,80€ al litro, mentre in altri paesi può costare anche il doppio.
 
 ### Trasporti, traghetti e spedizione del camper
 
-È la voce più particolare del bilancio (**16%**), perché racchiude non solo gli spostamenti, ma anche la logistica internazionale del camper. In 4 anni abbiamo spedito ToTo via nave **5 volte**:
+È la voce più particolare del bilancio (**15%**), perché racchiude non solo gli spostamenti, ma anche la logistica internazionale del camper. In 4 anni abbiamo spedito ToTo via nave **5 volte**:
 
 - RoRo Russia-Corea del Sud ([qui maggiori informazioni](/blog/come-entrare-corea-sud-russia-guida-aggiornata-overlander/))
 - RoRo Corea-Giappone ([2 tratte separate](/blog/come-entrare-in-giappone-con-un-veicolo-senza-carnet-de-passages/))
@@ -180,13 +178,13 @@ Anche **vignette e pedaggi** possono incidere molto, in paesi come Svizzera, Aus
 
 ### Manutenzione e riparazioni
 
-In 4 anni la manutenzione del camper ci è costata **2.272€ (5%)**. La **manutenzione ordinaria** (cambio olio e filtri a 80-150€ a intervento, controllo gomme a 20-50€) è prevedibile.
+In 4 anni la manutenzione del camper ci è costata **2.542€ (5%)**. La **manutenzione ordinaria** (cambio olio e filtri a 80-150€ a intervento, controllo gomme a 20-50€) è prevedibile.
 
 Le **riparazioni impreviste** sono invece il vero problema: guasti meccanici, problemi elettrici, rotture improvvise possono richiedere somme importanti. Per questo ti consigliamo di crearti un **fondo di emergenza**, che ti permetterà di affrontarle con più serenità.
 
 ### Animali
 
-Cibo e veterinario per Olimpia e Sakè valgono il **6%** del totale (2.931€). Nel conto rientrano anche i documenti per i passaggi di frontiera, che con gli animali possono essere tanti: trovi tutto nella nostra [guida per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/).
+Cibo e veterinario per Olimpia e Sakè valgono il **6%** del totale (2.960€). Nel conto rientrano anche i documenti per i passaggi di frontiera, che con gli animali possono essere tanti: trovi tutto nella nostra [guida per viaggiare con cane e gatto](/blog/viaggiare-cane-gatto-guida-completa/).
 
 ### Energia e utenze
 
@@ -222,7 +220,7 @@ L'**assicurazione sanitaria** non serve se vivi in camper in Italia o nel paese 
 
 ### 3. Soste gratuite e a basso costo
 
-Ci siamo chiesti spesso: **se avessimo dormito ogni notte in hotel o in campeggio, quanto avremmo speso?** Con soste gratuite o low cost risparmiamo in media **15-30€ a notte**, cioè **450-900€ al mese**: in 1.578 giorni di viaggio è una delle voci di risparmio più importanti in assoluto.
+Ci siamo chiesti spesso: **se avessimo dormito ogni notte in hotel o in campeggio, quanto avremmo speso?** Con soste gratuite o low cost risparmiamo in media **15-30€ a notte**, cioè **450-900€ al mese**: in 1.675 giorni di viaggio è una delle voci di risparmio più importanti in assoluto.
 
 ### 4. Lavora durante il viaggio
 
@@ -288,10 +286,10 @@ Noi non abbiamo scelto il camper per risparmiare (anche se aiuta), ma per **vive
 
 {{< faq >}}
 ### Quanto costa vivere in camper al mese?
-Nella nostra esperienza (1.578 giorni, 135.000 km, 39 paesi) la media è di circa **31€ al giorno in due**, cioè circa **930€ al mese per due persone**, traghetti e spedizioni del camper compresi. Senza trasporti e spedizioni si scende a circa 26€ al giorno. Il dato varia molto in base a paese, stagione e stile di viaggio.
+Nella nostra esperienza (oltre 1.670 giorni e 39 paesi) la media è di circa **31€ al giorno in due**, cioè circa **940€ al mese per due persone**, traghetti e spedizioni del camper compresi. Senza trasporti e spedizioni si scende a circa 26,40€ al giorno. Il dato varia molto in base a paese, stagione e stile di viaggio.
 
 ### Quanto costa vivere in camper in un anno?
-In 4 anni abbiamo speso in media circa 11.000-12.000€ all'anno per due persone, camper e animali compresi. L'anno più economico è stato il 2025 (8.809,59€, quasi tutto in Giappone), il più caro il 2024 (15.186,23€, con due traghetti per il camper).
+In 4 anni abbiamo speso in media circa 11.000-12.000€ all'anno per due persone, camper e animali compresi. L'anno più economico è stato il 2025 (8.939,79€, quasi tutto in Giappone), il più caro il 2024 (15.056,03€, con due traghetti per il camper).
 
 ### Quanto costa il primo anno in camper?
 Il nostro primo anno (dal 18 maggio 2022 al 18 maggio 2023) è costato **10.417,41€** in due, con un budget di partenza di 1.000€ al mese: meno di 15€ al giorno a testa, tutto incluso, per 13 paesi, 2 continenti e 30.000 km.
@@ -300,7 +298,7 @@ Il nostro primo anno (dal 18 maggio 2022 al 18 maggio 2023) è costato **10.417,
 Sì, ma serve pianificazione. Nel nostro caso è una combinazione di **risparmio iniziale** (10 anni di lavoro prima di partire), **redditi saltuari o passivi** (YouTube, articoli, collaborazioni, royalty dei libri), **costi più bassi** rispetto alla vita stanziale e **scelte frugali consapevoli**.
 
 ### Qual è la spesa più imprevedibile della vanlife?
-Le spese straordinarie: problemi veterinari, riparazioni e soprattutto la logistica. Le 5 spedizioni del camper via nave rientrano nella voce trasporti e traghetti, che vale il 16% del nostro budget totale: da sola la spedizione in container dal Giappone al Canada è costata più di 4.000€.
+Le spese straordinarie: problemi veterinari, riparazioni e soprattutto la logistica. Le 5 spedizioni del camper via nave rientrano nella voce trasporti e traghetti, che vale il 15% del nostro budget totale: da sola la spedizione in container dal Giappone al Canada è costata più di 4.000€.
 
 ### Vivere in camper conviene rispetto a una casa?
 Per noi la spesa non è aumentata rispetto alla vita a Torino: si è solo spostata. L'affitto e le bollette sono stati sostituiti dai costi del camper e del viaggio, mentre il cibo è rimasto una voce paragonabile a quella di sempre.
