@@ -6,7 +6,7 @@ description: "Come si gira il mondo in camper con 1.000 euro al mese? Ne ho parl
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1797558606/articoli/viaggi/rame-podcast-intervista-o9ibjzv1
 date: 2026-12-17T08:00:00+01:00
 categories: ["Interviste", "Vita in Camper"]
-type: featured
+type: regular
 draft: false
 ---
 
