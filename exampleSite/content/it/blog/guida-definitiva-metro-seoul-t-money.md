@@ -1,6 +1,7 @@
 ---
 title: 'Guida Definitiva alla Metro di Seoul e alla T-Money'
-description: 'Guida definitiva alla metro di Seoul e alla T-Money: trucchi e consigli su come muoversi facilmente'
+seo_title: 'Metro di Seoul e T-money: come funziona, dove comprarla e ricaricarla'
+description: 'Come usare la metro di Seoul con la T-money: dove comprarla, come ricaricarla in contanti, come si usa sui tornelli e i consigli pratici per muoversi in città senza stress.'
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1709916475/Articoli/Corea/Seoul/metro-seoul_j4pwod.jpg
 date: 2025-04-11T07:00:00+01:00
 categories: ["Corea del Sud in Camper", "Guide pratiche"]

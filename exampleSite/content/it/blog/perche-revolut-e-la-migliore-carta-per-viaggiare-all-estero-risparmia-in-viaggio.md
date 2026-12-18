@@ -1,6 +1,7 @@
 ---
 title: 'Perché Revolut è la migliore carta per viaggiare all’estero e risparmiare in viaggio'
-description: 'Scopri perché Revolut è la carta ideale per viaggiare fuori dall’UE: zero commissioni (tranne il weekend), tasso di cambio interbancario e vantaggi Premium. Risparmia con la nostra esperienza!'
+seo_title: 'Revolut all''estero conviene? Pagare e prelevare in viaggio'
+description: 'Usiamo Revolut da anni per pagare all''estero: come funziona fuori dall''UE, commissioni su pagamenti e cambio valuta, il nodo del weekend e quando conviene Premium. La nostra esperienza.'
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1709916475//Articoli/Blog/revolut-la-carte-per-chi-viaggia_urz27d.png
 date: 2025-04-22T07:00:00+01:00
 categories: ["Vita in Camper"]

@@ -1,6 +1,7 @@
 ---
 title: 'Gatto in camper: 10 consigli per vivere fantastiche avventure on the road' 
-description: "Scopri come abbiamo fatto ad abituare il nostro gatto a viaggiare in camper e quali regole occorre seguire in giro per il mondo"
+seo_title: 'Gatto in camper: come abituarlo e viverci insieme (10 consigli)'
+description: 'Viviamo e viaggiamo in camper con il nostro gatto Sakè: come abituarlo a curve e rumori, lettiera e ciotole, caldo, pettorina, quando lasciarlo a bordo e documenti. 10 consigli dalla nostra esperienza.'
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1689500423/Articoli/gatto%20in%20camper/DSC01423_2_irao6q.jpg
 date: 2023-07-15T17:00:00.000
 categories: ["Animali in Viaggio"]

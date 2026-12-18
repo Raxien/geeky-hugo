@@ -1,6 +1,7 @@
 ---
 title: 'Viaggio in Polonia: tutto quello da sapere e itinerari' 
-description: "Tutto quello che ti serve sapere per andare in Polonia"
+seo_title: 'Viaggio in Polonia: informazioni utili, quando andare e itinerario di 7 giorni'
+description: 'Come pagare, internet, sanità, trasporti, cosa mangiare e dove dormire in Polonia, più il nostro itinerario di 7 giorni e i parchi da non perdere.'
 image: https://res.cloudinary.com/ilgattodicitturin/image/upload/f_auto,q_auto,w_800,dpr_auto/v1682605728/Articoli/Polonia/cracovia_piazza_cizq4y.jpg
 date: 2022-07-26T17:00:00.000
 categories: ["Europa in Camper"]

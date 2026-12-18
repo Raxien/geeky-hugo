@@ -34,11 +34,11 @@
 
 # Articoli con filename "copy" ripuliti (slug senza suffisso "-copy")
 /blog/direzione-giappone-24-la-valle-di-pankisi-un-viaggio-emozionante-tra-tradizioni-e-spiritualità-femminile-copy   /blog/direzione-giappone-24-la-valle-di-pankisi-un-viaggio-emozionante-tra-tradizioni-e-spiritualità-femminile/   301
-/blog/direzione-giappone-25-armenia-paese-numero-31-copy-2   /blog/cosa-vedere-a-yerevan-capitale-dell-armenia-guida-completa/   301
+/blog/direzione-giappone-25-armenia-paese-numero-31-copy-2/*   /categories/georgia-e-caucaso-in-camper/   301
 
 # SEO URL redirects (from commit 3d58fc5 - Sistemati url e fix articoli)
 /blog/l-ariege-in-camper-tour-di-9-giorni-in-una-regione-francese-meravigliosa /blog/ariege-camper-tour-9-giorni-regione-francese 301
-/blog/brolo-un-gatto-a -passo-nel-paese-dei-gatti /blog/brolo-nel-paese-dei-gatti 301
+/blog/brolo-un-gatto-a-passo-nel-paese-dei-gatti/*   /blog/brolo-nel-paese-dei-gatti/   301
 /blog/la-connessione-perfetta-per-il-tuo-viaggio-in-Giappone-japan-wireless /blog/connessione-viaggio-giappone-japan-wireless 301
 /blog/la-crociera-sul-bosforo-lesperienza-quasi-gratuita-a-istanbul-che-nessuno-conosce /blog/crociera-bosforo-istanbul-esperienza-low-cost 301
 /blog/la-dmz-un-viaggio-nella-storia-e-nella-divisione-della-corea: /blog/dmz-viaggio-storia-divisione-corea 301
@@ -56,7 +56,7 @@
 /blog/maisan-la-montagna-sacra-della-corea-del-sud /blog/maisan-montagna-sacra-corea-del-sud 301
 /blog/la-metropolitana-di-istanbul-un-viaggio-sostenibile-nel-cuore-della-citta /blog/metropolitana-istanbul-viaggio-sostenibile-citta 301
 /blog/la-metropolitana-di-mosca-un-viaggio-imperdibile-tra-arte-storia-e-sotterranei-segreti /blog/metropolitana-mosca-viaggio-arte-storia-sotterranei 301
-/blog/montenegro-in-camper-un-itinerario-di-7-giorni-per-scoprire-le-bellezze-del-paese /blog/montenegro-camper-itinerario-7-giorni-bellezze-paese 301
+/blog/montenegro-in-camper-un-itinerario-di-7-giorni-per-scoprire-le-bellezze-del-paese/*   /categories/balcani-in-camper/   301
 /blog/un-giorno-a-nagasaki-e-giro-extra-all-isola-fantasma-di-hashima /blog/nagasaki-un-giorno-giro-isola-fantasma-hashima 301
 /blog/nara-in-un-giorno-tra-templi-cervi-curiosi-e-foreste-silenziose /blog/nara-un-giorno-templi-cervi-foreste 301
 /blog/noale-un-piccolo-borgo-a-pochi-chilometri-da-venezia /blog/noale-borgo-vicino-venezia 301
@@ -103,24 +103,23 @@
 # Gli slug identici tra IT ed EN (es. "africa", "blog") sono gestiti a parte in
 # netlify-host-redirects con prefisso di dominio, per evitare che la stessa
 # regola path-only qui sotto risolva al sito sbagliato.
-/categories/africa-in-camper/*  /categories/marocco-in-camper/  301
 /categories/animali-in-camper/*  /categories/europa-in-camper/  301
 /categories/animali/*  /categories/animali-in-viaggio/  301
 /categories/armenia-in-camper/*  /categories/georgia-e-caucaso-in-camper/  301
 /categories/arte-e-cultura/*  /categories/giappone-in-camper/  301
 /categories/asia/*  /categories/giappone-in-camper/  301
-/categories/avventure/*  /categories/interviste-e-storie-di-viaggio/  301
+/categories/avventure/*  /categories/interviste/  301
 /categories/belgio-in-camper/*  /categories/europa-in-camper/  301
 /categories/borghi-ditalia/*  /categories/europa-in-camper/  301
 /categories/borghi-italiani/*  /categories/europa-in-camper/  301
 /categories/bosnia-in-camper/*  /categories/balcani-in-camper/  301
-/categories/budget-travel/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/budget-travel/*  /categories/vita-in-camper/  301
 /categories/camper/*  /categories/europa-in-camper/  301
-/categories/camperizzazione/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/consigli-di-viaggio/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/consigli-pratici/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/coppia/*  /categories/interviste-e-storie-di-viaggio/  301
-/categories/cucina-in-camper/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/camperizzazione/*  /categories/vita-in-camper/  301
+/categories/consigli-di-viaggio/*  /categories/vita-in-camper/  301
+/categories/consigli-pratici/*  /categories/guide-pratiche/  301
+/categories/coppia/*  /categories/interviste/  301
+/categories/cucina-in-camper/*  /categories/vita-in-camper/  301
 /categories/cucina-in-marocco/*  /categories/marocco-in-camper/  301
 /categories/cucina-marocchina/*  /categories/marocco-in-camper/  301
 /categories/cucina-spagnola/*  /categories/europa-in-camper/  301
@@ -141,13 +140,12 @@
 /categories/guida-a-amsterdam/*  /categories/europa-in-camper/  301
 /categories/guida-al-marocco/*  /categories/marocco-in-camper/  301
 /categories/guida-di-mosca/*  /categories/russia-in-camper/  301
-/categories/guida-pratica/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/guida/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/guidare-allestero/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/guida-pratica/*  /categories/guide-pratiche/  301
+/categories/guida/*  /categories/guide-pratiche/  301
+/categories/guidare-allestero/*  /categories/guide-pratiche/  301
 /categories/guidare-in-giappone/*  /categories/giappone-in-camper/  301
 /categories/hokkaido/*  /categories/giappone-in-camper/  301
-/categories/internet/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/interviste/*  /categories/interviste-e-storie-di-viaggio/  301
+/categories/internet/*  /categories/guide-pratiche/  301
 /categories/italia-in-camper/*  /categories/europa-in-camper/  301
 /categories/italia/*  /categories/europa-in-camper/  301
 /categories/italiani-nel-mondo/*  /categories/giappone-in-camper/  301
@@ -157,25 +155,25 @@
 /categories/nara-in-un-giorno/*  /categories/giappone-in-camper/  301
 /categories/natura/*  /categories/giappone-in-camper/  301
 /categories/onsen/*  /categories/giappone-in-camper/  301
-/categories/organizzazione/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/organizzazione/*  /categories/vita-in-camper/  301
 /categories/osaka/*  /categories/giappone-in-camper/  301
-/categories/patente-internazionale/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/podcast/*  /categories/interviste-e-storie-di-viaggio/  301
+/categories/patente-internazionale/*  /categories/guide-pratiche/  301
+/categories/podcast/*  /categories/interviste/  301
 /categories/polonia-in-camper/*  /categories/europa-in-camper/  301
 /categories/portogallo-in-camper/*  /categories/europa-in-camper/  301
 /categories/record-mondiale/*  /categories/interviste/  301
-/categories/relazioni/*  /categories/interviste-e-storie-di-viaggio/  301
-/categories/riflessioni/*  /categories/interviste-e-storie-di-viaggio/  301
-/categories/risparmiare-in-viaggio/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/relazioni/*  /categories/interviste/  301
+/categories/riflessioni/*  /categories/interviste/  301
+/categories/risparmiare-in-viaggio/*  /categories/vita-in-camper/  301
 /categories/russia/*  /categories/russia-in-camper/  301
 /categories/senegal-in-camper/*  /categories/africa-in-camper/  301
-/categories/sicurezza/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/sicurezza/*  /categories/guide-pratiche/  301
 /categories/slovacchia-in-camper/*  /categories/europa-in-camper/  301
 /categories/spagna-in-camper/*  /categories/europa-in-camper/  301
 /categories/spiritualità/*  /categories/giappone-in-camper/  301
-/categories/spot-dal-mondo/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/storie-di-resilienza/*  /categories/interviste-e-storie-di-viaggio/  301
-/categories/storie-su-strada/*  /categories/interviste-e-storie-di-viaggio/  301
+/categories/spot-dal-mondo/*  /categories/vita-in-camper/  301
+/categories/storie-di-resilienza/*  /categories/interviste/  301
+/categories/storie-su-strada/*  /categories/interviste/  301
 /categories/street-food/*  /categories/turchia-in-camper/  301
 /categories/tbilisi/*  /categories/georgia-e-caucaso-in-camper/  301
 /categories/templi/*  /categories/giappone-in-camper/  301
@@ -185,8 +183,8 @@
 /categories/tour-di-osaka/*  /categories/giappone-in-camper/  301
 /categories/tour-di-san-pietroburgo/*  /categories/russia-in-camper/  301
 /categories/transiberiana/*  /categories/russia-in-camper/  301
-/categories/trasporti/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/vanlife/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/trasporti/*  /categories/guide-pratiche/  301
+/categories/vanlife/*  /categories/vita-in-camper/  301
 /categories/vegetariani/*  /categories/giappone-in-camper/  301
 /categories/viaggi-in-corea/*  /categories/corea-del-sud-in-camper/  301
 /categories/viaggi-in-coreaa/*  /categories/corea-del-sud-in-camper/  301
@@ -194,12 +192,12 @@
 /categories/viaggi-in-italia/*  /categories/europa-in-camper/  301
 /categories/viaggi-low-cost/*  /categories/turchia-in-camper/  301
 /categories/viaggi/*  /categories/giappone-in-camper/  301
-/categories/viaggiare-in-camper/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/viaggiare-in-camper/*  /categories/vita-in-camper/  301
 /categories/viaggiare-in-giappone/*  /categories/giappone-in-camper/  301
 /categories/viaggiare-in-turchia/*  /categories/turchia-in-camper/  301
 /categories/viaggiare-low-cost/*  /categories/turchia-in-camper/  301
-/categories/viaggiare/*  /categories/vita-in-camper-e-consigli-pratici/  301
-/categories/viaggio-avventura/*  /categories/interviste-e-storie-di-viaggio/  301
+/categories/viaggiare/*  /categories/vita-in-camper/  301
+/categories/viaggio-avventura/*  /categories/interviste/  301
 /categories/viaggio-in-camper/*  /categories/diario-di-bordo/  301
 /categories/viaggio-in-corea/*  /categories/corea-del-sud-in-camper/  301
 /categories/viaggio-in-danimarca/*  /categories/europa-in-camper/  301
@@ -207,11 +205,18 @@
 /categories/viaggio-in-iraq/*  /categories/iraq-in-camper/  301
 /categories/viaggio-in-russia/*  /categories/russia-in-camper/  301
 /categories/viaggio-in-turchia/*  /categories/turchia-in-camper/  301
-/categories/viaggio-spirituale/*  /categories/interviste-e-storie-di-viaggio/  301
+/categories/viaggio-spirituale/*  /categories/interviste/  301
 /categories/viaggio/*  /categories/giappone-in-camper/  301
-/categories/vivere-in-camper/*  /categories/vita-in-camper-e-consigli-pratici/  301
+/categories/vivere-in-camper/*  /categories/vita-in-camper/  301
 
-/categories/africa-by-campervan/*  /categories/morocco-by-campervan/  301
+# Dic 2026, da Search Console (404 / URL vecchi ancora scansionati)
+/blog/guida-definitiva-alla-metro-di-seoul-e-alla-t-money/*   /blog/guida-definitiva-metro-seoul-t-money/   301
+/blog/come-affittare-un-auto-e-guidare-corea-sud/*   /blog/come-affittare-un-auto-e-guidare-in-corea-del-sud-e-sull-isola-di-jeju/   301
+/blog/perche-revolut-e-la-migliore-carta-per-viaggiare-allestero-risparmia-in-viaggio/*   /blog/perche-revolut-e-la-migliore-carta-per-viaggiare-all-estero-risparmia-in-viaggio/   301
+/categories/africa/*   /categories/africa-in-camper/   301
+/categories/kyushu/*   /categories/giappone-in-camper/   301
+/categories/blog/*   /blog/   301
+
 /categories/amsterdam-guide/*  /categories/europe-by-campervan/  301
 /categories/belgium-by-campervan/*  /categories/europe-by-campervan/  301
 /categories/bosnia-by-campervan/*  /categories/balkans-by-campervan/  301
@@ -223,7 +228,7 @@
 /categories/driving-in-japan/*  /categories/japan-by-campervan/  301
 /categories/europe/*  /categories/europe-by-campervan/  301
 /categories/france-by-campervan/*  /categories/europe-by-campervan/  301
-/categories/guide/*  /categories/campervan-tips-life/  301
+/categories/guide/*  /categories/practical-guides/  301
 /categories/italy-by-campervan/*  /categories/europe-by-campervan/  301
 /categories/japan/*  /categories/japan-by-campervan/  301
 /categories/jeju-island/*  /categories/south-korea-by-campervan/  301
@@ -236,12 +241,12 @@
 /categories/pets/*  /categories/europe-by-campervan/  301
 /categories/poland-by-campervan/*  /categories/europe-by-campervan/  301
 /categories/portugal-by-campervan/*  /categories/europe-by-campervan/  301
-/categories/practical-tips/*  /categories/campervan-tips-life/  301
+/categories/practical-tips/*  /categories/practical-guides/  301
 /categories/senegal-by-campervan/*  /categories/africa-by-campervan/  301
 /categories/senegal-tour/*  /categories/africa-by-campervan/  301
 /categories/slovakia-by-campervan/*  /categories/europe-by-campervan/  301
 /categories/spain-by-campervan/*  /categories/europe-by-campervan/  301
-/categories/spiritual-journey/*  /categories/interviews-travel-stories/  301
+/categories/spiritual-journey/*  /categories/vandipety-updates/  301
 /categories/transport/*  /categories/south-korea-by-campervan/  301
 /categories/travel-in-iraq/*  /categories/iraq-by-campervan/  301
 /categories/travel-in-japan/*  /categories/japan-by-campervan/  301
