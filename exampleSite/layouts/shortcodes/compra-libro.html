@@ -17,12 +17,15 @@
   {{- errorf "compra-libro: libro %q non trovato in data/libri.yaml (%s)" $key .Position -}}
 {{- end -}}
 {{- $testo := .Get "testo" | default $book.sottotitolo -}}
-{{- $cover := partial "book-cover.html" (dict "cover" $book.cover "width" 160) -}}
+{{- $cover := "" -}}
+{{- with $book.cover }}{{ $cover = partial "book-cover.html" (dict "cover" . "width" 160) }}{{ end -}}
 {{- $track := printf "if(window.gtag)gtag('event','book_click',{book:'%s',page:'%s'})" $key .Page.File.ContentBaseName -}}
 <div class="compra-libro">
+  {{- if $cover }}
   <a class="compra-libro__cover" href="{{ $book.url }}" target="_blank" rel="nofollow sponsored noopener" aria-hidden="true" tabindex="-1" onclick="{{ $track | safeJS }}">
     <img src="{{ $cover | safeURL }}" alt="" width="80" height="117" loading="lazy" decoding="async">
   </a>
+  {{- end }}
   <div class="compra-libro__text">
     <span class="compra-libro__title">{{ $book.titolo }}</span>
     <span class="compra-libro__desc">{{ $testo }}</span>

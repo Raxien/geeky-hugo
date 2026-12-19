@@ -80,3 +80,10 @@ guida-al-risparmio:
   asin_ebook: "B0CW1FVQQT"
   pagine: 55
   data: "2024-03-24"
+
+cercami:
+  # Libro di un'ospite (Margherita), non nostro: niente isbn = niente schema.org Book.
+  titolo: "Cercami"
+  cover: "images/cercami-fantasmi-libro.png"
+  sottotitolo: "Il thriller psicologico di Margherita, scritto in Montana"
+  url: "https://link.amazon/B0h5jTpuK"
